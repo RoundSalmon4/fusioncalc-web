@@ -257,9 +257,9 @@ const POKEMON_DATA = {
   "Gigantamax Blastoise": {
     "id": 9,
     "hp": 119,
-    "attack": 108,
+    "attack": 105,
     "defense": 125,
-    "spAttack": 105,
+    "spAttack": 108,
     "spDefense": 110,
     "speed": 63,
     "bst": 630,
@@ -21235,8 +21235,8 @@ const POKEMON_DATA = {
   "Gigantamax Duraludon": {
     "id": 884,
     "hp": 100,
-    "attack": 120,
-    "defense": 110,
+    "attack": 110,
+    "defense": 120,
     "spAttack": 160,
     "spDefense": 85,
     "speed": 60,
