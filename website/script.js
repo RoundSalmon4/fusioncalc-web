@@ -876,12 +876,18 @@ function populateList(listId, filter = '') {
     
     const totalMatches = pokemonList.length;
     const visibleList = pokemonList.slice(0, MAX_VISIBLE_RESULTS);
+    const selectedName = (panel === 'p1' ? selectedP1 : selectedP2)?.name || '';
+    let activeIndex = visibleList.findIndex(([name]) => name === selectedName);
+    if (activeIndex < 0 && visibleList.length > 0) activeIndex = 0;
     const fragment = document.createDocumentFragment();
-    for (const [name] of visibleList) {
+    for (let i = 0; i < visibleList.length; i++) {
+        const [name] = visibleList[i];
         const item = document.createElement('button');
         item.type = 'button';
         item.className = 'pokemon-list-item';
         item.textContent = name;
+        item.tabIndex = i === activeIndex ? 0 : -1;
+        if (name === selectedName) item.classList.add('selected');
         item.addEventListener('click', (e) => selectPokemon(name, listId, e));
         fragment.appendChild(item);
     }
@@ -897,6 +903,51 @@ function populateList(listId, filter = '') {
         fragment.appendChild(note);
     }
     list.appendChild(fragment);
+}
+
+function handleListKeydown(e) {
+    if (!['ArrowDown', 'ArrowUp', 'Home', 'End', 'Escape'].includes(e.key)) return;
+    const list = e.currentTarget;
+    const items = Array.from(list.querySelectorAll('.pokemon-list-item'));
+    if (!items.length) return;
+    let index = items.indexOf(document.activeElement);
+    if (e.key === 'Escape') {
+        e.preventDefault();
+        const panel = list.id.replace('list-', '');
+        const search = document.getElementById(`search-${panel}`);
+        if (search) search.focus();
+        return;
+    }
+    if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        index = index < 0 ? 0 : Math.min(index + 1, items.length - 1);
+    } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        index = index < 0 ? 0 : Math.max(index - 1, 0);
+    } else if (e.key === 'Home') {
+        e.preventDefault();
+        index = 0;
+    } else if (e.key === 'End') {
+        e.preventDefault();
+        index = items.length - 1;
+    }
+    items.forEach((item, i) => {
+        item.tabIndex = i === index ? 0 : -1;
+    });
+    items[index].focus();
+}
+
+function handleSearchKeydown(e) {
+    const panel = e.currentTarget.id.replace('search-', '');
+    if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        const first = document.querySelector(`#list-${panel} .pokemon-list-item`);
+        if (first) first.focus();
+    } else if (e.key === 'Escape' && e.currentTarget.value) {
+        e.preventDefault();
+        e.currentTarget.value = '';
+        populateList(`list-${panel}`, '');
+    }
 }
 
 function selectPokemon(name, listId, event) {
@@ -1443,8 +1494,18 @@ function init() {
     // Search handlers
     const debouncedPopulateP1 = debounce((value) => populateList('list-p1', value), 120);
     const debouncedPopulateP2 = debounce((value) => populateList('list-p2', value), 120);
-    document.getElementById('search-p1').addEventListener('input', (e) => debouncedPopulateP1(e.target.value));
-    document.getElementById('search-p2').addEventListener('input', (e) => debouncedPopulateP2(e.target.value));
+    for (const searchId of ['search-p1', 'search-p2']) {
+        const searchInput = document.getElementById(searchId);
+        searchInput.addEventListener('input', (e) => {
+            if (searchId === 'search-p1') debouncedPopulateP1(e.target.value);
+            else debouncedPopulateP2(e.target.value);
+        });
+        searchInput.addEventListener('keydown', handleSearchKeydown);
+    }
+    for (const listId of ['list-p1', 'list-p2']) {
+        const list = document.getElementById(listId);
+        if (list) list.addEventListener('keydown', handleListKeydown);
+    }
     
     // Button handlers
     document.getElementById('fuseBtn').addEventListener('click', fuse);
