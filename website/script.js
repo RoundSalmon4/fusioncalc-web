@@ -695,7 +695,7 @@ function getFusionSprite(p1, p2) {
     // Keep the CSS hue tint as an immediate fallback while the palette preview loads
     const hue = TYPE_HUE_ROTATIONS[type1] || 0;
 
-    return `<div class="pokemon-sprite fusion-sprite" data-fusion-p1="${escapeHtml(imgId1)}" data-fusion-p2="${escapeHtml(imgId2)}" title="${escapeHtml(t('fusion.spriteTitle', { type: type1 }))}">
+    return `<div class="pokemon-sprite fusion-sprite" data-fusion-p1="${escapeHtml(imgId1)}" data-fusion-p2="${escapeHtml(imgId2)}" title="${escapeHtml(t('fusion.spriteTitle'))}">
         <img src="${src1}" alt="fusion" class="fusion-fallback" style="filter: sepia(0.3) saturate(2) hue-rotate(${hue}deg);">
     </div>`;
 }
