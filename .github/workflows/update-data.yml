@@ -224,6 +224,41 @@ jobs:
             v = String(v);
             return /[",\n]/.test(v) ? '"' + v.replace(/"/g,'""') + '"' : v;
           }
+
+          // Validate generated data before writing commit artifacts
+          const validTypes = new Set([
+            'Normal', 'Fire', 'Water', 'Grass', 'Electric', 'Ice', 'Fighting', 'Poison',
+            'Ground', 'Flying', 'Psychic', 'Bug', 'Rock', 'Ghost', 'Dragon', 'Dark',
+            'Steel', 'Fairy', 'Stellar'
+          ]);
+          const validationErrors = [];
+          const seenNames = new Set();
+          for (const r of rows) {
+            const label = r.name || '(unnamed)';
+            if (!r.name || typeof r.name !== 'string') validationErrors.push(`${label}: missing name`);
+            if (seenNames.has(label)) validationErrors.push(`${label}: duplicate name`);
+            seenNames.add(label);
+            if (!Number.isInteger(r.id) || r.id <= 0) validationErrors.push(`${label}: invalid id ${r.id}`);
+            if (!validTypes.has(r.type1)) validationErrors.push(`${label}: invalid type1 ${r.type1}`);
+            if (r.type2 && !validTypes.has(r.type2)) validationErrors.push(`${label}: invalid type2 ${r.type2}`);
+            if (r.type2 && r.type2 === r.type1) validationErrors.push(`${label}: duplicate type2 ${r.type2}`);
+            for (const stat of ['hp', 'attack', 'defense', 'spAttack', 'spDefense', 'speed', 'bst']) {
+              if (!Number.isFinite(r[stat]) || r[stat] <= 0) {
+                validationErrors.push(`${label}: invalid ${stat} ${r[stat]}`);
+              }
+            }
+            if (!r.abilities) validationErrors.push(`${label}: missing abilities`);
+            if (typeof r.img !== 'string' || !/^[A-Za-z0-9_-]+$/.test(r.img)) {
+              validationErrors.push(`${label}: invalid img ${r.img}`);
+            } else if (!fs.existsSync(`website/images/${r.img}_0.png`)) {
+              validationErrors.push(`${label}: missing sprite website/images/${r.img}_0.png`);
+            }
+          }
+          if (validationErrors.length) {
+            console.error('Data validation failed:\n' + validationErrors.slice(0, 50).join('\n'));
+            throw new Error(`Generated data failed validation with ${validationErrors.length} error(s)`);
+          }
+
           const lines = [cols.join(',')];
           for (const r of rows) lines.push(cols.map(c => esc(r[c])).join(','));
           fs.writeFileSync(OUT, lines.join('\n'), 'utf8');

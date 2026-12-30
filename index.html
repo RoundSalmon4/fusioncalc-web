@@ -10,7 +10,7 @@
 <body>
     <div class="container">
         <div class="top-links">
-            <a href="https://roundsalmon4.github.io/pokestatscalc-web/" target="_blank" class="external-link">Stats Calculator ↗</a>
+            <a href="https://roundsalmon4.github.io/pokestatscalc-web/" target="_blank" rel="noopener noreferrer" class="external-link">Stats Calculator ↗</a>
         </div>
         <h1 class="text-center">PokéRogue Fusion Calculator</h1>
         
@@ -37,7 +37,7 @@
         <div class="main-content three-panel">
             <div class="pokemon-column">
                 <h3 id="title-p1">Pokémon 1</h3>
-                <input type="text" id="search-p1" class="search-input" placeholder="Search Pokémon...">
+                <input type="text" id="search-p1" class="search-input" placeholder="Search Pokémon..." aria-label="Search Pokémon 1">
                 <div class="nature-selector">
                     <label for="activeNature">Active Nature:</label>
                     <select id="activeNature">
@@ -98,12 +98,16 @@
                         <p>When a fusion has <strong>Wonder Guard</strong> as its active or passive ability, its calculated Max HP becomes <strong>1</strong> in battle (regardless of base HP stat).</p>
                         <p style="color: #ff6b6b; font-size: 0.9em;">The base HP stat is shown correctly, with "(Max HP: 1)" noted when Wonder Guard is active.</p>
                     </div>
+                    <div class="notes-section">
+                        <h4>Damage Table Scope</h4>
+                        <p>Damage tables model type matchups plus the listed type-based abilities and Wonder Guard. Other ability effects, items, weather, and moves are not included.</p>
+                    </div>
                 </div>
             </div>
 
             <div class="pokemon-column">
                 <h3 id="title-p2">Pokémon 2</h3>
-                <input type="text" id="search-p2" class="search-input" placeholder="Search Pokémon...">
+                <input type="text" id="search-p2" class="search-input" placeholder="Search Pokémon..." aria-label="Search Pokémon 2">
                 <div class="nature-selector">
                     <label for="activeNature2">Active Nature:</label>
                     <select id="activeNature2">
@@ -129,12 +133,12 @@
         </div>
     </div>
 
-    <div class="status-bar" id="status-bar">Ready.</div>
+    <div class="status-bar" id="status-bar" role="status" aria-live="polite">Ready.</div>
 
     <!-- Display Options Modal -->
-    <div class="modal" id="displayOptionsModal">
+    <div class="modal" id="displayOptionsModal" role="dialog" aria-modal="true" aria-labelledby="displayOptionsTitle" aria-hidden="true">
         <div class="modal-content">
-            <h2>Display Options</h2>
+            <h2 id="displayOptionsTitle">Display Options</h2>
             <div class="options-grid">
                 <div class="options-column">
                     <h4>Pokémon 1</h4>
@@ -177,9 +181,9 @@
     </div>
 
     <!-- Filters Modal -->
-    <div class="modal" id="filtersModal">
+    <div class="modal" id="filtersModal" role="dialog" aria-modal="true" aria-labelledby="filtersTitle" aria-hidden="true">
         <div class="modal-content">
-            <h2>Filters</h2>
+            <h2 id="filtersTitle">Filters</h2>
             <div class="filter-section">
                 <label class="filter-header">
                     <input type="checkbox" id="filterEnabled">
@@ -200,7 +204,7 @@
             <div class="filter-section">
                 <h4>Sort By</h4>
                 <div class="filter-row">
-                    <select id="sortKey">
+                    <select id="sortKey" aria-label="Sort by">
                         <option value="ID">ID</option>
                         <option value="BST">BST</option>
                         <option value="Name">Name</option>
@@ -211,7 +215,7 @@
                         <option value="Sp. Def">Sp. Def</option>
                         <option value="Speed">Speed</option>
                     </select>
-                    <select id="sortOrder">
+                    <select id="sortOrder" aria-label="Sort order">
                         <option value="asc">Ascending</option>
                         <option value="desc">Descending</option>
                     </select>
@@ -220,7 +224,7 @@
             
             <div class="filter-section">
                 <h4>Generation</h4>
-                <select id="genFilter">
+                <select id="genFilter" aria-label="Generation">
                     <option value="0">All</option>
                     <option value="1">Gen 1</option>
                     <option value="2">Gen 2</option>
@@ -237,15 +241,15 @@
             <div class="filter-section">
                 <h4>Type Filter</h4>
                 <div class="filter-row">
-                    <select id="typeMode">
+                    <select id="typeMode" aria-label="Type filter mode">
                         <option value="mono">Monotype</option>
                         <option value="dual">Dual Type</option>
                         <option value="a_or_b">Type A or B</option>
                     </select>
-                    <select id="typeA">
+                    <select id="typeA" aria-label="Type A">
                         <option value="">Type A</option>
                     </select>
-                    <select id="typeB">
+                    <select id="typeB" aria-label="Type B">
                         <option value="">Type B</option>
                     </select>
                 </div>
@@ -261,6 +265,7 @@
             
             <div class="filter-section">
                 <h4>Damage Taken Filter</h4>
+                <p class="type-help">Uses type matchups only (including Inverse Battle); ignores abilities, passives, and Tera.</p>
                 <div id="damageFiltersList">
                     <!-- Dynamic damage filter rows -->
                 </div>

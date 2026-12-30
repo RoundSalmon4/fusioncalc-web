@@ -9,6 +9,8 @@ let pokemonData = {};
 let selectedP1 = null;
 let selectedP2 = null;
 let hasFusion = false;
+const baseEffectivenessCache = new Map();
+let modalReturnFocus = null;
 
 // Generation boundaries and overrides
 const GEN_BOUNDARIES = [[1,151],[152,251],[252,386],[387,493],[494,649],[650,721],[722,809],[810,905],[906,1025]];
@@ -96,40 +98,37 @@ function pokemonPassesFilters(stats) {
     const ta = (tf.typeA || '').toLowerCase();
     const tb = (tf.typeB || '').toLowerCase();
     const t2Empty = !t2 || t2 === t1;
-    
+
     if (tf.mode === 'mono') {
         if (ta && (t1 !== ta || !t2Empty)) return false;
     } else if (tf.mode === 'dual') {
         if (ta && tb) {
             if (!((t1 === ta && t2 === tb) || (t1 === tb && t2 === ta))) return false;
         } else if (ta) {
-            if (!(t1 === ta && t2Empty)) return false;
+            if (t2Empty || (t1 !== ta && t2 !== ta)) return false;
+        } else if (tb) {
+            if (t2Empty || (t1 !== tb && t2 !== tb)) return false;
         }
     } else if (tf.mode === 'a_or_b') {
-        if (ta && tb) {
-            const hasA = t1 === ta || t2 === ta;
-            const hasB = t1 === tb || t2 === tb;
-            if (!hasA && !hasB) return false;
-        } else if (ta) {
-            if (t1 !== ta && t2 !== ta) return false;
-        }
+        const selectedTypes = [ta, tb].filter(Boolean);
+        if (selectedTypes.length && !selectedTypes.some(t => t1 === t || t2 === t)) return false;
     }
-    
+
     // Damage filters (all must pass)
     for (const df of FILTER_STATE.damageFilters) {
         if (!df.on || !df.typeName) continue;
         const invOn = document.getElementById('inverseBattle')?.checked || false;
-        const eff = calculateTypeEffectiveness(stats.type1, stats.type2);
-        let dmg = parseFloat(eff[df.typeName] || 1.0);
-        
-        if (invOn) {
-            dmg = invertValue(dmg);
+        const cacheKey = `${stats.type1 || ''}|${stats.type2 || ''}|${invOn ? 'inv' : 'std'}`;
+        let eff = baseEffectivenessCache.get(cacheKey);
+        if (!eff) {
+            eff = calculateTypeEffectiveness(stats.type1, stats.type2);
+            baseEffectivenessCache.set(cacheKey, eff);
         }
-        
+        const dmg = parseFloat(eff[df.typeName] || 1.0);
         const op = OPS[df.op];
         if (op && !op(dmg, parseFloat(df.value))) return false;
     }
-    
+
     return true;
 }
 
@@ -217,7 +216,7 @@ const ABILITY_EFFECTS = {
     'PRISM ARMOR': { halveSuperEffective: 0.75 },
     'ICE SCALES': { halveSpecial: 0.5 },
     'FUR COAT': { halvePhysical: 0.5 },
-    'FLUFFY': { multiply: { Fire: 2 } },
+    'FLUFFY': { multiply: { Fire: 2 }, note: 'contact moves deal half damage (not shown in type table)' },
     'EELEVATE': { immunities: ['Ground'] }
 };
 
@@ -241,6 +240,14 @@ function setStatus(msg) {
     document.getElementById('status-bar').textContent = msg;
 }
 
+function debounce(fn, wait) {
+    let timeoutId;
+    return (...args) => {
+        clearTimeout(timeoutId);
+        timeoutId = setTimeout(() => fn(...args), wait);
+    };
+}
+
 // ===== TYPE EFFECTIVENESS =====
 function invertValue(v) {
     if (v <= 0) return 2;
@@ -256,9 +263,10 @@ function calculateTypeEffectiveness(t1, t2, activeAbility = null, passiveAbility
     const types = Object.keys(TYPE_EFFECTIVENESS);
     const inverseOn = document.getElementById('inverseBattle')?.checked || false;
     
-    // Use Tera type if selected (Tera replaces the Pokemon's types)
-    const effectiveT1 = teraType || t1;
-    const effectiveT2 = teraType ? null : t2; // Only use second type if no tera
+    // Tera replaces the Pokemon's types, except Tera Stellar which keeps original defensive types
+    const teraApplies = teraType && teraType !== 'Stellar';
+    const effectiveT1 = teraApplies ? teraType : t1;
+    const effectiveT2 = teraApplies ? null : t2;
     
     for (const atkType of types) {
         let v1 = 1.0, v2 = 1.0;
@@ -427,19 +435,6 @@ function renderDamageTable(effectiveness) {
     return html;
 }
 
-function createPokemonSprite(pokemon, name) {
-    if (!pokemon || !pokemon.id) return null;
-    const imgId = pokemon.img || pokemon.id;
-    const container = document.createElement('div');
-    container.className = 'pokemon-sprite';
-    const img = document.createElement('img');
-    img.src = `website/images/${imgId}_0.png`;
-    img.alt = name;
-    img.onerror = function() { this.style.display = 'none'; this.parentElement.classList.add('no-sprite'); };
-    container.appendChild(img);
-    return container;
-}
-
 function getPokemonSprite(pokemon, name) {
     if (!pokemon || !pokemon.id) return '';
     const imgId = pokemon.img || pokemon.id;
@@ -448,15 +443,15 @@ function getPokemonSprite(pokemon, name) {
 
 function getFusionSprite(p1, p2) {
     if (!p1 || !p1.id || !p2 || !p2.id) return '';
-    
+
     const imgId1 = p1.img || p1.id;
-    const src1 = `website/images/${imgId1}_0.png`;
-    const type1 = p2.type1;
-    
+    const src1 = `website/images/${escapeHtml(imgId1)}_0.png`;
+    const type1 = p2.type1 || '';
+
     // Use hue rotation to shift toward Pokemon 2's type color
     const hue = TYPE_HUE_ROTATIONS[type1] || 0;
-    
-    return `<div class="pokemon-sprite" title="Fusion sprite (${type1} type tint)">
+
+    return `<div class="pokemon-sprite" title="Fusion sprite (${escapeHtml(type1)} type tint)">
         <img src="${src1}" alt="fusion" style="filter: sepia(0.3) saturate(2) hue-rotate(${hue}deg);">
     </div>`;
 }
@@ -528,7 +523,7 @@ function renderPokemonDetails(pokemon, panelKey, isFusion = false) {
     if (opts.abilities && activeAbility) {
         html += `<div class="ability-line"><span class="ability-label">Active:</span> ${escapeHtml(activeAbility)}</div>`;
     }
-    if (activeNature) {
+    if (activeNature && natureEffect) {
         const inc = natureEffect.increases;
         const dec = natureEffect.decreases;
         const incChange = inc !== dec ? ` (+10% ${escapeHtml(inc)})` : '';
@@ -564,7 +559,7 @@ function renderPokemonDetails(pokemon, panelKey, isFusion = false) {
     if (opts.evolution && pokemon.evolution) {
         const evoList = pokemon.evolution.split(', ');
         html += `<div class="evo-line"><span class="ability-label">Evolution:</span> `;
-        html += evoList.map(e => `<span class="evo-species" data-name="${escapeHtml(e)}">${escapeHtml(e)}</span>`).join(', ');
+        html += evoList.map(e => `<button type="button" class="evo-species" data-name="${escapeHtml(e)}">${escapeHtml(e)}</button>`).join(', ');
         html += '</div>';
     }
     
@@ -589,8 +584,7 @@ function renderFusionDetails(p1, p2) {
     if (!p1 || !p2) return '<p>Select two Pokémon and click Fuse...</p>';
     
     const { fusedType1, fusedType2 } = computeFusedTyping(p1.type1, p1.type2, p2.type1, p2.type2);
-    const fusedType = fusedType2 && fusedType2 !== fusedType1 ? `${fusedType1}/${fusedType2}` : fusedType1;
-    
+
     const flipOn = document.getElementById('flipStatChallenge').checked;
     const passiveOn = document.getElementById('passiveActive').checked;
     
@@ -652,7 +646,7 @@ function renderFusionDetails(p1, p2) {
         if (activeAbility) {
             html += `<div class="ability-line"><span class="ability-label">Active:</span> ${escapeHtml(activeAbility)}</div>`;
         }
-        if (activeNature) {
+        if (activeNature && natureEffect) {
             const inc = natureEffect.increases;
             const dec = natureEffect.decreases;
             const incChange = inc !== dec ? ` (+10% ${escapeHtml(inc)})` : '';
@@ -683,9 +677,13 @@ function renderFusionDetails(p1, p2) {
                     iceScalesNote = ' title="Reduces physical damage by 50%. Shown as general reduction since move category is unknown."';
                 }
                 if (eff.halveSuperEffective) parts.push(`reduces super-effective by 25%`);
+                if (eff.note) parts.push(eff.note);
             }
             if (activeAbility.toUpperCase() === 'WONDER GUARD') {
                 parts.push('immune to all non-super-effective');
+            }
+            if (!eff && activeAbilityUpper !== 'WONDER GUARD') {
+                parts.push('not modeled in damage table');
             }
             if (parts.length > 0) {
                 html += `<div class="ability-line"><span class="ability-label">Active Effect:</span> <span${iceScalesNote}>${escapeHtml(parts.join('; '))}</span></div>`;
@@ -724,6 +722,52 @@ function renderFusionDetails(p1, p2) {
 }
 
 // ===== UI FUNCTIONS =====
+function resetAbilitySelect(selectId) {
+    const select = document.getElementById(selectId);
+    if (!select) return;
+    select.innerHTML = '';
+    const option = document.createElement('option');
+    option.value = '';
+    option.textContent = 'None';
+    select.appendChild(option);
+}
+
+function setSelectValue(selectId, value) {
+    const select = document.getElementById(selectId);
+    if (!select) return;
+    const hasOption = Array.from(select.options).some(option => option.value === value);
+    select.value = hasOption ? value : (select.options[0]?.value || '');
+}
+
+function clearPanel(panel) {
+    const isP1 = panel === 'p1';
+    document.getElementById(`title-${panel}`).textContent = isP1 ? 'Pokémon 1' : 'Pokémon 2';
+    document.getElementById(`details-${panel}`).innerHTML = '';
+    const idEl = document.getElementById(`id-${panel}`);
+    if (idEl) idEl.textContent = '';
+    resetAbilitySelect(isP1 ? 'activeAbility1' : 'activeAbility');
+    const natureSelect = document.getElementById(isP1 ? 'activeNature' : 'activeNature2');
+    if (natureSelect) natureSelect.value = '';
+    const teraSelect = document.getElementById(isP1 ? 'teraType1' : 'teraType2');
+    if (teraSelect) teraSelect.value = '';
+}
+
+function clearFusion() {
+    hasFusion = false;
+    document.getElementById('fusion-details').innerHTML = '';
+}
+
+function renderPanel(panel) {
+    const pokemon = panel === 'p1' ? selectedP1 : selectedP2;
+    const detailsEl = document.getElementById(`details-${panel}`);
+    if (!pokemon) {
+        detailsEl.innerHTML = '';
+        return;
+    }
+    detailsEl.innerHTML = renderPokemonDetails(pokemon, panel);
+    setupEvolutionLinks(panel);
+}
+
 function populateList(listId, filter = '') {
     const list = document.getElementById(listId);
     list.innerHTML = '';
@@ -760,13 +804,16 @@ function populateList(listId, filter = '') {
         }
     });
     
+    const fragment = document.createDocumentFragment();
     for (const [name] of pokemonList) {
-        const item = document.createElement('div');
+        const item = document.createElement('button');
+        item.type = 'button';
         item.className = 'pokemon-list-item';
         item.textContent = name;
         item.addEventListener('click', (e) => selectPokemon(name, listId, e));
-        list.appendChild(item);
+        fragment.appendChild(item);
     }
+    list.appendChild(fragment);
 }
 
 function selectPokemon(name, listId, event) {
@@ -774,26 +821,20 @@ function selectPokemon(name, listId, event) {
     
     // Update selection visual
     document.querySelectorAll(`#${listId} .pokemon-list-item`).forEach(el => el.classList.remove('selected'));
-    event.target.classList.add('selected');
-    
-    if (panel === 'p1') {
-        selectedP1 = pokemonData[name];
-        selectedP1.name = name;
-        document.getElementById('title-p1').textContent = name;
-        populateActiveAbilityDropdown(selectedP1, 'p1');
-        document.getElementById('details-p1').innerHTML = renderPokemonDetails(selectedP1, 'p1');
-        setupEvolutionLinks('p1');
-    } else {
-        selectedP2 = pokemonData[name];
-        selectedP2.name = name;
-        document.getElementById('title-p2').textContent = name;
-        populateActiveAbilityDropdown(selectedP2, 'p2');
-        document.getElementById('details-p2').innerHTML = renderPokemonDetails(selectedP2, 'p2');
-        setupEvolutionLinks('p2');
+    if (event?.currentTarget) {
+        event.currentTarget.classList.add('selected');
     }
     
-    hasFusion = false;
-    document.getElementById('fusion-details').innerHTML = '';
+    const pokemon = { ...pokemonData[name], name };
+    if (panel === 'p1') {
+        selectedP1 = pokemon;
+    } else {
+        selectedP2 = pokemon;
+    }
+    document.getElementById(`title-${panel}`).textContent = name;
+    populateActiveAbilityDropdown(pokemon, panel);
+    renderPanel(panel);
+    clearFusion();
     setStatus(`Selected ${name}`);
 }
 
@@ -805,22 +846,16 @@ function setupEvolutionLinks(panel) {
             const name = el.dataset.name;
             if (pokemonData[name]) {
                 const listId = panel === 'p1' ? 'list-p1' : 'list-p2';
-                
+                const pokemon = { ...pokemonData[name], name };
                 if (panel === 'p1') {
-                    selectedP1 = pokemonData[name];
-                    selectedP1.name = name;
-                    document.getElementById('title-p1').textContent = name;
-                    populateActiveAbilityDropdown(selectedP1, 'p1');
-                    document.getElementById('details-p1').innerHTML = renderPokemonDetails(selectedP1, 'p1');
-                    setupEvolutionLinks('p1');
+                    selectedP1 = pokemon;
                 } else {
-                    selectedP2 = pokemonData[name];
-                    selectedP2.name = name;
-                    document.getElementById('title-p2').textContent = name;
-                    populateActiveAbilityDropdown(selectedP2, 'p2');
-                    document.getElementById('details-p2').innerHTML = renderPokemonDetails(selectedP2, 'p2');
-                    setupEvolutionLinks('p2');
+                    selectedP2 = pokemon;
                 }
+                document.getElementById(`title-${panel}`).textContent = name;
+                populateActiveAbilityDropdown(pokemon, panel);
+                renderPanel(panel);
+                clearFusion();
                 
                 // Populate and highlight in list
                 populateList(listId, name);
@@ -884,6 +919,11 @@ function fuse() {
 }
 
 function swap() {
+    if (!selectedP1 && !selectedP2) {
+        setStatus('No Pokémon selected to swap');
+        return;
+    }
+
     // Save current dropdown values before swapping
     const p1Values = {
         nature: document.getElementById('activeNature')?.value || '',
@@ -900,43 +940,46 @@ function swap() {
     selectedP1 = selectedP2;
     selectedP2 = temp;
     
-    document.getElementById('title-p1').textContent = selectedP1 ? selectedP1.name : 'Pokémon 1';
-    document.getElementById('title-p2').textContent = selectedP2 ? selectedP2.name : 'Pokémon 2';
-    
-    // Populate ability dropdowns BEFORE rendering details so the correct abilities are available
     if (selectedP1) {
+        document.getElementById('title-p1').textContent = selectedP1.name;
         populateActiveAbilityDropdown(selectedP1, 'p1');
+        setSelectValue('activeAbility1', p2Values.ability);
+        setSelectValue('activeNature', p2Values.nature);
+        setSelectValue('teraType1', p2Values.tera);
+        renderPanel('p1');
+    } else {
+        clearPanel('p1');
     }
     if (selectedP2) {
+        document.getElementById('title-p2').textContent = selectedP2.name;
         populateActiveAbilityDropdown(selectedP2, 'p2');
+        setSelectValue('activeAbility', p1Values.ability);
+        setSelectValue('activeNature2', p1Values.nature);
+        setSelectValue('teraType2', p1Values.tera);
+        renderPanel('p2');
+    } else {
+        clearPanel('p2');
     }
     
-    // Restore dropdown values AFTER populating abilities
-    if (document.getElementById('activeAbility1')) document.getElementById('activeAbility1').value = p2Values.ability;
-    if (document.getElementById('activeAbility')) document.getElementById('activeAbility').value = p1Values.ability;
-    if (document.getElementById('activeNature')) document.getElementById('activeNature').value = p2Values.nature;
-    if (document.getElementById('activeNature2')) document.getElementById('activeNature2').value = p1Values.nature;
-    if (document.getElementById('teraType1')) document.getElementById('teraType1').value = p2Values.tera;
-    if (document.getElementById('teraType2')) document.getElementById('teraType2').value = p1Values.tera;
-    
-    // Now render details
-    document.getElementById('details-p1').innerHTML = renderPokemonDetails(selectedP1, 'p1');
-    document.getElementById('details-p2').innerHTML = renderPokemonDetails(selectedP2, 'p2');
     populateList('list-p1', document.getElementById('search-p1').value);
     populateList('list-p2', document.getElementById('search-p2').value);
     
-    if (hasFusion) fuse();
+    if (hasFusion && selectedP1 && selectedP2) {
+        fuse();
+    } else {
+        clearFusion();
+    }
+    setStatus('Swapped Pokémon');
 }
 
 function clearSelections() {
     selectedP1 = null;
     selectedP2 = null;
-    hasFusion = false;
-    document.getElementById('title-p1').textContent = 'Pokémon 1';
-    document.getElementById('title-p2').textContent = 'Pokémon 2';
-    document.getElementById('details-p1').innerHTML = '';
-    document.getElementById('details-p2').innerHTML = '';
-    document.getElementById('fusion-details').innerHTML = '';
+    clearPanel('p1');
+    clearPanel('p2');
+    clearFusion();
+    const fusionTera = document.getElementById('teraTypeFusion');
+    if (fusionTera) fusionTera.value = '';
     document.getElementById('search-p1').value = '';
     document.getElementById('search-p2').value = '';
     populateList('list-p1', '');
@@ -990,8 +1033,69 @@ function initTeraTypes() {
     });
 }
 
+function getFocusableElements(container) {
+    return Array.from(container.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'))
+        .filter(el => !el.disabled && el.tabIndex !== -1 && el.offsetParent !== null);
+}
+
+function openModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (!modal) return;
+    if (!modal.hasAttribute('tabindex')) modal.setAttribute('tabindex', '-1');
+    modalReturnFocus = document.activeElement;
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden', 'false');
+    const focusable = getFocusableElements(modal);
+    (focusable[0] || modal).focus();
+}
+
+function closeModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (!modal) return;
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden', 'true');
+    if (modalReturnFocus && typeof modalReturnFocus.focus === 'function') {
+        modalReturnFocus.focus();
+    }
+    modalReturnFocus = null;
+}
+
+function toggleModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (!modal) return;
+    if (modal.classList.contains('show')) {
+        closeModal(modalId);
+    } else {
+        openModal(modalId);
+    }
+}
+
+function handleModalKeydown(e) {
+    const modal = e.currentTarget;
+    if (e.key === 'Escape') {
+        e.preventDefault();
+        closeModal(modal.id);
+        return;
+    }
+    if (e.key !== 'Tab') return;
+    const focusable = getFocusableElements(modal);
+    if (!focusable.length) {
+        e.preventDefault();
+        return;
+    }
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+    }
+}
+
 function toggleDisplayOptions() {
-    document.getElementById('displayOptionsModal').classList.toggle('show');
+    toggleModal('displayOptionsModal');
 }
 
 function resetDisplayOptions() {
@@ -1008,14 +1112,14 @@ function resetDisplayOptions() {
 }
 
 function refreshDisplay() {
-    if (selectedP1) document.getElementById('details-p1').innerHTML = renderPokemonDetails(selectedP1, 'p1');
-    if (selectedP2) document.getElementById('details-p2').innerHTML = renderPokemonDetails(selectedP2, 'p2');
+    renderPanel('p1');
+    renderPanel('p2');
     if (hasFusion && selectedP1 && selectedP2) fuse();
 }
 
 // ===== FILTERS =====
 function toggleFiltersModal() {
-    document.getElementById('filtersModal').classList.toggle('show');
+    toggleModal('filtersModal');
 }
 
 function updateTypeFilterUI() {
@@ -1030,36 +1134,35 @@ function updateTypeFilterUI() {
     } else if (mode === 'dual') {
         typeB.disabled = false;
         typeB.style.opacity = '1';
-        typeHelp.textContent = 'Both types required';
+        typeHelp.textContent = 'Matches dual-type Pokémon; both types narrow to an exact pair';
     } else if (mode === 'a_or_b') {
         typeB.disabled = false;
         typeB.style.opacity = '1';
-        typeHelp.textContent = 'Both types required';
+        typeHelp.textContent = 'Matches if either Type A or Type B is present';
     }
 }
 
 function createDamageFilterRow(filter = null) {
     const row = document.createElement('div');
     row.className = 'filter-row damage-filter-row';
-    const idx = FILTER_STATE.damageFilters.length;
     
     row.innerHTML = `
         <label>
-            <input type="checkbox" class="damage-filter-enabled" ${filter && filter.on ? 'checked' : ''}>
+            <input type="checkbox" class="damage-filter-enabled" aria-label="Enable damage filter" ${filter && filter.on ? 'checked' : ''}>
         </label>
-        <select class="damage-filter-type">
+        <select class="damage-filter-type" aria-label="Damage filter type">
             <option value="">Type</option>
             ${ALL_TYPES.map(t => `<option value="${t}" ${filter && filter.typeName === t ? 'selected' : ''}>${t}</option>`).join('')}
         </select>
-        <select class="damage-filter-op">
+        <select class="damage-filter-op" aria-label="Damage filter operator">
             <option value=">=" ${!filter || filter.op === '>=' ? 'selected' : ''}>>=</option>
             <option value="<=" ${filter && filter.op === '<=' ? 'selected' : ''}><=</option>
             <option value=">" ${filter && filter.op === '>' ? 'selected' : ''}>></option>
             <option value="<" ${filter && filter.op === '<' ? 'selected' : ''}><</option>
             <option value="=" ${filter && filter.op === '=' ? 'selected' : ''}>=</option>
         </select>
-        <input type="number" class="damage-filter-value" value="${filter ? filter.value : 1}" step="0.25" min="0">
-        <button class="damage-filter-remove btn-danger" style="padding: 2px 8px; font-size: 10px;">X</button>
+        <input type="number" class="damage-filter-value" aria-label="Damage filter value" value="${filter ? filter.value : 1}" step="0.25" min="0">
+        <button type="button" class="damage-filter-remove btn-danger" aria-label="Remove damage filter" style="padding: 2px 8px; font-size: 10px;">X</button>
     `;
     
     row.querySelector('.damage-filter-remove').addEventListener('click', () => {
@@ -1111,15 +1214,15 @@ function initFilters() {
         
         row.innerHTML = `
             <label>${label}</label>
-            <input type="checkbox" data-stat="${stat}" ${rule.on ? 'checked' : ''}>
-            <select data-stat="${stat}" class="stat-op">
+            <input type="checkbox" data-stat="${stat}" aria-label="${label} filter enabled" ${rule.on ? 'checked' : ''}>
+            <select data-stat="${stat}" class="stat-op" aria-label="${label} filter operator">
                 <option value=">=" ${rule.op === '>=' ? 'selected' : ''}>>=</option>
                 <option value="<=" ${rule.op === '<=' ? 'selected' : ''}><=</option>
                 <option value=">" ${rule.op === '>' ? 'selected' : ''}>></option>
                 <option value="<" ${rule.op === '<' ? 'selected' : ''}><</option>
                 <option value="=" ${rule.op === '=' ? 'selected' : ''}>=</option>
             </select>
-            <input type="number" data-stat="${stat}" value="${rule.value}" min="0" step="1">
+            <input type="number" data-stat="${stat}" aria-label="${label} filter value" value="${rule.value}" min="0" step="1">
         `;
         
         statFiltersEl.appendChild(row);
@@ -1225,7 +1328,7 @@ function init() {
     // Initialize Tera types
     initTeraTypes();
     
-    // Sprite error handler (capture phase — error doesn't bubble from <img>)
+    // Sprite error handler (capture phase: error doesn't bubble from <img>)
     document.addEventListener('error', (e) => {
         const img = e.target;
         if (img.tagName !== 'IMG' || !img.closest('.pokemon-sprite')) return;
@@ -1234,8 +1337,10 @@ function init() {
     }, true);
     
     // Search handlers
-    document.getElementById('search-p1').addEventListener('input', (e) => populateList('list-p1', e.target.value));
-    document.getElementById('search-p2').addEventListener('input', (e) => populateList('list-p2', e.target.value));
+    const debouncedPopulateP1 = debounce((value) => populateList('list-p1', value), 120);
+    const debouncedPopulateP2 = debounce((value) => populateList('list-p2', value), 120);
+    document.getElementById('search-p1').addEventListener('input', (e) => debouncedPopulateP1(e.target.value));
+    document.getElementById('search-p2').addEventListener('input', (e) => debouncedPopulateP2(e.target.value));
     
     // Button handlers
     document.getElementById('fuseBtn').addEventListener('click', fuse);
@@ -1251,27 +1356,38 @@ function init() {
     document.getElementById('applyFiltersBtn').addEventListener('click', applyFilters);
     document.getElementById('clearFiltersBtn').addEventListener('click', clearFilters);
     
+    // Modal keyboard handling
+    ['displayOptionsModal', 'filtersModal'].forEach(id => {
+        const modal = document.getElementById(id);
+        if (modal) modal.addEventListener('keydown', handleModalKeydown);
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        const openModalEl = document.querySelector('.modal.show');
+        if (openModalEl) closeModal(openModalEl.id);
+    });
+    
     // Active ability selector (Pokemon 2)
     document.getElementById('activeAbility').addEventListener('change', () => {
-        if (selectedP2) document.getElementById('details-p2').innerHTML = renderPokemonDetails(selectedP2, 'p2');
+        renderPanel('p2');
         if (hasFusion) fuse();
     });
     
     // Active ability selector (Pokemon 1)
     document.getElementById('activeAbility1').addEventListener('change', () => {
-        if (selectedP1) document.getElementById('details-p1').innerHTML = renderPokemonDetails(selectedP1, 'p1');
+        renderPanel('p1');
         if (hasFusion) fuse();
     });
     
     // Active nature selector (Pokemon 1)
     document.getElementById('activeNature').addEventListener('change', () => {
-        if (selectedP1) document.getElementById('details-p1').innerHTML = renderPokemonDetails(selectedP1, 'p1');
+        renderPanel('p1');
         if (hasFusion) fuse();
     });
     
     // Active nature selector (Pokemon 2)
     document.getElementById('activeNature2').addEventListener('change', () => {
-        if (selectedP2) document.getElementById('details-p2').innerHTML = renderPokemonDetails(selectedP2, 'p2');
+        renderPanel('p2');
         if (hasFusion) fuse();
     });
     
@@ -1282,12 +1398,12 @@ function init() {
     
     // Tera type selectors
     document.getElementById('teraType1').addEventListener('change', () => {
-        if (selectedP1) document.getElementById('details-p1').innerHTML = renderPokemonDetails(selectedP1, 'p1');
+        renderPanel('p1');
         if (hasFusion) fuse();
     });
     
     document.getElementById('teraType2').addEventListener('change', () => {
-        if (selectedP2) document.getElementById('details-p2').innerHTML = renderPokemonDetails(selectedP2, 'p2');
+        renderPanel('p2');
         if (hasFusion) fuse();
     });
     
@@ -1303,7 +1419,7 @@ function init() {
         });
     });
     
-    setStatus('Ready - Select two Pokemon and click Fuse');
+    setStatus('Ready - Select two Pokémon and click Fuse');
 }
 
 // Start when DOM is ready

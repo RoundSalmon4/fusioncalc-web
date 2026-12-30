@@ -198,6 +198,12 @@ h4 {
     color: #bbb;
 }
 
+.notes-section p {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #bbb;
+}
+
 .contrib {
     display: flex;
     flex-direction: column;
@@ -270,9 +276,16 @@ h4 {
 }
 
 .pokemon-list-item {
+    display: block;
+    width: 100%;
     padding: 8px 12px;
     cursor: pointer;
+    border: 0;
     border-bottom: 1px solid #444;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
     transition: background 0.2s;
 }
 
@@ -389,8 +402,16 @@ h4 {
     border-radius: 12px;
     font-size: 12px;
     font-weight: bold;
-    color: white;
+    color: #1a1a1a;
     text-transform: uppercase;
+}
+
+.type-badge.fighting,
+.type-badge.poison,
+.type-badge.ghost,
+.type-badge.dragon,
+.type-badge.dark {
+    color: white;
 }
 
 .type-badge.normal { background: #A8A77A; }
@@ -449,8 +470,12 @@ h4 {
 }
 
 .evo-species {
+    border: 0;
+    background: transparent;
     color: #64b5f6;
     cursor: pointer;
+    font: inherit;
+    padding: 0;
     text-decoration: underline;
 }
 
@@ -561,6 +586,12 @@ h4 {
 
 /* Responsive */
 @media (max-width: 900px) {
+    .top-links {
+        position: static;
+        margin-bottom: 10px;
+        text-align: right;
+    }
+
     .main-content {
         grid-template-columns: 1fr;
     }
@@ -700,4 +731,14 @@ h4 {
 [title]:hover {
     cursor: help;
     text-decoration: underline dotted;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+.pokemon-list-item:focus-visible,
+.evo-species:focus-visible {
+    outline: 2px solid #ffe66d;
+    outline-offset: 2px;
 }
