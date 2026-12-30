@@ -1300,7 +1300,7 @@ function initTeraTypes() {
 
 function getFocusableElements(container) {
     return Array.from(container.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'))
-        .filter(el => !el.disabled && el.tabIndex !== -1 && el.offsetParent !== null);
+        .filter(el => !el.disabled && el.tabIndex !== -1 && !el.hidden && !el.closest('[hidden]'));
 }
 
 function openModal(modalId) {
