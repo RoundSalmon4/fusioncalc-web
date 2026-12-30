@@ -961,8 +961,8 @@ function populateList(listId, filter = '') {
     const filterLower = filter.toLowerCase();
     
     let pokemonList = Object.entries(pokemonData).filter(([name, stats]) => {
-        // Name filter
-        if (filterLower && !name.toLowerCase().includes(filterLower)) return false;
+        // Name or ID filter
+        if (filterLower && !name.toLowerCase().includes(filterLower) && !String(stats.id).includes(filterLower)) return false;
         
         // Scope check
         if (FILTER_STATE.scope === 'p1' && panel === 'p2') return true;
@@ -995,6 +995,27 @@ function populateList(listId, filter = '') {
     let activeIndex = visibleList.findIndex(([name]) => name === selectedName);
     if (activeIndex < 0 && visibleList.length > 0) activeIndex = 0;
     const fragment = document.createDocumentFragment();
+    if (totalMatches === 0) {
+        const note = document.createElement('div');
+        note.className = 'pokemon-list-note';
+        note.textContent = 'No Pokémon match the current search or filters.';
+        fragment.appendChild(note);
+    } else {
+        const matchLabel = `${totalMatches} match${totalMatches === 1 ? '' : 'es'}`;
+        const hasActiveQuery = Boolean(filterLower || FILTER_STATE.enabled);
+        let noteText = '';
+        if (totalMatches > visibleList.length) {
+            noteText = `Showing first ${visibleList.length} of ${totalMatches} matches. Refine the search or filters to narrow results.`;
+        } else if (hasActiveQuery) {
+            noteText = matchLabel;
+        }
+        if (noteText) {
+            const note = document.createElement('div');
+            note.className = 'pokemon-list-note';
+            note.textContent = noteText;
+            fragment.appendChild(note);
+        }
+    }
     for (let i = 0; i < visibleList.length; i++) {
         const [name] = visibleList[i];
         const item = document.createElement('button');
@@ -1005,17 +1026,6 @@ function populateList(listId, filter = '') {
         if (name === selectedName) item.classList.add('selected');
         item.addEventListener('click', (e) => selectPokemon(name, listId, e));
         fragment.appendChild(item);
-    }
-    if (totalMatches === 0) {
-        const note = document.createElement('div');
-        note.className = 'pokemon-list-note';
-        note.textContent = 'No Pokémon match the current search or filters.';
-        fragment.appendChild(note);
-    } else if (totalMatches > visibleList.length) {
-        const note = document.createElement('div');
-        note.className = 'pokemon-list-note';
-        note.textContent = `Showing ${visibleList.length} of ${totalMatches} matches. Refine the search or filters to narrow results.`;
-        fragment.appendChild(note);
     }
     list.appendChild(fragment);
 }
