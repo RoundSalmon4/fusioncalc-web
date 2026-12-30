@@ -3,14 +3,15 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "node tests/site_logic.test.js && node tests/data_integrity.test.js"
+    "test": "node tests/site_logic.test.js && node tests/data_integrity.test.js && node tests/dom.test.js"
   },
   "keywords": [],
   "author": "roundsalmon4",
   "license": "BSD-3-Clause",
   "description": "A Pokemon Fusion application",
   "devDependencies": {
-    "http-server": "^14.1.1"
+    "http-server": "^14.1.1",
+    "jsdom": "^31.3.0"
   },
   "repository": {
     "type": "git",
