@@ -10,6 +10,7 @@ let selectedP1 = null;
 let selectedP2 = null;
 let hasFusion = false;
 const baseEffectivenessCache = new Map();
+const MAX_VISIBLE_RESULTS = 250;
 let modalReturnFocus = null;
 
 // Generation boundaries and overrides
@@ -520,7 +521,6 @@ function renderPokemonDetails(pokemon, panelKey, isFusion = false) {
     if (opts.type) {
         const type1 = pokemon.type1 || '';
         const type2 = pokemon.type2 || '';
-        const types = type2 && type2 !== type1 ? `${escapeHtml(type1)}/${escapeHtml(type2)}` : escapeHtml(type1);
         html += `<div class="type-line">${type1 ? renderTypeBadge(type1) : ''}${type2 ? renderTypeBadge(type2) : ''}</div>`;
     }
     
@@ -821,14 +821,27 @@ function populateList(listId, filter = '') {
         }
     });
     
+    const totalMatches = pokemonList.length;
+    const visibleList = pokemonList.slice(0, MAX_VISIBLE_RESULTS);
     const fragment = document.createDocumentFragment();
-    for (const [name] of pokemonList) {
+    for (const [name] of visibleList) {
         const item = document.createElement('button');
         item.type = 'button';
         item.className = 'pokemon-list-item';
         item.textContent = name;
         item.addEventListener('click', (e) => selectPokemon(name, listId, e));
         fragment.appendChild(item);
+    }
+    if (totalMatches === 0) {
+        const note = document.createElement('div');
+        note.className = 'pokemon-list-note';
+        note.textContent = 'No Pokémon match the current search or filters.';
+        fragment.appendChild(note);
+    } else if (totalMatches > visibleList.length) {
+        const note = document.createElement('div');
+        note.className = 'pokemon-list-note';
+        note.textContent = `Showing ${visibleList.length} of ${totalMatches} matches. Refine the search or filters to narrow results.`;
+        fragment.appendChild(note);
     }
     list.appendChild(fragment);
 }
@@ -863,6 +876,7 @@ function setupEvolutionLinks(panel) {
             const name = el.dataset.name;
             if (pokemonData[name]) {
                 const listId = panel === 'p1' ? 'list-p1' : 'list-p2';
+                const searchId = panel === 'p1' ? 'search-p1' : 'search-p2';
                 const pokemon = { ...pokemonData[name], name };
                 if (panel === 'p1') {
                     selectedP1 = pokemon;
@@ -875,6 +889,7 @@ function setupEvolutionLinks(panel) {
                 clearFusion();
                 
                 // Populate and highlight in list
+                document.getElementById(searchId).value = name;
                 populateList(listId, name);
                 document.querySelectorAll(`#${listId} .pokemon-list-item`).forEach(item => {
                     if (item.textContent === name) {
@@ -1183,11 +1198,7 @@ function createDamageFilterRow(filter = null) {
     `;
     
     row.querySelector('.damage-filter-remove').addEventListener('click', () => {
-        const index = Array.from(document.querySelectorAll('.damage-filter-row')).indexOf(row);
-        if (index >= 0) {
-            FILTER_STATE.damageFilters.splice(index, 1);
-            row.remove();
-        }
+        row.remove();
     });
     
     return row;
@@ -1196,7 +1207,6 @@ function createDamageFilterRow(filter = null) {
 function addDamageFilter() {
     const list = document.getElementById('damageFiltersList');
     const newFilter = { on: true, typeName: '', op: '>=', value: 1 };
-    FILTER_STATE.damageFilters.push(newFilter);
     list.appendChild(createDamageFilterRow(newFilter));
 }
 
