@@ -11,6 +11,7 @@ let selectedP2 = null;
 let hasFusion = false;
 const baseEffectivenessCache = new Map();
 const MAX_VISIBLE_RESULTS = 250;
+const SETTINGS_STORAGE_KEY = 'fusioncalc.settings.v1';
 let modalReturnFocus = null;
 
 // Generation boundaries and overrides
@@ -252,6 +253,58 @@ function debounce(fn, wait) {
         clearTimeout(timeoutId);
         timeoutId = setTimeout(() => fn(...args), wait);
     };
+}
+
+function readSavedSettings() {
+    try {
+        const raw = localStorage.getItem(SETTINGS_STORAGE_KEY);
+        return raw ? JSON.parse(raw) : null;
+    } catch (error) {
+        return null;
+    }
+}
+
+function saveSettings() {
+    try {
+        localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify({
+            version: 1,
+            displayOptions,
+            flipStatChallenge: document.getElementById('flipStatChallenge')?.checked ?? false,
+            inverseBattle: document.getElementById('inverseBattle')?.checked ?? false,
+            passiveActive: document.getElementById('passiveActive')?.checked ?? true
+        }));
+    } catch (error) {
+        // Ignore storage failures such as private mode or file:// restrictions.
+    }
+}
+
+function loadSavedSettings() {
+    const saved = readSavedSettings();
+    if (!saved || typeof saved !== 'object') return;
+    for (const panel of ['p1', 'p2', 'fusion']) {
+        const savedPanel = saved.displayOptions && saved.displayOptions[panel];
+        if (!savedPanel || typeof savedPanel !== 'object') continue;
+        for (const key of Object.keys(displayOptions[panel])) {
+            if (typeof savedPanel[key] !== 'boolean') continue;
+            displayOptions[panel][key] = savedPanel[key];
+            const checkbox = document.querySelector(`#displayOptionsModal input[data-panel="${panel}"][data-key="${key}"]`);
+            if (checkbox) checkbox.checked = savedPanel[key];
+        }
+    }
+    for (const id of ['flipStatChallenge', 'inverseBattle', 'passiveActive']) {
+        if (typeof saved[id] === 'boolean') {
+            const input = document.getElementById(id);
+            if (input) input.checked = saved[id];
+        }
+    }
+}
+
+function updateFilterButtonState() {
+    const button = document.getElementById('filtersBtn');
+    if (!button) return;
+    const active = FILTER_STATE.enabled;
+    button.textContent = active ? 'Filters (active)' : 'Filters';
+    button.setAttribute('aria-pressed', active ? 'true' : 'false');
 }
 
 // ===== TYPE EFFECTIVENESS =====
@@ -1140,6 +1193,7 @@ function resetDisplayOptions() {
     });
     
     refreshDisplay();
+    saveSettings();
     setStatus('Display options reset to default');
 }
 
@@ -1323,6 +1377,7 @@ function applyFilters() {
         });
     });
     
+    updateFilterButtonState();
     populateList('list-p1', document.getElementById('search-p1').value);
     populateList('list-p2', document.getElementById('search-p2').value);
     setStatus('Filters applied');
@@ -1342,6 +1397,7 @@ function clearFilters() {
     }
     
     syncFilterUIFromState();
+    updateFilterButtonState();
     
     populateList('list-p1', document.getElementById('search-p1').value);
     populateList('list-p2', document.getElementById('search-p2').value);
@@ -1359,12 +1415,16 @@ function init() {
         return;
     }
     
+    // Load saved display and calculation preferences
+    loadSavedSettings();
+
     // Populate lists
     populateList('list-p1');
     populateList('list-p2');
     
     // Initialize filters
     initFilters();
+    updateFilterButtonState();
     
     // Initialize natures
     initNatures();
@@ -1436,9 +1496,12 @@ function init() {
     });
     
     // Challenge toggles
-    document.getElementById('flipStatChallenge').addEventListener('change', refreshDisplay);
-    document.getElementById('inverseBattle').addEventListener('change', refreshDisplay);
-    document.getElementById('passiveActive').addEventListener('change', refreshDisplay);
+    for (const toggleId of ['flipStatChallenge', 'inverseBattle', 'passiveActive']) {
+        document.getElementById(toggleId).addEventListener('change', () => {
+            refreshDisplay();
+            saveSettings();
+        });
+    }
     
     // Tera type selectors
     document.getElementById('teraType1').addEventListener('change', () => {
@@ -1460,6 +1523,7 @@ function init() {
         cb.addEventListener('change', () => {
             displayOptions[cb.dataset.panel][cb.dataset.key] = cb.checked;
             refreshDisplay();
+            saveSettings();
         });
     });
     
