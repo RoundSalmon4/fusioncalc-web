@@ -285,7 +285,7 @@ jobs:
               img: r.img
             };
           }
-          fs.writeFileSync('website/pokemon_data.js', 'const POKEMON_DATA = ' + JSON.stringify(dataObj, null, 2) + ';\n', 'utf8');
+          fs.writeFileSync('website/pokemon_data.js', '// Generated from PokeRogue-Dex data. Licensed AGPL-3.0. See NOTICE.md and LICENSES/AGPL-3.0.txt.\nconst POKEMON_DATA = ' + JSON.stringify(dataObj, null, 2) + ';\n', 'utf8');
           console.log('Wrote website/pokemon_data.js');
           NODE
 
