@@ -8,7 +8,7 @@ Live site: <https://roundsalmon4.github.io/fusioncalc-web/>
 
 - Select two Pokémon and fuse them: each fused stat is the average of the two, rounded up
 - Fused typing: first type from Pokémon 1, extra type from the sacrifice, same as the in-game DNA Splicer
-- Fused sprite preview, tinted by the sacrifice's type
+- Palette-based fused sprite preview that remaps the primary sprite colors toward the sacrifice sprite palette, with a CSS tint fallback
 - Damage-taken tables for each panel and the fusion, with modeled type-based ability effects, passive (toggleable) and Tera applied
 - Ability effect summaries for active and passive abilities, including notes for conditional abilities that are not modeled in the type table
 - Tera Type selectors for either Pokémon and for the fusion
@@ -21,12 +21,14 @@ Live site: <https://roundsalmon4.github.io/fusioncalc-web/>
 - Click a name in an evolution line to jump straight to that Pokémon
 - Display options to hide any panel section you don't care about
 - Shareable fusion links and a Copy Link button for the current setup
+- Interface localization for English, French, German, and Spanish
 
 ## Limitations
 
 - Damage tables model type matchups and the ability effects implemented in `website/script.js`. Category-based reductions are approximated as general reductions, and conditional or move-dependent effects such as full-HP reductions, contact modifiers, weather, held items, and movepools are not modeled.
 - Natures are displayed for reference only and are not applied to stats.
-- Fused sprites are a tinted preview using the primary Pokémon's sprite, not exact in-game fusion sprites.
+- Fused sprites approximate the in-game palette transfer using the primary sprite and the sacrifice sprite palette, with a CSS tint fallback when canvas pixel access is unavailable.
+- Interface labels are localized, but Pokémon, ability, nature, and type names from the bundled data remain English.
 
 ## Usage
 
