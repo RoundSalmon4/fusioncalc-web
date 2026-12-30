@@ -527,6 +527,26 @@ h4 {
 .double { color: #ffe66d; }
 .normal-dmg { color: #e0e0e0; }
 
+/* Footer */
+.site-footer {
+    max-width: 1400px;
+    margin: 20px auto 0;
+    padding: 15px 20px;
+    border-top: 1px solid #444;
+    color: #aaa;
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 4px 0;
+}
+
+.site-footer a {
+    color: #4ecdc4;
+}
+
 /* Status Bar */
 .status-bar {
     position: fixed;

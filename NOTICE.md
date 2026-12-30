@@ -3,10 +3,12 @@
 ## Acknowledgments
 
 - **Scarecrow-g59/pokerogue-fusion**: original fusion calculator, <https://github.com/Scarecrow-g59/pokerogue-fusion>
-- **PokéRogue**: core game that inspired this project, <https://github.com/pagefaultgames/pokerogue>
-- **Search Dex by Sandstormer**: source used to build pokemon_data, <https://github.com/Sandstormer>
+- **PokéRogue**: core game and source of sprites and game data, <https://github.com/pagefaultgames/pokerogue>
+- **PokeRogue-Dex (PokeRogue SearchDex) by Sandstormer**: source used to generate pokemon_data and refresh sprites, <https://github.com/Sandstormer/PokeRogue-Dex>
 
 If you maintain any of these upstream projects, thank you! Please open an issue if any attribution or link needs adjustment.
+
+This is a fan-made tool and is not affiliated with or endorsed by Pokémon, Nintendo, Creatures, GAME FREAK, The Pokémon Company, or the PokéRogue developers.
 
 ## Licenses
 
@@ -24,6 +26,8 @@ This repo is a mix of my own work and third-party material:
 The images in `website/images/` are copied without modification from
 [PokeRogue-Dex](https://github.com/Sandstormer/PokeRogue-Dex), which
 sources them from [PokéRogue](https://github.com/pagefaultgames/pokerogue).
+The site applies a CSS tint in the browser for fusion previews; the sprite
+files in `website/images/` are unchanged.
 PokéRogue licenses its assets under
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 to the extent they are licensable, and all asset rights are retained by
@@ -40,13 +44,16 @@ repo), so the generated files carry the same license. The complete
 source is this repository: the workflow definition plus the upstream
 files it fetches at build time, pinned by the commit recorded in
 `data_version.txt`. The PokeRogue-Dex author explicitly allows using
-`pokedex_data.js` in derivative projects (see their README).
+part of its code, including `pokedex_data.js`, in derivative projects
+(see the [PokeRogue-Dex disclaimer](https://github.com/Sandstormer/PokeRogue-Dex#disclaimer)).
 
 The underlying game data (stats, types, abilities, evolutions) comes
 from PokéRogue; per its README, its auto-generated data files are
-released under CC0-1.0.
+released under CC0-1.0, while PokéRogue source code is licensed under
+AGPL-3.0-only. Documentation in the PokéRogue repository is licensed
+under CC BY-NC-SA 4.0.
 
-### My code
+### Calculator code
 
 Everything else is BSD 3-Clause, see [LICENSE](LICENSE). That includes
-the notice of the original pokerogue-fusion calculator I built on top of.
+the notice of the original pokerogue-fusion calculator this project is built on.

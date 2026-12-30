@@ -9,7 +9,8 @@ Live site: <https://roundsalmon4.github.io/fusioncalc-web/>
 - Select two Pokémon and fuse them: each fused stat is the average of the two, rounded up
 - Fused typing: first type from Pokémon 1, extra type from the sacrifice, same as the in-game DNA Splicer
 - Fused sprite preview, tinted by the sacrifice's type
-- Damage-taken tables for each panel and the fusion, with active ability, passive (toggleable) and Tera applied
+- Damage-taken tables for each panel and the fusion, with modeled type-based ability effects, passive (toggleable) and Tera applied
+- Ability effect summaries for active and passive abilities, including notes for conditional abilities that are not modeled in the type table
 - Tera Type selectors for either Pokémon and for the fusion
 - Active ability and nature pickers (natures are shown for reference only, not applied to stats)
 - Wonder Guard handled like in game: base HP shown as-is with a "(Max HP: 1)" note
@@ -20,6 +21,12 @@ Live site: <https://roundsalmon4.github.io/fusioncalc-web/>
 - Click a name in an evolution line to jump straight to that Pokémon
 - Display options to hide any panel section you don't care about
 - Shareable fusion links and a Copy Link button for the current setup
+
+## Limitations
+
+- Damage tables model type matchups and the ability effects implemented in `website/script.js`. Category-based reductions are approximated as general reductions, and conditional or move-dependent effects such as full-HP reductions, contact modifiers, weather, held items, and movepools are not modeled.
+- Natures are displayed for reference only and are not applied to stats.
+- Fused sprites are a tinted preview using the primary Pokémon's sprite, not exact in-game fusion sprites.
 
 ## Usage
 
@@ -43,7 +50,7 @@ npm test
 
 ## Data Source
 
-Stats, types, abilities, passives and sprites come from [PokeRogue-Dex](https://github.com/Sandstormer/PokeRogue-Dex), which is built from the PokéRogue game source. See [NOTICE.md](NOTICE.md) for licensing details.
+Stats, types, abilities, passives, evolution data, and sprites come from [PokeRogue-Dex](https://github.com/Sandstormer/PokeRogue-Dex) (PokeRogue SearchDex), which is generated from the PokéRogue game source. See [NOTICE.md](NOTICE.md) for licensing details.
 
 ## Technologies
 
@@ -53,7 +60,6 @@ Stats, types, abilities, passives and sprites come from [PokeRogue-Dex](https://
 
 ## License
 
-BSD 3-Clause, see [LICENSE](LICENSE). The bundled sprites and the
-generated Pokédex data come from PokéRogue / PokeRogue-Dex under their
-own licenses (CC BY-NC-SA 4.0 and AGPL-3.0); details in
-[NOTICE.md](NOTICE.md).
+The calculator code in this repository is BSD 3-Clause, see [LICENSE](LICENSE). It is based on [Scarecrow-g59/pokerogue-fusion](https://github.com/Scarecrow-g59/pokerogue-fusion).
+
+Bundled sprites in `website/images/` come from PokéRogue via PokeRogue-Dex and are licensed CC BY-NC-SA 4.0 to the extent the assets are licensable. Generated data in `pokemon_data.csv` and `website/pokemon_data.js` derives from PokeRogue-Dex and is licensed AGPL-3.0. See [NOTICE.md](NOTICE.md) for full attribution, upstream links, and license details. The corresponding source for the generated data is this repository plus the upstream files fetched by `.github/workflows/update-data.yml`, pinned in `data_version.txt`.

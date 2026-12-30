@@ -1,3 +1,4 @@
+// Generated from PokeRogue-Dex data. Licensed AGPL-3.0. See NOTICE.md and LICENSES/AGPL-3.0.txt.
 const POKEMON_DATA = {
   "Bulbasaur": {
     "id": 1,
