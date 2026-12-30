@@ -299,6 +299,111 @@ function loadSavedSettings() {
     }
 }
 
+function loadStateFromUrl() {
+    let params;
+    try {
+        params = new URLSearchParams(window.location.search);
+    } catch (error) {
+        return;
+    }
+    if (![...params.keys()].length) return;
+
+    for (const [panel, key] of [['p1', 'p1'], ['p2', 'p2']]) {
+        const name = params.get(key);
+        if (!name || !Object.prototype.hasOwnProperty.call(pokemonData, name)) continue;
+        const pokemon = { ...pokemonData[name], name };
+        if (panel === 'p1') selectedP1 = pokemon;
+        else selectedP2 = pokemon;
+        document.getElementById(`title-${panel}`).textContent = name;
+        populateActiveAbilityDropdown(pokemon, panel);
+    }
+
+    if (selectedP1) {
+        const ability1 = params.get('a1');
+        const nature1 = params.get('n1');
+        const tera1 = params.get('t1');
+        if (ability1) setSelectValue('activeAbility1', ability1);
+        if (nature1) setSelectValue('activeNature', nature1);
+        if (tera1) setSelectValue('teraType1', tera1);
+    }
+    if (selectedP2) {
+        const ability2 = params.get('a2');
+        const nature2 = params.get('n2');
+        const tera2 = params.get('t2');
+        if (ability2) setSelectValue('activeAbility', ability2);
+        if (nature2) setSelectValue('activeNature2', nature2);
+        if (tera2) setSelectValue('teraType2', tera2);
+    }
+    const teraFusion = params.get('tf');
+    if (teraFusion) setSelectValue('teraTypeFusion', teraFusion);
+
+    for (const [id, key] of [
+        ['flipStatChallenge', 'flip'],
+        ['inverseBattle', 'inv'],
+        ['passiveActive', 'passive']
+    ]) {
+        const value = params.get(key);
+        if (value === '0' || value === '1') {
+            document.getElementById(id).checked = value === '1';
+        }
+    }
+
+    if (selectedP1) renderPanel('p1');
+    if (selectedP2) renderPanel('p2');
+    if (selectedP1 && selectedP2) {
+        fuse();
+    } else if (selectedP1 || selectedP2) {
+        clearFusion();
+    }
+}
+
+function updateUrlState() {
+    try {
+        if (!window.history || !window.history.replaceState) return;
+        const params = new URLSearchParams();
+        if (selectedP1) {
+            params.set('p1', selectedP1.name || '');
+            const ability1 = document.getElementById('activeAbility1')?.value;
+            const nature1 = document.getElementById('activeNature')?.value;
+            const tera1 = document.getElementById('teraType1')?.value;
+            if (ability1) params.set('a1', ability1);
+            if (nature1) params.set('n1', nature1);
+            if (tera1) params.set('t1', tera1);
+        }
+        if (selectedP2) {
+            params.set('p2', selectedP2.name || '');
+            const ability2 = document.getElementById('activeAbility')?.value;
+            const nature2 = document.getElementById('activeNature2')?.value;
+            const tera2 = document.getElementById('teraType2')?.value;
+            if (ability2) params.set('a2', ability2);
+            if (nature2) params.set('n2', nature2);
+            if (tera2) params.set('t2', tera2);
+        }
+        const teraFusion = document.getElementById('teraTypeFusion')?.value;
+        if (teraFusion) params.set('tf', teraFusion);
+        if (selectedP1 || selectedP2) {
+            params.set('flip', document.getElementById('flipStatChallenge')?.checked ? '1' : '0');
+            params.set('inv', document.getElementById('inverseBattle')?.checked ? '1' : '0');
+            params.set('passive', document.getElementById('passiveActive')?.checked ? '1' : '0');
+        }
+        const query = params.toString();
+        const url = `${window.location.pathname}${query ? `?${query}` : ''}${window.location.hash}`;
+        window.history.replaceState(null, '', url);
+    } catch (error) {
+        // Ignore history failures in restricted contexts such as file://.
+    }
+}
+
+async function copyShareLink() {
+    updateUrlState();
+    try {
+        await navigator.clipboard.writeText(window.location.href);
+        setStatus('Fusion link copied to clipboard');
+    } catch (error) {
+        setStatus('Copy the URL from the address bar to share this fusion');
+    }
+}
+
 function updateFilterButtonState() {
     const button = document.getElementById('filtersBtn');
     if (!button) return;
@@ -970,6 +1075,7 @@ function selectPokemon(name, listId, event) {
     renderPanel(panel);
     clearFusion();
     setStatus(`Selected ${name}`);
+    updateUrlState();
 }
 
 function setupEvolutionLinks(panel) {
@@ -1003,6 +1109,7 @@ function setupEvolutionLinks(panel) {
                 });
                 
                 setStatus(`Selected ${name}`);
+                updateUrlState();
             } else {
                 setStatus(`Pokemon ${name} not found in data`);
             }
@@ -1106,6 +1213,7 @@ function swap() {
         clearFusion();
     }
     setStatus('Swapped Pokémon');
+    updateUrlState();
 }
 
 function clearSelections() {
@@ -1121,6 +1229,7 @@ function clearSelections() {
     populateList('list-p1', '');
     populateList('list-p2', '');
     setStatus('Ready');
+    updateUrlState();
 }
 
 function initNatures() {
@@ -1470,9 +1579,6 @@ function init() {
     loadSavedSettings();
 
     // Populate lists
-    populateList('list-p1');
-    populateList('list-p2');
-    
     // Initialize filters
     initFilters();
     updateFilterButtonState();
@@ -1482,6 +1588,11 @@ function init() {
     
     // Initialize Tera types
     initTeraTypes();
+
+    // Restore shared state from URL and populate lists
+    loadStateFromUrl();
+    populateList('list-p1');
+    populateList('list-p2');
     
     // Sprite error handler (capture phase: error doesn't bubble from <img>)
     document.addEventListener('error', (e) => {
@@ -1511,6 +1622,7 @@ function init() {
     document.getElementById('fuseBtn').addEventListener('click', fuse);
     document.getElementById('swapBtn').addEventListener('click', swap);
     document.getElementById('clearBtn').addEventListener('click', clearSelections);
+    document.getElementById('copyLinkBtn').addEventListener('click', copyShareLink);
     document.getElementById('displayOptionsBtn').addEventListener('click', toggleDisplayOptions);
     document.getElementById('closeOptionsBtn').addEventListener('click', toggleDisplayOptions);
     document.getElementById('resetOptionsBtn').addEventListener('click', resetDisplayOptions);
@@ -1536,24 +1648,28 @@ function init() {
     document.getElementById('activeAbility').addEventListener('change', () => {
         renderPanel('p2');
         if (hasFusion) fuse();
+        updateUrlState();
     });
     
     // Active ability selector (Pokemon 1)
     document.getElementById('activeAbility1').addEventListener('change', () => {
         renderPanel('p1');
         if (hasFusion) fuse();
+        updateUrlState();
     });
     
     // Active nature selector (Pokemon 1)
     document.getElementById('activeNature').addEventListener('change', () => {
         renderPanel('p1');
         if (hasFusion) fuse();
+        updateUrlState();
     });
     
     // Active nature selector (Pokemon 2)
     document.getElementById('activeNature2').addEventListener('change', () => {
         renderPanel('p2');
         if (hasFusion) fuse();
+        updateUrlState();
     });
     
     // Challenge toggles
@@ -1561,6 +1677,7 @@ function init() {
         document.getElementById(toggleId).addEventListener('change', () => {
             refreshDisplay();
             saveSettings();
+            updateUrlState();
         });
     }
     
@@ -1568,15 +1685,18 @@ function init() {
     document.getElementById('teraType1').addEventListener('change', () => {
         renderPanel('p1');
         if (hasFusion) fuse();
+        updateUrlState();
     });
     
     document.getElementById('teraType2').addEventListener('change', () => {
         renderPanel('p2');
         if (hasFusion) fuse();
+        updateUrlState();
     });
     
     document.getElementById('teraTypeFusion').addEventListener('change', () => {
         if (hasFusion) fuse();
+        updateUrlState();
     });
     
     // Display options
@@ -1588,7 +1708,7 @@ function init() {
         });
     });
     
-    setStatus('Ready - Select two Pokémon and click Fuse');
+    if (!hasFusion) setStatus('Ready - Select two Pokémon and click Fuse');
 }
 
 // Start when DOM is ready

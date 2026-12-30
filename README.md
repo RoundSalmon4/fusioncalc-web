@@ -19,6 +19,7 @@ Live site: <https://roundsalmon4.github.io/fusioncalc-web/>
 - Sort by ID, BST, name, or any individual stat
 - Click a name in an evolution line to jump straight to that Pokémon
 - Display options to hide any panel section you don't care about
+- Shareable fusion links and a Copy Link button for the current setup
 
 ## Usage
 
