@@ -685,6 +685,10 @@ function renderPokemonDetails(pokemon, panelKey, isFusion = false) {
     // Abilities
     if (opts.abilities && activeAbility) {
         html += `<div class="ability-line"><span class="ability-label">Active:</span> ${escapeHtml(activeAbility)}</div>`;
+        const effect = getAbilityEffectInfo(activeAbility);
+        if (effect.parts.length > 0) {
+            html += `<div class="ability-line"><span class="ability-label">Active Effect:</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
+        }
     }
     if (activeNature && natureEffect) {
         const inc = natureEffect.increases;
@@ -698,6 +702,12 @@ function renderPokemonDetails(pokemon, panelKey, isFusion = false) {
     }
     if (opts.passive && pokemon.passive) {
         html += `<div class="passive-line"><span class="ability-label">Passive:</span> ${escapeHtml(pokemon.passive)} (${passiveOn ? 'active' : 'inactive'})</div>`;
+        if (passiveOn) {
+            const effect = getAbilityEffectInfo(pokemon.passive);
+            if (effect.parts.length > 0) {
+                html += `<div class="ability-line"><span class="ability-label">Passive Effect:</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
+            }
+        }
     }
     
     // BST
