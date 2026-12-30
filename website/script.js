@@ -37,7 +37,7 @@ const FILTER_STATE = {
     sortKey: 'ID',
     sortAsc: true,
     genFilter: 0,
-    typeFilter: { mode: 'any', typeA: '', typeB: '' },
+    typeFilter: { mode: 'mono', typeA: '', typeB: '' },
     damageFilters: [],
     rules: {
         'HP': { on: false, op: '>=', value: 0 },
@@ -1151,7 +1151,14 @@ function refreshDisplay() {
 
 // ===== FILTERS =====
 function toggleFiltersModal() {
-    toggleModal('filtersModal');
+    const modal = document.getElementById('filtersModal');
+    if (!modal) return;
+    if (modal.classList.contains('show')) {
+        closeModal('filtersModal');
+    } else {
+        syncFilterUIFromState();
+        openModal('filtersModal');
+    }
 }
 
 function updateTypeFilterUI() {
@@ -1172,6 +1179,33 @@ function updateTypeFilterUI() {
         typeB.style.opacity = '1';
         typeHelp.textContent = 'Matches if either Type A or Type B is present';
     }
+}
+
+function syncFilterUIFromState() {
+    document.getElementById('filterEnabled').checked = FILTER_STATE.enabled;
+    document.getElementById('filterScope').value = FILTER_STATE.scope;
+    document.getElementById('sortKey').value = FILTER_STATE.sortKey;
+    document.getElementById('sortOrder').value = FILTER_STATE.sortAsc ? 'asc' : 'desc';
+    document.getElementById('genFilter').value = String(FILTER_STATE.genFilter);
+    document.getElementById('typeMode').value = FILTER_STATE.typeFilter.mode;
+    document.getElementById('typeA').value = FILTER_STATE.typeFilter.typeA || '';
+    document.getElementById('typeB').value = FILTER_STATE.typeFilter.typeB || '';
+
+    document.querySelectorAll('#statFilters .stat-filter-row').forEach(row => {
+        const checkbox = row.querySelector('input[type="checkbox"]');
+        const stat = checkbox.dataset.stat;
+        const rule = FILTER_STATE.rules[stat];
+        checkbox.checked = rule.on;
+        row.querySelector('.stat-op').value = rule.op;
+        row.querySelector('input[type="number"]').value = rule.value;
+    });
+
+    const damageList = document.getElementById('damageFiltersList');
+    damageList.innerHTML = '';
+    FILTER_STATE.damageFilters.forEach(filter => {
+        damageList.appendChild(createDamageFilterRow(filter));
+    });
+    updateTypeFilterUI();
 }
 
 function createDamageFilterRow(filter = null) {
@@ -1254,6 +1288,7 @@ function initFilters() {
         
         statFiltersEl.appendChild(row);
     }
+    syncFilterUIFromState();
 }
 
 function applyFilters() {
@@ -1306,25 +1341,7 @@ function clearFilters() {
         FILTER_STATE.rules[stat] = { on: false, op: '>=', value: 0 };
     }
     
-    // Reset UI
-    document.getElementById('filterEnabled').checked = false;
-    document.getElementById('filterScope').value = 'both';
-    document.getElementById('sortKey').value = 'ID';
-    document.getElementById('sortOrder').value = 'asc';
-    document.getElementById('genFilter').value = '0';
-    document.getElementById('typeMode').value = 'mono';
-    document.getElementById('typeA').value = '';
-    document.getElementById('typeB').value = '';
-    document.getElementById('damageFiltersList').innerHTML = '';
-    
-    document.querySelectorAll('#statFilters .stat-filter-row').forEach(row => {
-        const stat = row.querySelector('input[type="checkbox"]').dataset.stat;
-        row.querySelector('input[type="checkbox"]').checked = false;
-        row.querySelector('.stat-op').value = '>=';
-        row.querySelector('input[type="number"]').value = '0';
-    });
-    
-    updateTypeFilterUI();
+    syncFilterUIFromState();
     
     populateList('list-p1', document.getElementById('search-p1').value);
     populateList('list-p2', document.getElementById('search-p2').value);
