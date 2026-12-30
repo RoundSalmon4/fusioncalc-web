@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "node tests/site_logic.test.js"
+    "test": "node tests/site_logic.test.js && node tests/data_integrity.test.js"
   },
   "keywords": [],
   "author": "roundsalmon4",
