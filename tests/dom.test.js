@@ -112,6 +112,7 @@ async function check(name, fn) {
     assert.strictEqual(doc.getElementById('inverseBattle').checked, true);
     assert.strictEqual(doc.getElementById('passiveActive').checked, false);
     assert.ok(doc.getElementById('fusion-details').innerHTML.length > 0);
+    assert.strictEqual(doc.querySelector('#fusion-details .fusion-sprite').getAttribute('title'), 'Fusion sprite preview');
     assert.ok(doc.getElementById('status-bar').textContent.includes('Fused: Bulbasaur + Charmander'));
   });
 
