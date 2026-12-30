@@ -77,6 +77,13 @@ check('fusion typing matches game inheritance rules', () => {
   assert.strictEqual(JSON.stringify(api.computeFusedTyping('Normal', '', 'Ghost', 'Dark')), JSON.stringify({ fusedType1: 'Normal', fusedType2: 'Dark' }));
 });
 
+check('initial filter state matches visible filter controls', () => {
+  assert.strictEqual(api.FILTER_STATE.typeFilter.mode, 'mono');
+  assert.strictEqual(api.FILTER_STATE.typeFilter.typeA, '');
+  assert.strictEqual(api.FILTER_STATE.scope, 'both');
+  assert.strictEqual(api.FILTER_STATE.sortKey, 'ID');
+});
+
 check('generation lookup uses boundaries and overrides', () => {
   assert.strictEqual(api.idToGen(1), 1);
   assert.strictEqual(api.idToGen(151), 1);
