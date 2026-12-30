@@ -30,7 +30,7 @@ vm.runInContext(
   scriptText +
     `\nglobalThis.__testExports = {\n` +
     `  avgRound, computeFusedTyping, calculateTypeEffectiveness, pokemonPassesFilters,\n` +
-    `  idToGen, updateTypeFilterUI, FILTER_STATE, invertValue\n` +
+    `  idToGen, updateTypeFilterUI, getAbilityEffectInfo, FILTER_STATE, invertValue\n` +
     `};\n`,
   context
 );
@@ -114,6 +114,18 @@ check('modeled abilities match upstream values', () => {
   assert.strictEqual(fluffy.Fire, 4);
   const purifyingSalt = api.calculateTypeEffectiveness('Psychic', '', 'Purifying Salt');
   assert.strictEqual(purifyingSalt.Ghost, 1);
+});
+
+check('conditional and unmodeled ability notes are reported without changing type chart', () => {
+  elements.inverseBattle.checked = false;
+  for (const ability of ['Multiscale', 'Shadow Shield', 'Tera Shell', 'Magic Guard', 'Punk Rock']) {
+    const eff = api.calculateTypeEffectiveness('Grass', '', ability);
+    assert.strictEqual(eff.Fire, 2);
+    const info = api.getAbilityEffectInfo(ability);
+    assert.ok(info.parts.some(part => part.includes('not shown in type table')));
+  }
+  const unknown = api.getAbilityEffectInfo('Overgrow');
+  assert.ok(unknown.parts.includes('not modeled in damage table'));
 });
 
 check('dual type filter matches dual types and exact pairs', () => {

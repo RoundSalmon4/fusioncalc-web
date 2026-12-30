@@ -217,6 +217,11 @@ const ABILITY_EFFECTS = {
     'ICE SCALES': { halveSpecial: 0.5 },
     'FUR COAT': { halvePhysical: 0.5 },
     'FLUFFY': { multiply: { Fire: 2 }, note: 'contact moves deal half damage (not shown in type table)' },
+    'MULTISCALE': { note: 'halves damage from moves at full HP (not shown in type table)' },
+    'SHADOW SHIELD': { note: 'halves damage from moves at full HP (not shown in type table)' },
+    'TERA SHELL': { note: 'caps type effectiveness at 0.5x at full HP (not shown in type table)' },
+    'MAGIC GUARD': { note: 'prevents indirect damage (not shown in type table)' },
+    'PUNK ROCK': { note: 'halves sound-based move damage (not shown in type table)' },
     'EELEVATE': { immunities: ['Ground'] }
 };
 
@@ -580,6 +585,39 @@ function renderPokemonDetails(pokemon, panelKey, isFusion = false) {
     return html;
 }
 
+function getAbilityEffectInfo(ability) {
+    const abilityUpper = (ability || '').toUpperCase();
+    const eff = ABILITY_EFFECTS[abilityUpper];
+    const parts = [];
+    let noteTitle = '';
+    if (eff) {
+        if (eff.immunities) parts.push(`immunities: ${eff.immunities.join(', ')}`);
+        if (eff.halve) parts.push(`halves: ${eff.halve.join(', ')}`);
+        if (eff.multiply) {
+            const items = [];
+            for (const [t, m] of Object.entries(eff.multiply)) items.push(t + ' ' + m + 'x');
+            parts.push('increased damage taken: ' + items.join(', '));
+        }
+        if (eff.halveSpecial) {
+            parts.push('halves special damage');
+            noteTitle = ' title="Reduces special damage by 50%. Shown as general reduction since move category is unknown."';
+        }
+        if (eff.halvePhysical) {
+            parts.push('halves physical damage');
+            noteTitle = ' title="Reduces physical damage by 50%. Shown as general reduction since move category is unknown."';
+        }
+        if (eff.halveSuperEffective) parts.push('reduces super-effective by 25%');
+        if (eff.note) parts.push(eff.note);
+    }
+    if (abilityUpper === 'WONDER GUARD') {
+        parts.push('immune to all non-super-effective');
+    }
+    if (!eff && abilityUpper !== 'WONDER GUARD') {
+        parts.push('not modeled in damage table');
+    }
+    return { parts, noteTitle };
+}
+
 function renderFusionDetails(p1, p2) {
     if (!p1 || !p2) return '<p>Select two Pokémon and click Fuse...</p>';
     
@@ -657,40 +695,19 @@ function renderFusionDetails(p1, p2) {
             html += `<div class="ability-line"><span class="ability-label">Hidden:</span> ${escapeHtml(hiddenAbility)}</div>`;
         }
         if (opts.ability_effects && activeAbility) {
-            const eff = ABILITY_EFFECTS[activeAbility.toUpperCase()];
-            let parts = [];
-            let iceScalesNote = '';
-            if (eff) {
-                if (eff.immunities) parts.push(`immunities: ${eff.immunities.join(', ')}`);
-                if (eff.halve) parts.push(`halves: ${eff.halve.join(', ')}`);
-                if (eff.multiply) {
-                    const items = [];
-                    for (const [t, m] of Object.entries(eff.multiply)) items.push(t + ' ' + m + 'x');
-                    parts.push('increased damage taken: ' + items.join(', '));
-                }
-                if (eff.halveSpecial) {
-                    parts.push(`halves special damage`);
-                    iceScalesNote = ' title="Reduces special damage by 50%. Shown as general reduction since move category is unknown."';
-                }
-                if (eff.halvePhysical) {
-                    parts.push(`halves physical damage`);
-                    iceScalesNote = ' title="Reduces physical damage by 50%. Shown as general reduction since move category is unknown."';
-                }
-                if (eff.halveSuperEffective) parts.push(`reduces super-effective by 25%`);
-                if (eff.note) parts.push(eff.note);
-            }
-            if (activeAbility.toUpperCase() === 'WONDER GUARD') {
-                parts.push('immune to all non-super-effective');
-            }
-            if (!eff && activeAbilityUpper !== 'WONDER GUARD') {
-                parts.push('not modeled in damage table');
-            }
-            if (parts.length > 0) {
-                html += `<div class="ability-line"><span class="ability-label">Active Effect:</span> <span${iceScalesNote}>${escapeHtml(parts.join('; '))}</span></div>`;
+            const effect = getAbilityEffectInfo(activeAbility);
+            if (effect.parts.length > 0) {
+                html += `<div class="ability-line"><span class="ability-label">Active Effect:</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
             }
         }
         if (passiveAbility) {
             html += `<div class="passive-line"><span class="ability-label">Passive:</span> ${escapeHtml(passiveAbility)} (${passiveOn ? 'active' : 'inactive'})</div>`;
+            if (opts.ability_effects && passiveOn) {
+                const effect = getAbilityEffectInfo(passiveAbility);
+                if (effect.parts.length > 0) {
+                    html += `<div class="ability-line"><span class="ability-label">Passive Effect:</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
+                }
+            }
         }
     }
     

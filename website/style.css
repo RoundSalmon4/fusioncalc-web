@@ -432,6 +432,7 @@ h4 {
 .type-badge.dark { background: #705746; }
 .type-badge.steel { background: #B7B7CE; }
 .type-badge.fairy { background: #D685AD; }
+.type-badge.stellar { background: #555; color: white; }
 
 .stat-line {
     display: flex;
