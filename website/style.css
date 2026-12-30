@@ -299,7 +299,12 @@ h4 {
 }
 
 .pokemon-list-note {
+    position: sticky;
+    top: 0;
+    z-index: 1;
     padding: 10px 12px;
+    border-bottom: 1px solid #444;
+    background: #2a2a2a;
     color: #aaa;
     font-size: 12px;
     line-height: 1.4;
