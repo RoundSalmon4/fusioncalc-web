@@ -27,6 +27,30 @@ body {
     position: absolute;
     top: 20px;
     right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.language-selector select {
+    padding: 6px 8px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    background: #3a3a3a;
+    color: #e0e0e0;
+    font-size: 12px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 .external-link {
@@ -381,6 +405,19 @@ h4 {
     image-rendering: pixelated;
 }
 
+.fusion-sprite canvas {
+    display: none;
+    margin: 0 auto;
+}
+
+.fusion-sprite.fusion-enhanced canvas {
+    display: block;
+}
+
+.fusion-sprite.fusion-enhanced img {
+    display: none;
+}
+
 .wonder-guard-note {
     color: #ff6b6b;
     font-size: 0.85em;
@@ -623,7 +660,7 @@ h4 {
     .top-links {
         position: static;
         margin-bottom: 10px;
-        text-align: right;
+        justify-content: flex-end;
     }
 
     .main-content {

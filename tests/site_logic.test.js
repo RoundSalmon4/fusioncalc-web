@@ -4,7 +4,9 @@ const path = require('path');
 const vm = require('vm');
 
 const scriptPath = path.join(__dirname, '..', 'website', 'script.js');
+const translationsPath = path.join(__dirname, '..', 'website', 'translations.js');
 const scriptText = fs.readFileSync(scriptPath, 'utf8');
+const translationsText = fs.readFileSync(translationsPath, 'utf8');
 
 const elements = {
   inverseBattle: { checked: false },
@@ -27,10 +29,11 @@ const context = vm.createContext({
 });
 
 vm.runInContext(
-  scriptText +
+  translationsText + '\n' + scriptText +
     `\nglobalThis.__testExports = {\n` +
     `  avgRound, computeFusedTyping, calculateTypeEffectiveness, pokemonPassesFilters,\n` +
-    `  idToGen, updateTypeFilterUI, getAbilityEffectInfo, FILTER_STATE, invertValue\n` +
+    `  idToGen, updateTypeFilterUI, getAbilityEffectInfo, extractDominantPalette,\n` +
+    `  recolorFusionPixels, FILTER_STATE, invertValue, UI_TRANSLATIONS\n` +
     `};\n`,
   context
 );
@@ -64,6 +67,19 @@ function resetFilters() {
   elements.flipStatChallenge.checked = false;
   elements.inverseBattle.checked = false;
 }
+
+check('all translation dictionaries share the same keys', () => {
+  const baseKeys = Object.keys(api.UI_TRANSLATIONS.en).sort();
+  for (const language of ['fr', 'de', 'es']) {
+    assert.deepStrictEqual(Object.keys(api.UI_TRANSLATIONS[language]).sort(), baseKeys);
+  }
+  for (const language of ['en', 'fr', 'de', 'es']) {
+    for (const [key, value] of Object.entries(api.UI_TRANSLATIONS[language])) {
+      assert.strictEqual(typeof value, 'string', `${language}.${key} must be a string`);
+      assert.ok(value.length > 0, `${language}.${key} must not be empty`);
+    }
+  }
+});
 
 check('stat averaging rounds up', () => {
   assert.strictEqual(api.avgRound(45, 60), 53);
@@ -133,6 +149,26 @@ check('conditional and unmodeled ability notes are reported without changing typ
   }
   const unknown = api.getAbilityEffectInfo('Overgrow');
   assert.ok(unknown.parts.includes('not modeled in damage table'));
+});
+
+check('fusion palette extraction and recoloring work', () => {
+  const pixels = new Uint8ClampedArray([
+    255, 0, 0, 255,
+    250, 0, 0, 255,
+    0, 0, 255, 255,
+    0, 255, 0, 255,
+    10, 10, 10, 0
+  ]);
+  const palette = api.extractDominantPalette(pixels);
+  assert.ok(palette.length > 0 && palette.length <= 4);
+  assert.ok(palette.some(color => color[0] > 200 && color[2] < 30));
+
+  const recolored = api.recolorFusionPixels(
+    new Uint8ClampedArray([255, 0, 0, 255, 0, 0, 0, 0]),
+    [[255, 0, 0]],
+    [[0, 0, 255]]
+  );
+  assert.deepStrictEqual(Array.from(recolored), [0, 0, 255, 255, 0, 0, 0, 0]);
 });
 
 check('dual type filter matches dual types and exact pairs', () => {

@@ -7,6 +7,7 @@ const root = path.join(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8')
   .replace(/<script[\s\S]*?<\/script>/g, '');
 const dataScript = fs.readFileSync(path.join(root, 'website', 'pokemon_data.js'), 'utf8');
+const translationsScript = fs.readFileSync(path.join(root, 'website', 'translations.js'), 'utf8');
 const siteScript = fs.readFileSync(path.join(root, 'website', 'script.js'), 'utf8');
 
 const wait = (ms) => new Promise(resolve => setTimeout(resolve, ms));
@@ -28,7 +29,7 @@ async function createApp(url = 'https://example.test/') {
     },
     configurable: true
   });
-  window.eval(`${dataScript}\n${siteScript}\ninit();`);
+  window.eval(`${dataScript}\n${translationsScript}\n${siteScript}\ninit();`);
   return { dom, window, document: window.document, copied };
 }
 
@@ -201,6 +202,28 @@ async function check(name, fn) {
     modal.dispatchEvent(new app.window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
     assert.ok(!modal.classList.contains('show'));
     assert.strictEqual(doc.activeElement, opener);
+  });
+
+  await check('language selector translates interface and persists choice', async () => {
+    const app = await createApp();
+    const doc = app.document;
+    const languageSelect = doc.getElementById('languageSelect');
+    assert.strictEqual(languageSelect.value, 'en');
+    assert.strictEqual(doc.getElementById('fuseBtn').textContent, 'Fuse');
+
+    languageSelect.value = 'fr';
+    languageSelect.dispatchEvent(new app.window.Event('change', { bubbles: true }));
+    assert.strictEqual(doc.documentElement.lang, 'fr');
+    assert.strictEqual(doc.querySelector('h1').textContent, 'Calculateur de fusion PokéRogue');
+    assert.strictEqual(doc.getElementById('fuseBtn').textContent, 'Fusionner');
+    assert.strictEqual(doc.getElementById('status-bar').textContent, 'Prêt - Sélectionnez deux Pokémon et cliquez sur Fusionner');
+    assert.strictEqual(JSON.parse(app.window.localStorage.getItem('fusioncalc.settings.v1')).language, 'fr');
+
+    languageSelect.value = 'de';
+    languageSelect.dispatchEvent(new app.window.Event('change', { bubbles: true }));
+    assert.strictEqual(doc.documentElement.lang, 'de');
+    assert.strictEqual(doc.getElementById('fuseBtn').textContent, 'Fusionieren');
+    assert.ok(doc.getElementById('typeHelp').textContent.includes('Filtert'));
   });
 
   console.log(`All ${passed} DOM tests passed.`);

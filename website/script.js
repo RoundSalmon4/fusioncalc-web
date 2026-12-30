@@ -12,7 +12,36 @@ let hasFusion = false;
 const baseEffectivenessCache = new Map();
 const MAX_VISIBLE_RESULTS = 250;
 const SETTINGS_STORAGE_KEY = 'fusioncalc.settings.v1';
+const SUPPORTED_LANGUAGES = ['en', 'fr', 'de', 'es'];
+const STAT_LABEL_KEYS = {
+    'HP': 'stat.HP',
+    'Attack': 'stat.Attack',
+    'Defense': 'stat.Defense',
+    'Sp. Atk': 'stat.SpAtk',
+    'Sp. Def': 'stat.SpDef',
+    'Speed': 'stat.Speed',
+    'BST': 'stat.BST',
+    'ID': 'stat.ID'
+};
+const spriteDataCache = new Map();
+let selectedLanguage = 'en';
+let fusionRenderId = 0;
 let modalReturnFocus = null;
+
+function t(key, vars = {}) {
+    const translations = typeof UI_TRANSLATIONS !== 'undefined' ? UI_TRANSLATIONS : {};
+    const language = translations[selectedLanguage] || {};
+    const fallback = translations.en || {};
+    let text = language[key] ?? fallback[key] ?? key;
+    for (const [name, value] of Object.entries(vars)) {
+        text = text.split(`{${name}}`).join(String(value));
+    }
+    return text;
+}
+
+function statLabel(stat) {
+    return t(STAT_LABEL_KEYS[stat] || stat);
+}
 
 // Generation boundaries and overrides
 const GEN_BOUNDARIES = [[1,151],[152,251],[252,386],[387,493],[494,649],[650,721],[722,809],[810,905],[906,1025]];
@@ -218,12 +247,12 @@ const ABILITY_EFFECTS = {
     'PRISM ARMOR': { halveSuperEffective: 0.75 },
     'ICE SCALES': { halveSpecial: 0.5 },
     'FUR COAT': { halvePhysical: 0.5 },
-    'FLUFFY': { multiply: { Fire: 2 }, note: 'contact moves deal half damage (not shown in type table)' },
-    'MULTISCALE': { note: 'halves damage from moves at full HP (not shown in type table)' },
-    'SHADOW SHIELD': { note: 'halves damage from moves at full HP (not shown in type table)' },
-    'TERA SHELL': { note: 'caps type effectiveness at 0.5x at full HP (not shown in type table)' },
-    'MAGIC GUARD': { note: 'prevents indirect damage (not shown in type table)' },
-    'PUNK ROCK': { note: 'halves sound-based move damage (not shown in type table)' },
+    'FLUFFY': { multiply: { Fire: 2 }, noteKey: 'ability.fluffyNote' },
+    'MULTISCALE': { noteKey: 'ability.multiscaleNote' },
+    'SHADOW SHIELD': { noteKey: 'ability.shadowShieldNote' },
+    'TERA SHELL': { noteKey: 'ability.teraShellNote' },
+    'MAGIC GUARD': { noteKey: 'ability.magicGuardNote' },
+    'PUNK ROCK': { noteKey: 'ability.punkRockNote' },
     'EELEVATE': { immunities: ['Ground'] }
 };
 
@@ -269,6 +298,7 @@ function saveSettings() {
         localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify({
             version: 1,
             displayOptions,
+            language: selectedLanguage,
             flipStatChallenge: document.getElementById('flipStatChallenge')?.checked ?? false,
             inverseBattle: document.getElementById('inverseBattle')?.checked ?? false,
             passiveActive: document.getElementById('passiveActive')?.checked ?? true
@@ -281,6 +311,9 @@ function saveSettings() {
 function loadSavedSettings() {
     const saved = readSavedSettings();
     if (!saved || typeof saved !== 'object') return;
+    if (typeof saved.language === 'string' && SUPPORTED_LANGUAGES.includes(saved.language)) {
+        selectedLanguage = saved.language;
+    }
     for (const panel of ['p1', 'p2', 'fusion']) {
         const savedPanel = saved.displayOptions && saved.displayOptions[panel];
         if (!savedPanel || typeof savedPanel !== 'object') continue;
@@ -398,9 +431,9 @@ async function copyShareLink() {
     updateUrlState();
     try {
         await navigator.clipboard.writeText(window.location.href);
-        setStatus('Fusion link copied to clipboard');
+        setStatus(t('status.linkCopied'));
     } catch (error) {
-        setStatus('Copy the URL from the address bar to share this fusion');
+        setStatus(t('status.linkCopyFallback'));
     }
 }
 
@@ -408,8 +441,54 @@ function updateFilterButtonState() {
     const button = document.getElementById('filtersBtn');
     if (!button) return;
     const active = FILTER_STATE.enabled;
-    button.textContent = active ? 'Filters (active)' : 'Filters';
+    button.textContent = active ? t('controls.filtersActive') : t('controls.filters');
     button.setAttribute('aria-pressed', active ? 'true' : 'false');
+}
+
+function applyTranslations() {
+    document.documentElement.lang = selectedLanguage;
+    document.title = t('app.title');
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+        const vars = {};
+        if (el.dataset.i18nN) vars.n = el.dataset.i18nN;
+        el.textContent = t(el.dataset.i18n, vars);
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        el.innerHTML = t(el.dataset.i18nHtml);
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        el.placeholder = t(el.dataset.i18nPlaceholder);
+    });
+    document.querySelectorAll('[data-i18n-title]').forEach(el => {
+        el.title = t(el.dataset.i18nTitle);
+    });
+    document.querySelectorAll('[data-i18n-aria-label]').forEach(el => {
+        el.setAttribute('aria-label', t(el.dataset.i18nAriaLabel));
+    });
+    const languageSelect = document.getElementById('languageSelect');
+    if (languageSelect) languageSelect.value = selectedLanguage;
+    updateFilterButtonState();
+    updateTypeFilterUI();
+    const statFiltersEl = document.getElementById('statFilters');
+    if (statFiltersEl && statFiltersEl.children.length) {
+        statFiltersEl.querySelectorAll('.stat-filter-row').forEach(row => {
+            const checkbox = row.querySelector('input[type="checkbox"]');
+            if (!checkbox) return;
+            const stat = checkbox.dataset.stat;
+            const label = statLabel(stat);
+            const labelEl = row.querySelector('label');
+            if (labelEl) labelEl.textContent = label;
+            checkbox.setAttribute('aria-label', t('filters.statEnabled', { stat: label }));
+            const operator = row.querySelector('.stat-op');
+            if (operator) operator.setAttribute('aria-label', t('filters.statOperator', { stat: label }));
+            const value = row.querySelector('input[type="number"]');
+            if (value) value.setAttribute('aria-label', t('filters.statValue', { stat: label }));
+        });
+        syncFilterUIFromState();
+    }
+    if (selectedP1) renderPanel('p1');
+    if (selectedP2) renderPanel('p2');
+    if (hasFusion && selectedP1 && selectedP2) fuse();
 }
 
 // ===== TYPE EFFECTIVENESS =====
@@ -571,7 +650,7 @@ function renderDamageTable(effectiveness) {
         types.sort();
         
         let label, cls;
-        if (val == 0) { label = 'Immune'; cls = 'immune'; }
+        if (val == 0) { label = t('panel.immune'); cls = 'immune'; }
         else if (val == 0.25) { label = '1/4x'; cls = 'half'; }
         else if (val == 0.5) { label = '1/2x'; cls = 'half'; }
         else if (val == 1) { label = '1x'; cls = 'normal-dmg'; }
@@ -609,15 +688,161 @@ function getFusionSprite(p1, p2) {
     if (!p1 || !p1.id || !p2 || !p2.id) return '';
 
     const imgId1 = p1.img || p1.id;
+    const imgId2 = p2.img || p2.id;
     const src1 = `website/images/${escapeHtml(imgId1)}_0.png`;
     const type1 = p2.type1 || '';
 
-    // Use hue rotation to shift toward Pokemon 2's type color
+    // Keep the CSS hue tint as an immediate fallback while the palette preview loads
     const hue = TYPE_HUE_ROTATIONS[type1] || 0;
 
-    return `<div class="pokemon-sprite" title="Fusion sprite (${escapeHtml(type1)} type tint)">
-        <img src="${src1}" alt="fusion" style="filter: sepia(0.3) saturate(2) hue-rotate(${hue}deg);">
+    return `<div class="pokemon-sprite fusion-sprite" data-fusion-p1="${escapeHtml(imgId1)}" data-fusion-p2="${escapeHtml(imgId2)}" title="${escapeHtml(t('fusion.spriteTitle', { type: type1 }))}">
+        <img src="${src1}" alt="fusion" class="fusion-fallback" style="filter: sepia(0.3) saturate(2) hue-rotate(${hue}deg);">
     </div>`;
+}
+
+function colorDistance(c1, c2) {
+    const dr = c1[0] - c2[0];
+    const dg = c1[1] - c2[1];
+    const db = c1[2] - c2[2];
+    return Math.sqrt(dr * dr * 0.3 + dg * dg * 0.59 + db * db * 0.11);
+}
+
+function extractDominantPalette(pixels) {
+    const buckets = new Map();
+    for (let i = 0; i < pixels.length; i += 4) {
+        if (pixels[i + 3] < 128) continue;
+        const r = pixels[i];
+        const g = pixels[i + 1];
+        const b = pixels[i + 2];
+        const key = ((r >> 4) << 8) | ((g >> 4) << 4) | (b >> 4);
+        let bucket = buckets.get(key);
+        if (!bucket) {
+            bucket = { count: 0, r: 0, g: 0, b: 0 };
+            buckets.set(key, bucket);
+        }
+        bucket.count += 1;
+        bucket.r += r;
+        bucket.g += g;
+        bucket.b += b;
+    }
+    return Array.from(buckets.values())
+        .map(bucket => ({
+            count: bucket.count,
+            r: Math.round(bucket.r / bucket.count),
+            g: Math.round(bucket.g / bucket.count),
+            b: Math.round(bucket.b / bucket.count)
+        }))
+        .sort((a, b) => b.count - a.count)
+        .slice(0, 4)
+        .map(color => [color.r, color.g, color.b]);
+}
+
+function recolorFusionPixels(sourcePixels, sourcePalette, fusionPalette) {
+    if (!sourcePalette.length || !fusionPalette.length) {
+        return new Uint8ClampedArray(sourcePixels);
+    }
+    const output = new Uint8ClampedArray(sourcePixels.length);
+    const colorCache = new Map();
+    for (let i = 0; i < sourcePixels.length; i += 4) {
+        const alpha = sourcePixels[i + 3];
+        if (!alpha) continue;
+        const r = sourcePixels[i];
+        const g = sourcePixels[i + 1];
+        const b = sourcePixels[i + 2];
+        const key = (r << 16) | (g << 8) | b;
+        let mapped = colorCache.get(key);
+        if (!mapped) {
+            const sourceColor = [r, g, b];
+            let nearestIndex = 0;
+            let nearestDistance = 256;
+            for (let p = 0; p < sourcePalette.length; p++) {
+                const distance = colorDistance(sourceColor, sourcePalette[p]);
+                if (distance < nearestDistance) {
+                    nearestDistance = distance;
+                    nearestIndex = p;
+                }
+            }
+            const ratio = Math.pow(Math.min(1, Math.max(0, nearestDistance / 255)), 3);
+            const target = fusionPalette[Math.min(nearestIndex, fusionPalette.length - 1)];
+            mapped = [
+                Math.round(r * ratio + target[0] * (1 - ratio)),
+                Math.round(g * ratio + target[1] * (1 - ratio)),
+                Math.round(b * ratio + target[2] * (1 - ratio))
+            ];
+            colorCache.set(key, mapped);
+        }
+        output[i] = mapped[0];
+        output[i + 1] = mapped[1];
+        output[i + 2] = mapped[2];
+        output[i + 3] = alpha;
+    }
+    return output;
+}
+
+function loadSpriteData(src) {
+    if (spriteDataCache.has(src)) return spriteDataCache.get(src);
+    const promise = new Promise((resolve, reject) => {
+        const image = new Image();
+        image.onload = () => {
+            try {
+                const width = image.naturalWidth || image.width;
+                const height = image.naturalHeight || image.height;
+                const canvas = document.createElement('canvas');
+                canvas.width = width;
+                canvas.height = height;
+                const context = canvas.getContext('2d');
+                if (!context) {
+                    reject(new Error('Canvas unavailable'));
+                    return;
+                }
+                context.drawImage(image, 0, 0);
+                const pixels = context.getImageData(0, 0, width, height).data;
+                resolve({
+                    width,
+                    height,
+                    pixels,
+                    palette: extractDominantPalette(pixels)
+                });
+            } catch (error) {
+                reject(error);
+            }
+        };
+        image.onerror = () => reject(new Error(`Failed to load ${src}`));
+        image.src = src;
+    });
+    spriteDataCache.set(src, promise);
+    promise.catch(() => spriteDataCache.delete(src));
+    return promise;
+}
+
+async function enhanceFusionSprite(container, p1, p2, renderId) {
+    if (!container || typeof window === 'undefined' || typeof Image === 'undefined' || typeof window.CanvasRenderingContext2D === 'undefined') {
+        return;
+    }
+    const imgId1 = p1.img || p1.id;
+    const imgId2 = p2.img || p2.id;
+    if (!imgId1 || !imgId2) return;
+    try {
+        const [sourceData, fusionData] = await Promise.all([
+            loadSpriteData(`website/images/${imgId1}_0.png`),
+            loadSpriteData(`website/images/${imgId2}_0.png`)
+        ]);
+        if (renderId !== fusionRenderId || !container.isConnected) return;
+        if (!sourceData.palette.length || !fusionData.palette.length) return;
+        const recolored = recolorFusionPixels(sourceData.pixels, sourceData.palette, fusionData.palette);
+        const canvas = document.createElement('canvas');
+        canvas.width = sourceData.width;
+        canvas.height = sourceData.height;
+        canvas.setAttribute('role', 'img');
+        canvas.setAttribute('aria-label', t('fusion.spriteAria', { p1: p1.name || '', p2: p2.name || '' }));
+        const context = canvas.getContext('2d');
+        if (!context || typeof ImageData === 'undefined') return;
+        context.putImageData(new ImageData(recolored, sourceData.width, sourceData.height), 0, 0);
+        container.appendChild(canvas);
+        container.classList.add('fusion-enhanced');
+    } catch (error) {
+        // Keep the CSS tinted fallback image when canvas pixel access is unavailable.
+    }
 }
 
 const TYPE_HUE_ROTATIONS = {
@@ -684,10 +909,10 @@ function renderPokemonDetails(pokemon, panelKey, isFusion = false) {
     
     // Abilities
     if (opts.abilities && activeAbility) {
-        html += `<div class="ability-line"><span class="ability-label">Active:</span> ${escapeHtml(activeAbility)}</div>`;
+        html += `<div class="ability-line"><span class="ability-label">${escapeHtml(t('panel.activeLabel'))}</span> ${escapeHtml(activeAbility)}</div>`;
         const effect = getAbilityEffectInfo(activeAbility);
         if (effect.parts.length > 0) {
-            html += `<div class="ability-line"><span class="ability-label">Active Effect:</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
+            html += `<div class="ability-line"><span class="ability-label">${escapeHtml(t('panel.activeEffect'))}</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
         }
     }
     if (activeNature && natureEffect) {
@@ -695,17 +920,17 @@ function renderPokemonDetails(pokemon, panelKey, isFusion = false) {
         const dec = natureEffect.decreases;
         const incChange = inc !== dec ? ` (+10% ${escapeHtml(inc)})` : '';
         const decChange = inc !== dec ? ` (-10% ${escapeHtml(dec)})` : '';
-        html += `<div class="ability-line"><span class="ability-label" title="Shown for reference; not applied to BST (no IV data)">Active Nature:</span> ${escapeHtml(activeNature)}${incChange}${decChange}</div>`;
+        html += `<div class="ability-line"><span class="ability-label" title="${escapeHtml(t('panel.activeNatureTitle'))}">${escapeHtml(t('panel.activeNatureLabel'))}</span> ${escapeHtml(activeNature)}${incChange}${decChange}</div>`;
     }
     if (opts.hidden_ability && hiddenAbility) {
-        html += `<div class="ability-line"><span class="ability-label">Hidden:</span> ${escapeHtml(hiddenAbility)}</div>`;
+        html += `<div class="ability-line"><span class="ability-label">${escapeHtml(t('panel.hiddenLabel'))}</span> ${escapeHtml(hiddenAbility)}</div>`;
     }
     if (opts.passive && pokemon.passive) {
-        html += `<div class="passive-line"><span class="ability-label">Passive:</span> ${escapeHtml(pokemon.passive)} (${passiveOn ? 'active' : 'inactive'})</div>`;
+        html += `<div class="passive-line"><span class="ability-label">${escapeHtml(t('panel.passiveLabel'))}</span> ${escapeHtml(pokemon.passive)} (${t(passiveOn ? 'panel.passiveActive' : 'panel.passiveInactive')})</div>`;
         if (passiveOn) {
             const effect = getAbilityEffectInfo(pokemon.passive);
             if (effect.parts.length > 0) {
-                html += `<div class="ability-line"><span class="ability-label">Passive Effect:</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
+                html += `<div class="ability-line"><span class="ability-label">${escapeHtml(t('panel.passiveEffect'))}</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
             }
         }
     }
@@ -716,22 +941,22 @@ function renderPokemonDetails(pokemon, panelKey, isFusion = false) {
         for (const stat of ['HP', 'Attack', 'Defense', 'Sp. Atk', 'Sp. Def', 'Speed']) {
             let wonderGuardNote = '';
             if (stat === 'HP' && hasWonderGuard) {
-                wonderGuardNote = ' <span class="wonder-guard-note">(Max HP: 1)</span>';
+                wonderGuardNote = ` <span class="wonder-guard-note">${escapeHtml(t('panel.maxHpNote'))}</span>`;
             }
-            html += renderStatLine(stat, stats[stat]) + wonderGuardNote;
+            html += renderStatLine(statLabel(stat), stats[stat]) + wonderGuardNote;
         }
         html += '</div>';
     }
     
     // Total BST
     if (opts.total_bst) {
-        html += `<div class="total-bst">Total BST: ${escapeHtml(formatNumber(bst))}</div>`;
+        html += `<div class="total-bst">${escapeHtml(t('panel.totalBstLabel'))} ${escapeHtml(formatNumber(bst))}</div>`;
     }
     
     // Evolution
     if (opts.evolution && pokemon.evolution) {
         const evoList = pokemon.evolution.split(', ');
-        html += `<div class="evo-line"><span class="ability-label">Evolution:</span> `;
+        html += `<div class="evo-line"><span class="ability-label">${escapeHtml(t('panel.evolutionLabel'))}</span> `;
         html += evoList.map(e => `<button type="button" class="evo-species" data-name="${escapeHtml(e)}">${escapeHtml(e)}</button>`).join(', ');
         html += '</div>';
     }
@@ -747,7 +972,7 @@ function renderPokemonDetails(pokemon, panelKey, isFusion = false) {
     // Update Pokedex ID display
     const idEl = document.getElementById('id-' + panelKey);
     if (idEl) {
-        idEl.textContent = 'Pokedex ID: ' + (pokemon.id || '?');
+        idEl.textContent = t('panel.pokedexId', { id: pokemon.id || '?' });
     }
     
     return html;
@@ -759,29 +984,29 @@ function getAbilityEffectInfo(ability) {
     const parts = [];
     let noteTitle = '';
     if (eff) {
-        if (eff.immunities) parts.push(`immunities: ${eff.immunities.join(', ')}`);
-        if (eff.halve) parts.push(`halves: ${eff.halve.join(', ')}`);
+        if (eff.immunities) parts.push(t('ability.immunities', { types: eff.immunities.join(', ') }));
+        if (eff.halve) parts.push(t('ability.halves', { types: eff.halve.join(', ') }));
         if (eff.multiply) {
             const items = [];
-            for (const [t, m] of Object.entries(eff.multiply)) items.push(t + ' ' + m + 'x');
-            parts.push('increased damage taken: ' + items.join(', '));
+            for (const [typeName, multiplier] of Object.entries(eff.multiply)) items.push(typeName + ' ' + multiplier + 'x');
+            parts.push(t('ability.increasedDamage', { types: items.join(', ') }));
         }
         if (eff.halveSpecial) {
-            parts.push('halves special damage');
-            noteTitle = ' title="Reduces special damage by 50%. Shown as general reduction since move category is unknown."';
+            parts.push(t('ability.halvesSpecial'));
+            noteTitle = ` title="${t('ability.iceScalesTooltip')}"`;
         }
         if (eff.halvePhysical) {
-            parts.push('halves physical damage');
-            noteTitle = ' title="Reduces physical damage by 50%. Shown as general reduction since move category is unknown."';
+            parts.push(t('ability.halvesPhysical'));
+            noteTitle = ` title="${t('ability.furCoatTooltip')}"`;
         }
-        if (eff.halveSuperEffective) parts.push('reduces super-effective by 25%');
-        if (eff.note) parts.push(eff.note);
+        if (eff.halveSuperEffective) parts.push(t('ability.reducesSuperEffective'));
+        if (eff.noteKey) parts.push(t(eff.noteKey));
     }
     if (abilityUpper === 'WONDER GUARD') {
-        parts.push('immune to all non-super-effective');
+        parts.push(t('ability.wonderGuardImmune'));
     }
     if (!eff && abilityUpper !== 'WONDER GUARD') {
-        parts.push('not modeled in damage table');
+        parts.push(t('ability.notModeled'));
     }
     return { parts, noteTitle };
 }
@@ -836,44 +1061,44 @@ function renderFusionDetails(p1, p2) {
     
     // Fused Type
     if (opts.fused_type) {
-        html += `<div class="type-line"><span class="ability-label">Fused Type:</span> ${renderTypeBadge(fusedType1)}${fusedType2 ? renderTypeBadge(fusedType2) : ''}</div>`;
+        html += `<div class="type-line"><span class="ability-label">${escapeHtml(t('panel.fusedTypeLabel'))}</span> ${renderTypeBadge(fusedType1)}${fusedType2 ? renderTypeBadge(fusedType2) : ''}</div>`;
         
         const teraType = document.getElementById('teraTypeFusion')?.value;
         if (teraType) {
-            html += `<div class="type-line"><span class="ability-label">Tera Type:</span> ${renderTypeBadge(teraType)} (Terastallized)</div>`;
+            html += `<div class="type-line"><span class="ability-label">${escapeHtml(t('panel.teraTypeLabel'))}</span> ${renderTypeBadge(teraType)} ${escapeHtml(t('panel.terastallized'))}</div>`;
         }
     }
     
     // Abilities
     if (opts.abilities) {
         if (abilities.length > 0) {
-            html += `<div class="ability-line"><span class="ability-label">Abilities:</span> ${escapeHtml(abilities.join(', '))}</div>`;
+            html += `<div class="ability-line"><span class="ability-label">${escapeHtml(t('panel.abilitiesLabel'))}</span> ${escapeHtml(abilities.join(', '))}</div>`;
         }
         if (activeAbility) {
-            html += `<div class="ability-line"><span class="ability-label">Active:</span> ${escapeHtml(activeAbility)}</div>`;
+            html += `<div class="ability-line"><span class="ability-label">${escapeHtml(t('panel.activeLabel'))}</span> ${escapeHtml(activeAbility)}</div>`;
         }
         if (activeNature && natureEffect) {
             const inc = natureEffect.increases;
             const dec = natureEffect.decreases;
             const incChange = inc !== dec ? ` (+10% ${escapeHtml(inc)})` : '';
             const decChange = inc !== dec ? ` (-10% ${escapeHtml(dec)})` : '';
-            html += `<div class="ability-line"><span class="ability-label" title="Shown for reference; not applied to BST (no IV data)">Active Nature:</span> ${escapeHtml(activeNature)}${incChange}${decChange}</div>`;
+            html += `<div class="ability-line"><span class="ability-label" title="${escapeHtml(t('panel.activeNatureTitle'))}">${escapeHtml(t('panel.activeNatureLabel'))}</span> ${escapeHtml(activeNature)}${incChange}${decChange}</div>`;
         }
         if (hiddenAbility && activeAbility === hiddenAbility) {
-            html += `<div class="ability-line"><span class="ability-label">Hidden:</span> ${escapeHtml(hiddenAbility)}</div>`;
+            html += `<div class="ability-line"><span class="ability-label">${escapeHtml(t('panel.hiddenLabel'))}</span> ${escapeHtml(hiddenAbility)}</div>`;
         }
         if (opts.ability_effects && activeAbility) {
             const effect = getAbilityEffectInfo(activeAbility);
             if (effect.parts.length > 0) {
-                html += `<div class="ability-line"><span class="ability-label">Active Effect:</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
+                html += `<div class="ability-line"><span class="ability-label">${escapeHtml(t('panel.activeEffect'))}</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
             }
         }
         if (passiveAbility) {
-            html += `<div class="passive-line"><span class="ability-label">Passive:</span> ${escapeHtml(passiveAbility)} (${passiveOn ? 'active' : 'inactive'})</div>`;
+            html += `<div class="passive-line"><span class="ability-label">${escapeHtml(t('panel.passiveLabel'))}</span> ${escapeHtml(passiveAbility)} (${t(passiveOn ? 'panel.passiveActive' : 'panel.passiveInactive')})</div>`;
             if (opts.ability_effects && passiveOn) {
                 const effect = getAbilityEffectInfo(passiveAbility);
                 if (effect.parts.length > 0) {
-                    html += `<div class="ability-line"><span class="ability-label">Passive Effect:</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
+                    html += `<div class="ability-line"><span class="ability-label">${escapeHtml(t('panel.passiveEffect'))}</span> <span${effect.noteTitle}>${escapeHtml(effect.parts.join('; '))}</span></div>`;
                 }
             }
         }
@@ -885,15 +1110,15 @@ function renderFusionDetails(p1, p2) {
             let statValue = displayStats[stat];
             let wonderGuardNote = '';
             if (stat === 'HP' && hasWonderGuard) {
-                wonderGuardNote = ' <span class="wonder-guard-note">(Max HP: 1)</span>';
+                wonderGuardNote = ` <span class="wonder-guard-note">${escapeHtml(t('panel.maxHpNote'))}</span>`;
             }
-            html += renderStatLine(stat, statValue) + wonderGuardNote;
+            html += renderStatLine(statLabel(stat), statValue) + wonderGuardNote;
         }
     }
     
     // Total BST
     if (opts.total_bst) {
-        html += `<div class="total-bst">Total BST: ${escapeHtml(formatNumber(fusedBST))}</div>`;
+        html += `<div class="total-bst">${escapeHtml(t('panel.totalBstLabel'))} ${escapeHtml(formatNumber(fusedBST))}</div>`;
     }
     
     // Damage Taken
@@ -913,7 +1138,7 @@ function resetAbilitySelect(selectId) {
     select.innerHTML = '';
     const option = document.createElement('option');
     option.value = '';
-    option.textContent = 'None';
+    option.textContent = t('common.none');
     select.appendChild(option);
 }
 
@@ -926,7 +1151,7 @@ function setSelectValue(selectId, value) {
 
 function clearPanel(panel) {
     const isP1 = panel === 'p1';
-    document.getElementById(`title-${panel}`).textContent = isP1 ? 'Pokémon 1' : 'Pokémon 2';
+    document.getElementById(`title-${panel}`).textContent = t(isP1 ? 'panel.pokemon1' : 'panel.pokemon2');
     document.getElementById(`details-${panel}`).innerHTML = '';
     const idEl = document.getElementById(`id-${panel}`);
     if (idEl) idEl.textContent = '';
@@ -938,6 +1163,7 @@ function clearPanel(panel) {
 }
 
 function clearFusion() {
+    fusionRenderId += 1;
     hasFusion = false;
     document.getElementById('fusion-details').innerHTML = '';
 }
@@ -998,14 +1224,14 @@ function populateList(listId, filter = '') {
     if (totalMatches === 0) {
         const note = document.createElement('div');
         note.className = 'pokemon-list-note';
-        note.textContent = 'No Pokémon match the current search or filters.';
+        note.textContent = t('list.noMatches');
         fragment.appendChild(note);
     } else {
-        const matchLabel = `${totalMatches} match${totalMatches === 1 ? '' : 'es'}`;
+        const matchLabel = t(totalMatches === 1 ? 'list.matchOne' : 'list.matchMany', { count: totalMatches });
         const hasActiveQuery = Boolean(filterLower || FILTER_STATE.enabled);
         let noteText = '';
         if (totalMatches > visibleList.length) {
-            noteText = `Showing first ${visibleList.length} of ${totalMatches} matches. Refine the search or filters to narrow results.`;
+            noteText = t('list.truncated', { shown: visibleList.length, total: totalMatches });
         } else if (hasActiveQuery) {
             noteText = matchLabel;
         }
@@ -1094,7 +1320,7 @@ function selectPokemon(name, listId, event) {
     populateActiveAbilityDropdown(pokemon, panel);
     renderPanel(panel);
     clearFusion();
-    setStatus(`Selected ${name}`);
+    setStatus(t('status.selected', { name }));
     updateUrlState();
 }
 
@@ -1128,10 +1354,10 @@ function setupEvolutionLinks(panel) {
                     }
                 });
                 
-                setStatus(`Selected ${name}`);
+                setStatus(t('status.selected', { name }));
                 updateUrlState();
             } else {
-                setStatus(`Pokemon ${name} not found in data`);
+                setStatus(t('status.notFound', { name }));
             }
         });
     });
@@ -1153,7 +1379,7 @@ function populateActiveAbilityDropdown(pokemon, panel) {
     if (abilities.length === 0) {
         const option = document.createElement('option');
         option.value = '';
-        option.textContent = 'None';
+        option.textContent = t('common.none');
         select.appendChild(option);
     }
     
@@ -1164,13 +1390,18 @@ function populateActiveAbilityDropdown(pokemon, panel) {
 
 function fuse() {
     if (!selectedP1 || !selectedP2) {
-        setStatus('Please select two Pokémon first');
+        setStatus(t('status.selectTwo'));
         return;
     }
     
     const fusion = renderFusionDetails(selectedP1, selectedP2);
     document.getElementById('fusion-details').innerHTML = fusion;
     hasFusion = true;
+    fusionRenderId += 1;
+    const fusionSprite = document.querySelector('#fusion-details .fusion-sprite');
+    if (fusionSprite) {
+        enhanceFusionSprite(fusionSprite, selectedP1, selectedP2, fusionRenderId);
+    }
     
     const { fusedType1, fusedType2 } = computeFusedTyping(selectedP1.type1, selectedP1.type2, selectedP2.type1, selectedP2.type2);
     const fusedType = fusedType2 && fusedType2 !== fusedType1 ? `${fusedType1}/${fusedType2}` : fusedType1;
@@ -1178,12 +1409,17 @@ function fuse() {
     const activeAbilityEl = document.getElementById('activeAbility');
     const activeAbility = activeAbilityEl ? activeAbilityEl.value : '';
     
-    setStatus(`Fused: ${selectedP1.name} + ${selectedP2.name} = ${fusedType} (Active: ${activeAbility || 'None'})`);
+    setStatus(t('status.fused', {
+        p1: selectedP1.name,
+        p2: selectedP2.name,
+        type: fusedType,
+        ability: activeAbility || t('common.none')
+    }));
 }
 
 function swap() {
     if (!selectedP1 && !selectedP2) {
-        setStatus('No Pokémon selected to swap');
+        setStatus(t('status.noSwap'));
         return;
     }
 
@@ -1232,7 +1468,7 @@ function swap() {
     } else {
         clearFusion();
     }
-    setStatus('Swapped Pokémon');
+    setStatus(t('status.swapped'));
     updateUrlState();
 }
 
@@ -1248,7 +1484,7 @@ function clearSelections() {
     document.getElementById('search-p2').value = '';
     populateList('list-p1', '');
     populateList('list-p2', '');
-    setStatus('Ready');
+    setStatus(t('status.ready'));
     updateUrlState();
 }
 
@@ -1263,7 +1499,7 @@ function initNatures() {
         
         const noneOption = document.createElement('option');
         noneOption.value = '';
-        noneOption.textContent = 'None';
+        noneOption.textContent = t('common.none');
         select.appendChild(noneOption);
         
         Object.keys(NATURES).sort().forEach(nature => {
@@ -1286,7 +1522,7 @@ function initTeraTypes() {
         
         const noneOption = document.createElement('option');
         noneOption.value = '';
-        noneOption.textContent = 'None';
+        noneOption.textContent = t('common.none');
         select.appendChild(noneOption);
         
         TERA_TYPES.forEach(type => {
@@ -1374,7 +1610,7 @@ function resetDisplayOptions() {
     
     refreshDisplay();
     saveSettings();
-    setStatus('Display options reset to default');
+    setStatus(t('status.displayReset'));
 }
 
 function refreshDisplay() {
@@ -1403,15 +1639,15 @@ function updateTypeFilterUI() {
     if (mode === 'mono') {
         typeB.disabled = true;
         typeB.style.opacity = '0.5';
-        typeHelp.textContent = 'Filter for Pokémon with only this type';
+        typeHelp.textContent = t('filters.typeHelpMono');
     } else if (mode === 'dual') {
         typeB.disabled = false;
         typeB.style.opacity = '1';
-        typeHelp.textContent = 'Matches dual-type Pokémon; both types narrow to an exact pair';
+        typeHelp.textContent = t('filters.typeHelpDual');
     } else if (mode === 'a_or_b') {
         typeB.disabled = false;
         typeB.style.opacity = '1';
-        typeHelp.textContent = 'Matches if either Type A or Type B is present';
+        typeHelp.textContent = t('filters.typeHelpAOrB');
     }
 }
 
@@ -1448,21 +1684,21 @@ function createDamageFilterRow(filter = null) {
     
     row.innerHTML = `
         <label>
-            <input type="checkbox" class="damage-filter-enabled" aria-label="Enable damage filter" ${filter && filter.on ? 'checked' : ''}>
+            <input type="checkbox" class="damage-filter-enabled" aria-label="${escapeHtml(t('filters.enableDamage'))}" ${filter && filter.on ? 'checked' : ''}>
         </label>
-        <select class="damage-filter-type" aria-label="Damage filter type">
-            <option value="">Type</option>
-            ${ALL_TYPES.map(t => `<option value="${t}" ${filter && filter.typeName === t ? 'selected' : ''}>${t}</option>`).join('')}
+        <select class="damage-filter-type" aria-label="${escapeHtml(t('filters.damageType'))}">
+            <option value="">${escapeHtml(t('filters.typePlaceholder'))}</option>
+            ${ALL_TYPES.map(type => `<option value="${type}" ${filter && filter.typeName === type ? 'selected' : ''}>${type}</option>`).join('')}
         </select>
-        <select class="damage-filter-op" aria-label="Damage filter operator">
+        <select class="damage-filter-op" aria-label="${escapeHtml(t('filters.damageOperator'))}">
             <option value=">=" ${!filter || filter.op === '>=' ? 'selected' : ''}>>=</option>
             <option value="<=" ${filter && filter.op === '<=' ? 'selected' : ''}><=</option>
             <option value=">" ${filter && filter.op === '>' ? 'selected' : ''}>></option>
             <option value="<" ${filter && filter.op === '<' ? 'selected' : ''}><</option>
             <option value="=" ${filter && filter.op === '=' ? 'selected' : ''}>=</option>
         </select>
-        <input type="number" class="damage-filter-value" aria-label="Damage filter value" value="${filter ? filter.value : 1}" step="0.25" min="0">
-        <button type="button" class="damage-filter-remove btn-danger" aria-label="Remove damage filter" style="padding: 2px 8px; font-size: 10px;">X</button>
+        <input type="number" class="damage-filter-value" aria-label="${escapeHtml(t('filters.damageValue'))}" value="${filter ? filter.value : 1}" step="0.25" min="0">
+        <button type="button" class="damage-filter-remove btn-danger" aria-label="${escapeHtml(t('filters.removeDamage'))}" style="padding: 2px 8px; font-size: 10px;">X</button>
     `;
     
     row.querySelector('.damage-filter-remove').addEventListener('click', () => {
@@ -1499,25 +1735,26 @@ function initFilters() {
     const statFiltersEl = document.getElementById('statFilters');
     statFiltersEl.innerHTML = '';
     
-    const statLabels = { 'HP': 'HP', 'Attack': 'Attack', 'Defense': 'Defense', 'Sp. Atk': 'Sp. Atk', 'Sp. Def': 'Sp. Def', 'Speed': 'Speed', 'BST': 'BST', 'ID': 'ID' };
+    const statKeys = ['HP', 'Attack', 'Defense', 'Sp. Atk', 'Sp. Def', 'Speed', 'BST', 'ID'];
     
-    for (const [stat, label] of Object.entries(statLabels)) {
+    for (const stat of statKeys) {
         const row = document.createElement('div');
         row.className = 'stat-filter-row';
         
         const rule = FILTER_STATE.rules[stat];
+        const label = statLabel(stat);
         
         row.innerHTML = `
-            <label>${label}</label>
-            <input type="checkbox" data-stat="${stat}" aria-label="${label} filter enabled" ${rule.on ? 'checked' : ''}>
-            <select data-stat="${stat}" class="stat-op" aria-label="${label} filter operator">
+            <label>${escapeHtml(label)}</label>
+            <input type="checkbox" data-stat="${stat}" aria-label="${escapeHtml(t('filters.statEnabled', { stat: label }))}" ${rule.on ? 'checked' : ''}>
+            <select data-stat="${stat}" class="stat-op" aria-label="${escapeHtml(t('filters.statOperator', { stat: label }))}">
                 <option value=">=" ${rule.op === '>=' ? 'selected' : ''}>>=</option>
                 <option value="<=" ${rule.op === '<=' ? 'selected' : ''}><=</option>
                 <option value=">" ${rule.op === '>' ? 'selected' : ''}>></option>
                 <option value="<" ${rule.op === '<' ? 'selected' : ''}><</option>
                 <option value="=" ${rule.op === '=' ? 'selected' : ''}>=</option>
             </select>
-            <input type="number" data-stat="${stat}" aria-label="${label} filter value" value="${rule.value}" min="0" step="1">
+            <input type="number" data-stat="${stat}" aria-label="${escapeHtml(t('filters.statValue', { stat: label }))}" value="${rule.value}" min="0" step="1">
         `;
         
         statFiltersEl.appendChild(row);
@@ -1560,7 +1797,7 @@ function applyFilters() {
     updateFilterButtonState();
     populateList('list-p1', document.getElementById('search-p1').value);
     populateList('list-p2', document.getElementById('search-p2').value);
-    setStatus('Filters applied');
+    setStatus(t('status.filtersApplied'));
 }
 
 function clearFilters() {
@@ -1581,7 +1818,7 @@ function clearFilters() {
     
     populateList('list-p1', document.getElementById('search-p1').value);
     populateList('list-p2', document.getElementById('search-p2').value);
-    setStatus('Filters cleared');
+    setStatus(t('status.filtersCleared'));
 }
 
 // ===== INITIALIZATION =====
@@ -1591,14 +1828,14 @@ function init() {
         pokemonData = POKEMON_DATA;
     } else {
         console.error('Pokemon data not loaded!');
-        setStatus('Error: Pokemon data not found');
+        setStatus(t('status.dataMissing'));
         return;
     }
     
     // Load saved display and calculation preferences
     loadSavedSettings();
+    applyTranslations();
 
-    // Populate lists
     // Initialize filters
     initFilters();
     updateFilterButtonState();
@@ -1652,6 +1889,16 @@ function init() {
     document.getElementById('closeFiltersBtn').addEventListener('click', toggleFiltersModal);
     document.getElementById('applyFiltersBtn').addEventListener('click', applyFilters);
     document.getElementById('clearFiltersBtn').addEventListener('click', clearFilters);
+
+    const languageSelect = document.getElementById('languageSelect');
+    if (languageSelect) {
+        languageSelect.addEventListener('change', (e) => {
+            selectedLanguage = SUPPORTED_LANGUAGES.includes(e.target.value) ? e.target.value : 'en';
+            applyTranslations();
+            saveSettings();
+            if (!hasFusion) setStatus(t('status.readyInit'));
+        });
+    }
     
     // Modal keyboard handling
     ['displayOptionsModal', 'filtersModal'].forEach(id => {
@@ -1728,7 +1975,7 @@ function init() {
         });
     });
     
-    if (!hasFusion) setStatus('Ready - Select two Pokémon and click Fuse');
+    if (!hasFusion) setStatus(t('status.readyInit'));
 }
 
 // Start when DOM is ready
