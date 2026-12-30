@@ -6,7 +6,7 @@ Live site: <https://roundsalmon4.github.io/fusioncalc-web/>
 
 ## Features
 
-- Select two Pokémon and fuse them — each fused stat is the average of the two, rounded up
+- Select two Pokémon and fuse them: each fused stat is the average of the two, rounded up
 - Fused typing: first type from Pokémon 1, extra type from the sacrifice, same as the in-game DNA Splicer
 - Fused sprite preview, tinted by the sacrifice's type
 - Damage-taken tables for each panel and the fusion, with active ability, passive (toggleable) and Tera applied
@@ -22,9 +22,23 @@ Live site: <https://roundsalmon4.github.io/fusioncalc-web/>
 
 ## Usage
 
-Visit the live site, or open `index.html` straight from the repo in a browser — no build step or server required.
+Visit the live site, or open `index.html` straight from the repo in a browser. No build step or server is required.
 
 The app loads Pokémon data from `website/pokemon_data.js` and sprites from `website/images/`. Both are refreshed automatically by a daily GitHub Actions run against PokeRogue-Dex, and the source commit is recorded in `data_version.txt`.
+
+## Development
+
+Run the local preview with:
+
+```bash
+npx http-server
+```
+
+Run the regression and data integrity tests with:
+
+```bash
+npm test
+```
 
 ## Data Source
 
@@ -38,7 +52,7 @@ Stats, types, abilities, passives and sprites come from [PokeRogue-Dex](https://
 
 ## License
 
-BSD 3-Clause — see [LICENSE](LICENSE). The bundled sprites and the
+BSD 3-Clause, see [LICENSE](LICENSE). The bundled sprites and the
 generated Pokédex data come from PokéRogue / PokeRogue-Dex under their
 own licenses (CC BY-NC-SA 4.0 and AGPL-3.0); details in
 [NOTICE.md](NOTICE.md).
