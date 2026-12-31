@@ -13,6 +13,7 @@ const baseEffectivenessCache = new Map();
 const MAX_VISIBLE_RESULTS = 250;
 const SETTINGS_STORAGE_KEY = 'fusioncalc.settings.v1';
 const SUPPORTED_LANGUAGES = ['en', 'fr', 'de', 'es'];
+const STATS_CALCULATOR_URL = 'https://www.roundsalmon4.com/pokestatscalc-web/';
 const STAT_LABEL_KEYS = {
     'HP': 'stat.HP',
     'Attack': 'stat.Attack',
@@ -492,6 +493,8 @@ function applyTranslations() {
     }
     if (selectedP1) renderPanel('p1');
     if (selectedP2) renderPanel('p2');
+    updateStatsLink('p1');
+    updateStatsLink('p2');
     if (hasFusion && selectedP1 && selectedP2) fuse();
 }
 
@@ -1153,6 +1156,25 @@ function setSelectValue(selectId, value) {
     select.value = hasOption ? value : (select.options[0]?.value || '');
 }
 
+function updateStatsLink(panel) {
+    const link = document.getElementById(`statsLink-${panel}`);
+    if (!link) return;
+    const pokemon = panel === 'p1' ? selectedP1 : selectedP2;
+    if (!pokemon) {
+        link.href = STATS_CALCULATOR_URL;
+        link.hidden = true;
+        link.setAttribute('aria-label', t('link.openStats'));
+        return;
+    }
+    const params = new URLSearchParams();
+    params.set('pokemon', pokemon.name || '');
+    const nature = document.getElementById(panel === 'p1' ? 'activeNature' : 'activeNature2')?.value || '';
+    if (nature) params.set('nature', nature);
+    link.href = `${STATS_CALCULATOR_URL}?${params.toString()}`;
+    link.hidden = false;
+    link.setAttribute('aria-label', t('link.openStatsAria', { name: pokemon.name || '' }));
+}
+
 function clearPanel(panel) {
     const isP1 = panel === 'p1';
     document.getElementById(`title-${panel}`).textContent = t(isP1 ? 'panel.pokemon1' : 'panel.pokemon2');
@@ -1164,6 +1186,7 @@ function clearPanel(panel) {
     if (natureSelect) natureSelect.value = '';
     const teraSelect = document.getElementById(isP1 ? 'teraType1' : 'teraType2');
     if (teraSelect) teraSelect.value = '';
+    updateStatsLink(panel);
 }
 
 function clearFusion() {
@@ -1177,10 +1200,12 @@ function renderPanel(panel) {
     const detailsEl = document.getElementById(`details-${panel}`);
     if (!pokemon) {
         detailsEl.innerHTML = '';
+        updateStatsLink(panel);
         return;
     }
     detailsEl.innerHTML = renderPokemonDetails(pokemon, panel);
     setupEvolutionLinks(panel);
+    updateStatsLink(panel);
 }
 
 function populateList(listId, filter = '') {

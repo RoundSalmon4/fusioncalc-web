@@ -8,6 +8,8 @@ const UI_TRANSLATIONS = {
   en: {
     "app.title": "PokéRogue Fusion Calculator",
     "link.statsCalculator": "Stats Calculator ↗",
+    "link.openStats": "Open in Stats Calculator",
+    "link.openStatsAria": "Open {name} in Stats Calculator",
     "controls.flipStats": "Flip Stat Challenge",
     "controls.flipStatsTitle": "Swap stat roles: HP↔Speed, Atk↔Sp.Def, Def↔Sp.Atk",
     "controls.inverseBattle": "Inverse Battle",
@@ -175,6 +177,8 @@ const UI_TRANSLATIONS = {
   fr: {
     "app.title": "Calculateur de fusion PokéRogue",
     "link.statsCalculator": "Calculateur de statistiques ↗",
+    "link.openStats": "Ouvrir dans le calculateur de statistiques",
+    "link.openStatsAria": "Ouvrir {name} dans le calculateur de statistiques",
     "controls.flipStats": "Défi statistiques inversées",
     "controls.flipStatsTitle": "Échange les rôles des statistiques : PV↔Vitesse, Attaque↔Déf. Spé., Défense↔Atq. Spé.",
     "controls.inverseBattle": "Combat inversé",
@@ -342,6 +346,8 @@ const UI_TRANSLATIONS = {
   de: {
     "app.title": "PokéRogue-Fusionsrechner",
     "link.statsCalculator": "Statistikrechner ↗",
+    "link.openStats": "Im Statistikrechner öffnen",
+    "link.openStatsAria": "{name} im Statistikrechner öffnen",
     "controls.flipStats": "Statistik-Tausch-Herausforderung",
     "controls.flipStatsTitle": "Statistikrollen tauschen: KP↔Initiative, Angriff↔Spez.-Ver., Verteidigung↔Spez.-Ang.",
     "controls.inverseBattle": "Umgekehrter Kampf",
@@ -509,6 +515,8 @@ const UI_TRANSLATIONS = {
   es: {
     "app.title": "Calculadora de fusión PokéRogue",
     "link.statsCalculator": "Calculadora de estadísticas ↗",
+    "link.openStats": "Abrir en calculadora de estadísticas",
+    "link.openStatsAria": "Abrir {name} en la calculadora de estadísticas",
     "controls.flipStats": "Desafío de estadísticas invertidas",
     "controls.flipStatsTitle": "Intercambia roles de estadísticas: PS↔Velocidad, Ataque↔Def. Esp., Defensa↔Atq. Esp.",
     "controls.inverseBattle": "Combate inverso",

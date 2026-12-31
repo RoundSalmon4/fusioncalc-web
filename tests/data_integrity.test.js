@@ -31,7 +31,7 @@ assert.ok(names.length > 0, 'pokemon_data.js has no entries');
 
 for (const [name, entry] of Object.entries(data)) {
   const label = `${name}`;
-  for (const field of ['id', 'hp', 'attack', 'defense', 'spAttack', 'spDefense', 'speed', 'bst', 'type1', 'type2', 'abilities', 'passive', 'hidden', 'evolution', 'img']) {
+  for (const field of ['id', 'hp', 'attack', 'defense', 'spAttack', 'spDefense', 'speed', 'bst', 'type1', 'type2', 'abilities', 'passive', 'hidden', 'evolution', 'img', 'canEvolve']) {
     if (!(field in entry)) errors.push(`${label}: missing field ${field}`);
   }
   if (!Number.isInteger(entry.id) || entry.id <= 0) errors.push(`${label}: invalid id ${entry.id}`);
@@ -54,6 +54,7 @@ for (const [name, entry] of Object.entries(data)) {
   if (typeof entry.passive !== 'string' || !entry.passive.trim()) errors.push(`${label}: missing passive`);
   if (typeof entry.hidden !== 'string') errors.push(`${label}: invalid hidden ability field`);
   if (typeof entry.evolution !== 'string') errors.push(`${label}: invalid evolution field`);
+  if (typeof entry.canEvolve !== 'boolean') errors.push(`${label}: canEvolve must be boolean`);
 
   if (typeof entry.img !== 'string' || !/^[A-Za-z0-9_-]+$/.test(entry.img)) {
     errors.push(`${label}: invalid img ${entry.img}`);
@@ -72,6 +73,9 @@ for (const [id, generation] of overrides) {
     errors.push(`GEN_OVERRIDES id ${id} has invalid generation ${generation}`);
   }
 }
+
+if (data.Bulbasaur && data.Bulbasaur.canEvolve !== true) errors.push('Bulbasaur should have canEvolve true');
+if (data.Venusaur && data.Venusaur.canEvolve !== false) errors.push('Venusaur should have canEvolve false');
 
 if (errors.length) {
   console.error('Data integrity failures:');

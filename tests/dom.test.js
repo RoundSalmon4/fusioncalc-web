@@ -54,6 +54,8 @@ async function check(name, fn) {
     const note = app.document.querySelector('#list-p1 .pokemon-list-note');
     assert.ok(note);
     assert.ok(note.textContent.includes('Showing first 250 of 1498 matches'));
+    assert.strictEqual(app.document.getElementById('statsLink-p1').hidden, true);
+    assert.strictEqual(app.document.querySelector('.top-links .external-link').getAttribute('href'), 'https://www.roundsalmon4.com/pokestatscalc-web/');
   });
 
   await check('search matches IDs and shows match count', async () => {
@@ -114,6 +116,10 @@ async function check(name, fn) {
     assert.ok(doc.getElementById('fusion-details').innerHTML.length > 0);
     assert.strictEqual(doc.querySelector('#fusion-details .fusion-sprite').getAttribute('title'), 'Fusion sprite preview');
     assert.ok(doc.getElementById('status-bar').textContent.includes('Fused: Bulbasaur + Charmander'));
+    assert.strictEqual(doc.getElementById('statsLink-p1').hidden, false);
+    assert.strictEqual(doc.getElementById('statsLink-p1').getAttribute('href'), 'https://www.roundsalmon4.com/pokestatscalc-web/?pokemon=Bulbasaur&nature=Timid');
+    assert.strictEqual(doc.getElementById('statsLink-p1').getAttribute('aria-label'), 'Open Bulbasaur in Stats Calculator');
+    assert.strictEqual(doc.getElementById('statsLink-p2').getAttribute('href'), 'https://www.roundsalmon4.com/pokestatscalc-web/?pokemon=Charmander&nature=Modest');
   });
 
   await check('selection updates URL and Copy Link copies current URL', async () => {
@@ -146,11 +152,14 @@ async function check(name, fn) {
     assert.strictEqual(app.copied[0], app.window.location.href);
     assert.strictEqual(doc.getElementById('status-bar').textContent, 'Fusion link copied to clipboard');
 
+    assert.strictEqual(doc.getElementById('statsLink-p1').getAttribute('href'), 'https://www.roundsalmon4.com/pokestatscalc-web/?pokemon=Bulbasaur');
+
     doc.getElementById('clearBtn').click();
     assert.strictEqual(app.window.location.search, '');
     assert.strictEqual(doc.getElementById('title-p1').textContent, 'Pokémon 1');
     assert.strictEqual(doc.getElementById('id-p1').textContent, '');
     assert.strictEqual(doc.getElementById('activeAbility1').value, '');
+    assert.strictEqual(doc.getElementById('statsLink-p1').hidden, true);
   });
 
   await check('display options modal traps focus and closes on Escape', async () => {
@@ -217,6 +226,7 @@ async function check(name, fn) {
     assert.strictEqual(doc.documentElement.lang, 'fr');
     assert.strictEqual(doc.querySelector('h1').textContent, 'Calculateur de fusion PokéRogue');
     assert.strictEqual(doc.getElementById('fuseBtn').textContent, 'Fusionner');
+    assert.strictEqual(doc.querySelector('.top-links .external-link').textContent, 'Calculateur de statistiques ↗');
     assert.strictEqual(doc.getElementById('status-bar').textContent, 'Prêt - Sélectionnez deux Pokémon et cliquez sur Fusionner');
     assert.strictEqual(JSON.parse(app.window.localStorage.getItem('fusioncalc.settings.v1')).language, 'fr');
 

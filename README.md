@@ -21,6 +21,7 @@ Live site: <https://roundsalmon4.github.io/fusioncalc-web/>
 - Click a name in an evolution line to jump straight to that Pokémon
 - Display options to hide any panel section you don't care about
 - Shareable fusion links and a Copy Link button for the current setup
+- Open either Pokémon in the Stats Calculator with its current nature preselected
 - Interface localization for English, French, German, and Spanish
 
 ## Limitations
@@ -52,7 +53,7 @@ npm test
 
 ## Data Source
 
-Stats, types, abilities, passives, evolution data, and sprites come from [PokeRogue-Dex](https://github.com/Sandstormer/PokeRogue-Dex) (PokeRogue SearchDex), which is generated from the PokéRogue game source. See [NOTICE.md](NOTICE.md) for licensing details.
+Stats, types, abilities, passives, evolution data, and sprites come from [PokeRogue-Dex](https://github.com/Sandstormer/PokeRogue-Dex) (PokeRogue SearchDex), which is generated from the PokéRogue game source. Evolution eligibility metadata (`canEvolve`) is generated from [pagefaultgames/pokerogue](https://github.com/pagefaultgames/pokerogue) (`beta`) during the data sync. See [NOTICE.md](NOTICE.md) for licensing details.
 
 ## Technologies
 
