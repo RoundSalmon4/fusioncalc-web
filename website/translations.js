@@ -166,7 +166,11 @@ const UI_TRANSLATIONS = {
     "ability.shadowShieldNote": "halves damage from moves at full HP (not shown in type table)",
     "ability.teraShellNote": "caps type effectiveness at 0.5x at full HP (not shown in type table)",
     "ability.magicGuardNote": "prevents indirect damage (not shown in type table)",
-    "ability.punkRockNote": "halves sound-based move damage (not shown in type table)"
+    "ability.punkRockNote": "halves sound-based move damage (not shown in type table)",
+    "ability.auraGuardNote": "halves damage from contact moves (not shown in type table)",
+    "ability.deltaStreamNote": "sets Strong Winds; halves super-effective Flying-type damage while active (weather not modeled)",
+    "ability.desolateLandNote": "negates Water-type moves while harsh sunlight is active (weather not modeled)",
+    "ability.primordialSeaNote": "negates Fire-type moves while heavy rain is active (weather not modeled)"
   },
   fr: {
     "app.title": "Calculateur de fusion PokéRogue",
@@ -329,7 +333,11 @@ const UI_TRANSLATIONS = {
     "ability.shadowShieldNote": "réduit de moitié les dégâts des capacités aux PV maximaux (non affiché dans le tableau de types)",
     "ability.teraShellNote": "plafonne l'efficacité du type à 0,5x aux PV maximaux (non affiché dans le tableau de types)",
     "ability.magicGuardNote": "empêche les dégâts indirects (non affiché dans le tableau de types)",
-    "ability.punkRockNote": "réduit de moitié les dégâts des capacités sonores (non affiché dans le tableau de types)"
+    "ability.punkRockNote": "réduit de moitié les dégâts des capacités sonores (non affiché dans le tableau de types)",
+    "ability.auraGuardNote": "réduit de moitié les dégâts des capacités de contact (non affiché dans le tableau de types)",
+    "ability.deltaStreamNote": "déclenche les Vents Violents ; réduit de moitié les dégâts super efficaces de type Vol tant qu'ils sont actifs (météo non modélisée)",
+    "ability.desolateLandNote": "annule les capacités de type Eau tant que le soleil intense est actif (météo non modélisée)",
+    "ability.primordialSeaNote": "annule les capacités de type Feu tant que la pluie battante est active (météo non modélisée)"
   },
   de: {
     "app.title": "PokéRogue-Fusionsrechner",
@@ -492,7 +500,11 @@ const UI_TRANSLATIONS = {
     "ability.shadowShieldNote": "halbiert Attackenschaden bei vollen KP (nicht in der Typentabelle angezeigt)",
     "ability.teraShellNote": "begrenzt die Typeneffektivität bei vollen KP auf 0,5x (nicht in der Typentabelle angezeigt)",
     "ability.magicGuardNote": "verhindert indirekten Schaden (nicht in der Typentabelle angezeigt)",
-    "ability.punkRockNote": "halbiert Schaden von Klangattacken (nicht in der Typentabelle angezeigt)"
+    "ability.punkRockNote": "halbiert Schaden von Klangattacken (nicht in der Typentabelle angezeigt)",
+    "ability.auraGuardNote": "halbiert Schaden von Kontaktattacken (nicht in der Typentabelle angezeigt)",
+    "ability.deltaStreamNote": "erzeugt Stürmische Winde; halbiert sehr effektiven Flug-Schaden, solange sie aktiv sind (Wetter nicht modelliert)",
+    "ability.desolateLandNote": "negiert Wasser-Attacken, solange gleißende Sonne aktiv ist (Wetter nicht modelliert)",
+    "ability.primordialSeaNote": "negiert Feuer-Attacken, solange Dauerregen aktiv ist (Wetter nicht modelliert)"
   },
   es: {
     "app.title": "Calculadora de fusión PokéRogue",
@@ -655,6 +667,10 @@ const UI_TRANSLATIONS = {
     "ability.shadowShieldNote": "reduce a la mitad el daño de movimientos con PS al máximo (no se muestra en la tabla de tipos)",
     "ability.teraShellNote": "limita la eficacia de tipo a 0,5x con PS al máximo (no se muestra en la tabla de tipos)",
     "ability.magicGuardNote": "evita el daño indirecto (no se muestra en la tabla de tipos)",
-    "ability.punkRockNote": "reduce a la mitad el daño de movimientos de sonido (no se muestra en la tabla de tipos)"
+    "ability.punkRockNote": "reduce a la mitad el daño de movimientos de sonido (no se muestra en la tabla de tipos)",
+    "ability.auraGuardNote": "reduce a la mitad el daño de movimientos de contacto (no se muestra en la tabla de tipos)",
+    "ability.deltaStreamNote": "activa Vientos Fuertes; reduce a la mitad el daño supereficaz de tipo Vol mientras están activos (clima no modelado)",
+    "ability.desolateLandNote": "anula los movimientos de tipo Agua mientras el sol abrasador está activo (clima no modelado)",
+    "ability.primordialSeaNote": "anula los movimientos de tipo Fuego mientras la lluvia intensa está activa (clima no modelado)"
   }
 };

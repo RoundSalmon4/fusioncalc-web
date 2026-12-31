@@ -151,6 +151,21 @@ check('conditional and unmodeled ability notes are reported without changing typ
   assert.ok(unknown.parts.includes('not modeled in damage table'));
 });
 
+check('in-scope note-only abilities are reported without changing type chart', () => {
+  elements.inverseBattle.checked = false;
+  for (const [ability, expected] of [
+    ['Aura Guard', 'contact moves'],
+    ['Delta Stream', 'Strong Winds'],
+    ['Desolate Land', 'harsh sunlight'],
+    ['Primordial Sea', 'heavy rain']
+  ]) {
+    const eff = api.calculateTypeEffectiveness('Grass', '', ability);
+    assert.strictEqual(eff.Fire, 2);
+    const info = api.getAbilityEffectInfo(ability);
+    assert.ok(info.parts.some(part => part.includes(expected)), `${ability} note missing`);
+  }
+});
+
 check('fusion palette extraction and recoloring work', () => {
   const pixels = new Uint8ClampedArray([
     255, 0, 0, 255,
