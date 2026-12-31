@@ -253,6 +253,10 @@ const ABILITY_EFFECTS = {
     'TERA SHELL': { noteKey: 'ability.teraShellNote' },
     'MAGIC GUARD': { noteKey: 'ability.magicGuardNote' },
     'PUNK ROCK': { noteKey: 'ability.punkRockNote' },
+    'AURA GUARD': { noteKey: 'ability.auraGuardNote' },
+    'DELTA STREAM': { noteKey: 'ability.deltaStreamNote' },
+    'DESOLATE LAND': { noteKey: 'ability.desolateLandNote' },
+    'PRIMORDIAL SEA': { noteKey: 'ability.primordialSeaNote' },
     'EELEVATE': { immunities: ['Ground'] }
 };
 
