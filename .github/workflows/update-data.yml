@@ -83,6 +83,8 @@ jobs:
 
       - name: Convert JS -> CSV (Node VM sandbox; shared context with stubs)
         shell: bash
+        env:
+          DEX_SHA: ${{ steps.fetch.outputs.dex_short }}
         run: |
           node - <<'NODE'
           const fs = require('fs');
@@ -380,7 +382,13 @@ jobs:
               canEvolve: r.canEvolve
             };
           }
-          fs.writeFileSync('website/pokemon_data.js', '// Generated from PokeRogue-Dex data. Licensed AGPL-3.0. See NOTICE.md and LICENSES/AGPL-3.0.txt.\nconst POKEMON_DATA = ' + JSON.stringify(dataObj, null, 2) + ';\n', 'utf8');
+          const header = `// Auto-generated from Sandstormer/PokeRogue-Dex (AGPL-3.0)
+          // Source: https://github.com/Sandstormer/PokeRogue-Dex
+          // Data derived from pagefaultgames/pokerogue (AGPL-3.0): https://github.com/pagefaultgames/pokerogue
+          // Upstream commit: ${process.env.DEX_SHA || 'unknown'}
+          // All Pokémon asset rights are retained by their original creators.
+          `;
+          fs.writeFileSync('website/pokemon_data.js', header + 'const POKEMON_DATA = ' + JSON.stringify(dataObj, null, 2) + ';\n', 'utf8');
           console.log('Wrote website/pokemon_data.js');
           NODE
 
