@@ -289,6 +289,9 @@ jobs:
           console.log('Wrote website/pokemon_data.js');
           NODE
 
+      - name: Install test dependencies
+        run: npm ci
+
       - name: Run site and data integrity tests
         run: npm test
 
