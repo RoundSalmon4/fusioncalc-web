@@ -15,7 +15,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Chlorophyll",
     "evolution": "Bulbasaur, Ivysaur, Venusaur, Mega Venusaur, Gigantamax Venusaur",
-    "img": "1"
+    "img": "1",
+    "canEvolve": true
   },
   "Ivysaur": {
     "id": 2,
@@ -32,7 +33,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Chlorophyll",
     "evolution": "Bulbasaur, Ivysaur, Venusaur, Mega Venusaur, Gigantamax Venusaur",
-    "img": "2"
+    "img": "2",
+    "canEvolve": true
   },
   "Venusaur": {
     "id": 3,
@@ -49,7 +51,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Chlorophyll",
     "evolution": "Bulbasaur, Ivysaur, Venusaur, Mega Venusaur, Gigantamax Venusaur",
-    "img": "3"
+    "img": "3",
+    "canEvolve": false
   },
   "Mega Venusaur": {
     "id": 3,
@@ -66,7 +69,8 @@ const POKEMON_DATA = {
     "passive": "Seed Sower",
     "hidden": "",
     "evolution": "Bulbasaur, Ivysaur, Venusaur, Mega Venusaur, Gigantamax Venusaur",
-    "img": "3-mega"
+    "img": "3-mega",
+    "canEvolve": false
   },
   "Gigantamax Venusaur": {
     "id": 3,
@@ -83,7 +87,8 @@ const POKEMON_DATA = {
     "passive": "Flower Veil",
     "hidden": "",
     "evolution": "Bulbasaur, Ivysaur, Venusaur, Mega Venusaur, Gigantamax Venusaur",
-    "img": "3-gigantamax"
+    "img": "3-gigantamax",
+    "canEvolve": false
   },
   "Charmander": {
     "id": 4,
@@ -100,7 +105,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Solar Power",
     "evolution": "Charmander, Charmeleon, Charizard, Mega X Charizard, Mega Y Charizard, Gigantamax Charizard",
-    "img": "4"
+    "img": "4",
+    "canEvolve": true
   },
   "Charmeleon": {
     "id": 5,
@@ -117,7 +123,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Solar Power",
     "evolution": "Charmander, Charmeleon, Charizard, Mega X Charizard, Mega Y Charizard, Gigantamax Charizard",
-    "img": "5"
+    "img": "5",
+    "canEvolve": true
   },
   "Charizard": {
     "id": 6,
@@ -134,7 +141,8 @@ const POKEMON_DATA = {
     "passive": "Battle Bond",
     "hidden": "Solar Power",
     "evolution": "Charmander, Charmeleon, Charizard, Mega X Charizard, Mega Y Charizard, Gigantamax Charizard",
-    "img": "6"
+    "img": "6",
+    "canEvolve": false
   },
   "Mega X Charizard": {
     "id": 6,
@@ -151,7 +159,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "",
     "evolution": "Charmander, Charmeleon, Charizard, Mega X Charizard, Mega Y Charizard, Gigantamax Charizard",
-    "img": "6-mega-x"
+    "img": "6-mega-x",
+    "canEvolve": false
   },
   "Mega Y Charizard": {
     "id": 6,
@@ -168,7 +177,8 @@ const POKEMON_DATA = {
     "passive": "Turboblaze",
     "hidden": "",
     "evolution": "Charmander, Charmeleon, Charizard, Mega X Charizard, Mega Y Charizard, Gigantamax Charizard",
-    "img": "6-mega-y"
+    "img": "6-mega-y",
+    "canEvolve": false
   },
   "Gigantamax Charizard": {
     "id": 6,
@@ -185,7 +195,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "Charmander, Charmeleon, Charizard, Mega X Charizard, Mega Y Charizard, Gigantamax Charizard",
-    "img": "6-gigantamax"
+    "img": "6-gigantamax",
+    "canEvolve": false
   },
   "Squirtle": {
     "id": 7,
@@ -202,7 +213,8 @@ const POKEMON_DATA = {
     "passive": "Bulletproof",
     "hidden": "Rain Dish",
     "evolution": "Squirtle, Wartortle, Blastoise, Mega Blastoise, Gigantamax Blastoise",
-    "img": "7"
+    "img": "7",
+    "canEvolve": true
   },
   "Wartortle": {
     "id": 8,
@@ -219,7 +231,8 @@ const POKEMON_DATA = {
     "passive": "Bulletproof",
     "hidden": "Rain Dish",
     "evolution": "Squirtle, Wartortle, Blastoise, Mega Blastoise, Gigantamax Blastoise",
-    "img": "8"
+    "img": "8",
+    "canEvolve": true
   },
   "Blastoise": {
     "id": 9,
@@ -236,7 +249,8 @@ const POKEMON_DATA = {
     "passive": "Bulletproof",
     "hidden": "Rain Dish",
     "evolution": "Squirtle, Wartortle, Blastoise, Mega Blastoise, Gigantamax Blastoise",
-    "img": "9"
+    "img": "9",
+    "canEvolve": false
   },
   "Mega Blastoise": {
     "id": 9,
@@ -253,7 +267,8 @@ const POKEMON_DATA = {
     "passive": "Bulletproof",
     "hidden": "",
     "evolution": "Squirtle, Wartortle, Blastoise, Mega Blastoise, Gigantamax Blastoise",
-    "img": "9-mega"
+    "img": "9-mega",
+    "canEvolve": false
   },
   "Gigantamax Blastoise": {
     "id": 9,
@@ -270,7 +285,8 @@ const POKEMON_DATA = {
     "passive": "Bulletproof",
     "hidden": "",
     "evolution": "Squirtle, Wartortle, Blastoise, Mega Blastoise, Gigantamax Blastoise",
-    "img": "9-gigantamax"
+    "img": "9-gigantamax",
+    "canEvolve": false
   },
   "Caterpie": {
     "id": 10,
@@ -287,7 +303,8 @@ const POKEMON_DATA = {
     "passive": "Gluttony",
     "hidden": "Run Away",
     "evolution": "Caterpie, Metapod, Butterfree, Gigantamax Butterfree",
-    "img": "10"
+    "img": "10",
+    "canEvolve": true
   },
   "Metapod": {
     "id": 11,
@@ -304,7 +321,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Caterpie, Metapod, Butterfree, Gigantamax Butterfree",
-    "img": "11"
+    "img": "11",
+    "canEvolve": true
   },
   "Butterfree": {
     "id": 12,
@@ -321,7 +339,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "Tinted Lens",
     "evolution": "Caterpie, Metapod, Butterfree, Gigantamax Butterfree",
-    "img": "12"
+    "img": "12",
+    "canEvolve": false
   },
   "Gigantamax Butterfree": {
     "id": 12,
@@ -338,7 +357,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "",
     "evolution": "Caterpie, Metapod, Butterfree, Gigantamax Butterfree",
-    "img": "12-gigantamax"
+    "img": "12-gigantamax",
+    "canEvolve": false
   },
   "Weedle": {
     "id": 13,
@@ -355,7 +375,8 @@ const POKEMON_DATA = {
     "passive": "Poison Point",
     "hidden": "Run Away",
     "evolution": "Weedle, Kakuna, Beedrill, Mega Beedrill",
-    "img": "13"
+    "img": "13",
+    "canEvolve": true
   },
   "Kakuna": {
     "id": 14,
@@ -372,7 +393,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Weedle, Kakuna, Beedrill, Mega Beedrill",
-    "img": "14"
+    "img": "14",
+    "canEvolve": true
   },
   "Beedrill": {
     "id": 15,
@@ -389,7 +411,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Sniper",
     "evolution": "Weedle, Kakuna, Beedrill, Mega Beedrill",
-    "img": "15"
+    "img": "15",
+    "canEvolve": false
   },
   "Mega Beedrill": {
     "id": 15,
@@ -406,7 +429,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "",
     "evolution": "Weedle, Kakuna, Beedrill, Mega Beedrill",
-    "img": "15-mega"
+    "img": "15-mega",
+    "canEvolve": false
   },
   "Pidgey": {
     "id": 16,
@@ -423,7 +447,8 @@ const POKEMON_DATA = {
     "passive": "Gale Wings",
     "hidden": "Big Pecks",
     "evolution": "Pidgey, Pidgeotto, Pidgeot, Mega Pidgeot",
-    "img": "16"
+    "img": "16",
+    "canEvolve": true
   },
   "Pidgeotto": {
     "id": 17,
@@ -440,7 +465,8 @@ const POKEMON_DATA = {
     "passive": "Gale Wings",
     "hidden": "Big Pecks",
     "evolution": "Pidgey, Pidgeotto, Pidgeot, Mega Pidgeot",
-    "img": "17"
+    "img": "17",
+    "canEvolve": true
   },
   "Pidgeot": {
     "id": 18,
@@ -457,7 +483,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Big Pecks",
     "evolution": "Pidgey, Pidgeotto, Pidgeot, Mega Pidgeot",
-    "img": "18"
+    "img": "18",
+    "canEvolve": false
   },
   "Mega Pidgeot": {
     "id": 18,
@@ -474,7 +501,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "",
     "evolution": "Pidgey, Pidgeotto, Pidgeot, Mega Pidgeot",
-    "img": "18-mega"
+    "img": "18-mega",
+    "canEvolve": false
   },
   "Rattata": {
     "id": 19,
@@ -491,7 +519,8 @@ const POKEMON_DATA = {
     "passive": "Strong Jaw",
     "hidden": "Hustle",
     "evolution": "Rattata, Raticate",
-    "img": "19"
+    "img": "19",
+    "canEvolve": true
   },
   "Raticate": {
     "id": 20,
@@ -508,7 +537,8 @@ const POKEMON_DATA = {
     "passive": "Strong Jaw",
     "hidden": "Hustle",
     "evolution": "Rattata, Raticate",
-    "img": "20"
+    "img": "20",
+    "canEvolve": false
   },
   "Spearow": {
     "id": 21,
@@ -525,7 +555,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Sniper",
     "evolution": "Spearow, Fearow",
-    "img": "21"
+    "img": "21",
+    "canEvolve": true
   },
   "Fearow": {
     "id": 22,
@@ -542,7 +573,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Sniper",
     "evolution": "Spearow, Fearow",
-    "img": "22"
+    "img": "22",
+    "canEvolve": false
   },
   "Ekans": {
     "id": 23,
@@ -559,7 +591,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Unnerve",
     "evolution": "Ekans, Arbok",
-    "img": "23"
+    "img": "23",
+    "canEvolve": true
   },
   "Arbok": {
     "id": 24,
@@ -576,7 +609,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Unnerve",
     "evolution": "Ekans, Arbok",
-    "img": "24"
+    "img": "24",
+    "canEvolve": false
   },
   "Pikachu": {
     "id": 25,
@@ -593,7 +627,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Lightning Rod",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "25"
+    "img": "25",
+    "canEvolve": true
   },
   "Partner Pikachu": {
     "id": 25,
@@ -610,7 +645,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Lightning Rod",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "25-partner"
+    "img": "25-partner",
+    "canEvolve": true
   },
   "Cosplay Pikachu": {
     "id": 25,
@@ -627,7 +663,8 @@ const POKEMON_DATA = {
     "passive": "Costar",
     "hidden": "Lightning Rod",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "25-cosplay"
+    "img": "25-cosplay",
+    "canEvolve": true
   },
   "Cool Cosplay Pikachu": {
     "id": 25,
@@ -644,7 +681,8 @@ const POKEMON_DATA = {
     "passive": "Steely Spirit",
     "hidden": "Lightning Rod",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "25-cool-cosplay"
+    "img": "25-cool-cosplay",
+    "canEvolve": true
   },
   "Beauty Cosplay Pikachu": {
     "id": 25,
@@ -661,7 +699,8 @@ const POKEMON_DATA = {
     "passive": "Queenly Majesty",
     "hidden": "Lightning Rod",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "25-beauty-cosplay"
+    "img": "25-beauty-cosplay",
+    "canEvolve": true
   },
   "Cute Cosplay Pikachu": {
     "id": 25,
@@ -678,7 +717,8 @@ const POKEMON_DATA = {
     "passive": "Misty Surge",
     "hidden": "Lightning Rod",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "25-cute-cosplay"
+    "img": "25-cute-cosplay",
+    "canEvolve": true
   },
   "Smart Cosplay Pikachu": {
     "id": 25,
@@ -695,7 +735,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "Lightning Rod",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "25-smart-cosplay"
+    "img": "25-smart-cosplay",
+    "canEvolve": true
   },
   "Tough Cosplay Pikachu": {
     "id": 25,
@@ -712,7 +753,8 @@ const POKEMON_DATA = {
     "passive": "Libero",
     "hidden": "Lightning Rod",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "25-tough-cosplay"
+    "img": "25-tough-cosplay",
+    "canEvolve": true
   },
   "Gigantamax Pikachu": {
     "id": 25,
@@ -729,7 +771,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "25-gigantamax"
+    "img": "25-gigantamax",
+    "canEvolve": true
   },
   "Raichu": {
     "id": 26,
@@ -746,7 +789,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Lightning Rod",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "26"
+    "img": "26",
+    "canEvolve": false
   },
   "Mega X Raichu": {
     "id": 26,
@@ -763,7 +807,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "26-mega-x"
+    "img": "26-mega-x",
+    "canEvolve": false
   },
   "Mega Y Raichu": {
     "id": 26,
@@ -780,7 +825,8 @@ const POKEMON_DATA = {
     "passive": "Teravolt",
     "hidden": "",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "26-mega-y"
+    "img": "26-mega-y",
+    "canEvolve": false
   },
   "Sandshrew": {
     "id": 27,
@@ -797,7 +843,8 @@ const POKEMON_DATA = {
     "passive": "Sand Stream",
     "hidden": "Sand Rush",
     "evolution": "Sandshrew, Sandslash",
-    "img": "27"
+    "img": "27",
+    "canEvolve": true
   },
   "Sandslash": {
     "id": 28,
@@ -814,7 +861,8 @@ const POKEMON_DATA = {
     "passive": "Sand Stream",
     "hidden": "Sand Rush",
     "evolution": "Sandshrew, Sandslash",
-    "img": "28"
+    "img": "28",
+    "canEvolve": false
   },
   "Female Nidoran": {
     "id": 29,
@@ -831,7 +879,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Debris",
     "hidden": "Hustle",
     "evolution": "Female Nidoran, Nidorina, Nidoqueen",
-    "img": "29"
+    "img": "29",
+    "canEvolve": true
   },
   "Nidorina": {
     "id": 30,
@@ -848,7 +897,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Debris",
     "hidden": "Hustle",
     "evolution": "Female Nidoran, Nidorina, Nidoqueen",
-    "img": "30"
+    "img": "30",
+    "canEvolve": true
   },
   "Nidoqueen": {
     "id": 31,
@@ -865,7 +915,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Debris",
     "hidden": "Sheer Force",
     "evolution": "Female Nidoran, Nidorina, Nidoqueen",
-    "img": "31"
+    "img": "31",
+    "canEvolve": false
   },
   "Male Nidoran": {
     "id": 32,
@@ -882,7 +933,8 @@ const POKEMON_DATA = {
     "passive": "Guts",
     "hidden": "Hustle",
     "evolution": "Male Nidoran, Nidorino, Nidoking",
-    "img": "32"
+    "img": "32",
+    "canEvolve": true
   },
   "Nidorino": {
     "id": 33,
@@ -899,7 +951,8 @@ const POKEMON_DATA = {
     "passive": "Guts",
     "hidden": "Hustle",
     "evolution": "Male Nidoran, Nidorino, Nidoking",
-    "img": "33"
+    "img": "33",
+    "canEvolve": true
   },
   "Nidoking": {
     "id": 34,
@@ -916,7 +969,8 @@ const POKEMON_DATA = {
     "passive": "Guts",
     "hidden": "Sheer Force",
     "evolution": "Male Nidoran, Nidorino, Nidoking",
-    "img": "34"
+    "img": "34",
+    "canEvolve": false
   },
   "Clefairy": {
     "id": 35,
@@ -933,7 +987,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Clefairy, Clefable, Mega Clefable, Cleffa",
-    "img": "35"
+    "img": "35",
+    "canEvolve": true
   },
   "Clefable": {
     "id": 36,
@@ -950,7 +1005,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "Unaware",
     "evolution": "Clefairy, Clefable, Mega Clefable, Cleffa",
-    "img": "36"
+    "img": "36",
+    "canEvolve": false
   },
   "Mega Clefable": {
     "id": 36,
@@ -967,7 +1023,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "",
     "evolution": "Clefairy, Clefable, Mega Clefable, Cleffa",
-    "img": "36-mega"
+    "img": "36-mega",
+    "canEvolve": false
   },
   "Vulpix": {
     "id": 37,
@@ -984,7 +1041,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Drought",
     "evolution": "Vulpix, Ninetales",
-    "img": "37"
+    "img": "37",
+    "canEvolve": true
   },
   "Ninetales": {
     "id": 38,
@@ -1001,7 +1059,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Drought",
     "evolution": "Vulpix, Ninetales",
-    "img": "38"
+    "img": "38",
+    "canEvolve": false
   },
   "Jigglypuff": {
     "id": 39,
@@ -1018,7 +1077,8 @@ const POKEMON_DATA = {
     "passive": "Huge Power",
     "hidden": "Friend Guard",
     "evolution": "Jigglypuff, Wigglytuff, Igglybuff",
-    "img": "39"
+    "img": "39",
+    "canEvolve": true
   },
   "Wigglytuff": {
     "id": 40,
@@ -1035,7 +1095,8 @@ const POKEMON_DATA = {
     "passive": "Huge Power",
     "hidden": "Frisk",
     "evolution": "Jigglypuff, Wigglytuff, Igglybuff",
-    "img": "40"
+    "img": "40",
+    "canEvolve": false
   },
   "Zubat": {
     "id": 41,
@@ -1052,7 +1113,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Infiltrator",
     "evolution": "Zubat, Golbat, Crobat",
-    "img": "41"
+    "img": "41",
+    "canEvolve": true
   },
   "Golbat": {
     "id": 42,
@@ -1069,7 +1131,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Infiltrator",
     "evolution": "Zubat, Golbat, Crobat",
-    "img": "42"
+    "img": "42",
+    "canEvolve": true
   },
   "Oddish": {
     "id": 43,
@@ -1086,7 +1149,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Run Away",
     "evolution": "Oddish, Gloom, Vileplume, Bellossom",
-    "img": "43"
+    "img": "43",
+    "canEvolve": true
   },
   "Gloom": {
     "id": 44,
@@ -1103,7 +1167,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Stench",
     "evolution": "Oddish, Gloom, Vileplume, Bellossom",
-    "img": "44"
+    "img": "44",
+    "canEvolve": true
   },
   "Vileplume": {
     "id": 45,
@@ -1120,7 +1185,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Effect Spore",
     "evolution": "Oddish, Gloom, Vileplume, Bellossom",
-    "img": "45"
+    "img": "45",
+    "canEvolve": false
   },
   "Paras": {
     "id": 46,
@@ -1137,7 +1203,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Damp",
     "evolution": "Paras, Parasect",
-    "img": "46"
+    "img": "46",
+    "canEvolve": true
   },
   "Parasect": {
     "id": 47,
@@ -1154,7 +1221,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Damp",
     "evolution": "Paras, Parasect",
-    "img": "47"
+    "img": "47",
+    "canEvolve": false
   },
   "Venonat": {
     "id": 48,
@@ -1171,7 +1239,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "Run Away",
     "evolution": "Venonat, Venomoth",
-    "img": "48"
+    "img": "48",
+    "canEvolve": true
   },
   "Venomoth": {
     "id": 49,
@@ -1188,7 +1257,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Wonder Skin",
     "evolution": "Venonat, Venomoth",
-    "img": "49"
+    "img": "49",
+    "canEvolve": false
   },
   "Diglett": {
     "id": 50,
@@ -1205,7 +1275,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Sand Force",
     "evolution": "Diglett, Dugtrio",
-    "img": "50"
+    "img": "50",
+    "canEvolve": true
   },
   "Dugtrio": {
     "id": 51,
@@ -1222,7 +1293,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Sand Force",
     "evolution": "Diglett, Dugtrio",
-    "img": "51"
+    "img": "51",
+    "canEvolve": false
   },
   "Meowth": {
     "id": 52,
@@ -1239,7 +1311,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Unnerve",
     "evolution": "Meowth, Gigantamax Meowth, Persian",
-    "img": "52"
+    "img": "52",
+    "canEvolve": true
   },
   "Gigantamax Meowth": {
     "id": 52,
@@ -1256,7 +1329,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "",
     "evolution": "Meowth, Gigantamax Meowth, Persian",
-    "img": "52-gigantamax"
+    "img": "52-gigantamax",
+    "canEvolve": true
   },
   "Persian": {
     "id": 53,
@@ -1273,7 +1347,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Unnerve",
     "evolution": "Meowth, Gigantamax Meowth, Persian",
-    "img": "53"
+    "img": "53",
+    "canEvolve": false
   },
   "Psyduck": {
     "id": 54,
@@ -1290,7 +1365,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Swift Swim",
     "evolution": "Psyduck, Golduck",
-    "img": "54"
+    "img": "54",
+    "canEvolve": true
   },
   "Golduck": {
     "id": 55,
@@ -1307,7 +1383,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Swift Swim",
     "evolution": "Psyduck, Golduck",
-    "img": "55"
+    "img": "55",
+    "canEvolve": false
   },
   "Mankey": {
     "id": 56,
@@ -1324,7 +1401,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "Defiant",
     "evolution": "Mankey, Primeape, Annihilape",
-    "img": "56"
+    "img": "56",
+    "canEvolve": true
   },
   "Primeape": {
     "id": 57,
@@ -1341,7 +1419,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "Defiant",
     "evolution": "Mankey, Primeape, Annihilape",
-    "img": "57"
+    "img": "57",
+    "canEvolve": true
   },
   "Growlithe": {
     "id": 58,
@@ -1358,7 +1437,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "Justified",
     "evolution": "Growlithe, Arcanine",
-    "img": "58"
+    "img": "58",
+    "canEvolve": true
   },
   "Arcanine": {
     "id": 59,
@@ -1375,7 +1455,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "Justified",
     "evolution": "Growlithe, Arcanine",
-    "img": "59"
+    "img": "59",
+    "canEvolve": false
   },
   "Poliwag": {
     "id": 60,
@@ -1392,7 +1473,8 @@ const POKEMON_DATA = {
     "passive": "No Guard",
     "hidden": "Swift Swim",
     "evolution": "Poliwag, Poliwhirl, Poliwrath, Politoed",
-    "img": "60"
+    "img": "60",
+    "canEvolve": true
   },
   "Poliwhirl": {
     "id": 61,
@@ -1409,7 +1491,8 @@ const POKEMON_DATA = {
     "passive": "No Guard",
     "hidden": "Swift Swim",
     "evolution": "Poliwag, Poliwhirl, Poliwrath, Politoed",
-    "img": "61"
+    "img": "61",
+    "canEvolve": true
   },
   "Poliwrath": {
     "id": 62,
@@ -1426,7 +1509,8 @@ const POKEMON_DATA = {
     "passive": "No Guard",
     "hidden": "Swift Swim",
     "evolution": "Poliwag, Poliwhirl, Poliwrath, Politoed",
-    "img": "62"
+    "img": "62",
+    "canEvolve": false
   },
   "Abra": {
     "id": 63,
@@ -1443,7 +1527,8 @@ const POKEMON_DATA = {
     "passive": "Comatose",
     "hidden": "Magic Guard",
     "evolution": "Abra, Kadabra, Alakazam, Mega Alakazam",
-    "img": "63"
+    "img": "63",
+    "canEvolve": true
   },
   "Kadabra": {
     "id": 64,
@@ -1460,7 +1545,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "Magic Guard",
     "evolution": "Abra, Kadabra, Alakazam, Mega Alakazam",
-    "img": "64"
+    "img": "64",
+    "canEvolve": true
   },
   "Alakazam": {
     "id": 65,
@@ -1477,7 +1563,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "Magic Guard",
     "evolution": "Abra, Kadabra, Alakazam, Mega Alakazam",
-    "img": "65"
+    "img": "65",
+    "canEvolve": false
   },
   "Mega Alakazam": {
     "id": 65,
@@ -1494,7 +1581,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "",
     "evolution": "Abra, Kadabra, Alakazam, Mega Alakazam",
-    "img": "65-mega"
+    "img": "65-mega",
+    "canEvolve": false
   },
   "Machop": {
     "id": 66,
@@ -1511,7 +1599,8 @@ const POKEMON_DATA = {
     "passive": "Quick Feet",
     "hidden": "Steadfast",
     "evolution": "Machop, Machoke, Machamp, Gigantamax Machamp",
-    "img": "66"
+    "img": "66",
+    "canEvolve": true
   },
   "Machoke": {
     "id": 67,
@@ -1528,7 +1617,8 @@ const POKEMON_DATA = {
     "passive": "Quick Feet",
     "hidden": "Steadfast",
     "evolution": "Machop, Machoke, Machamp, Gigantamax Machamp",
-    "img": "67"
+    "img": "67",
+    "canEvolve": true
   },
   "Machamp": {
     "id": 68,
@@ -1545,7 +1635,8 @@ const POKEMON_DATA = {
     "passive": "Quick Feet",
     "hidden": "Steadfast",
     "evolution": "Machop, Machoke, Machamp, Gigantamax Machamp",
-    "img": "68"
+    "img": "68",
+    "canEvolve": false
   },
   "Gigantamax Machamp": {
     "id": 68,
@@ -1562,7 +1653,8 @@ const POKEMON_DATA = {
     "passive": "Quick Feet",
     "hidden": "",
     "evolution": "Machop, Machoke, Machamp, Gigantamax Machamp",
-    "img": "68-gigantamax"
+    "img": "68-gigantamax",
+    "canEvolve": false
   },
   "Bellsprout": {
     "id": 69,
@@ -1579,7 +1671,8 @@ const POKEMON_DATA = {
     "passive": "Flower Gift",
     "hidden": "Gluttony",
     "evolution": "Bellsprout, Weepinbell, Victreebel, Mega Victreebel",
-    "img": "69"
+    "img": "69",
+    "canEvolve": true
   },
   "Weepinbell": {
     "id": 70,
@@ -1596,7 +1689,8 @@ const POKEMON_DATA = {
     "passive": "Flower Gift",
     "hidden": "Gluttony",
     "evolution": "Bellsprout, Weepinbell, Victreebel, Mega Victreebel",
-    "img": "70"
+    "img": "70",
+    "canEvolve": true
   },
   "Victreebel": {
     "id": 71,
@@ -1613,7 +1707,8 @@ const POKEMON_DATA = {
     "passive": "Flower Gift",
     "hidden": "Gluttony",
     "evolution": "Bellsprout, Weepinbell, Victreebel, Mega Victreebel",
-    "img": "71"
+    "img": "71",
+    "canEvolve": false
   },
   "Mega Victreebel": {
     "id": 71,
@@ -1630,7 +1725,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Debris",
     "hidden": "",
     "evolution": "Bellsprout, Weepinbell, Victreebel, Mega Victreebel",
-    "img": "71-mega"
+    "img": "71-mega",
+    "canEvolve": false
   },
   "Tentacool": {
     "id": 72,
@@ -1647,7 +1743,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Chain",
     "hidden": "Rain Dish",
     "evolution": "Tentacool, Tentacruel",
-    "img": "72"
+    "img": "72",
+    "canEvolve": true
   },
   "Tentacruel": {
     "id": 73,
@@ -1664,7 +1761,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Chain",
     "hidden": "Rain Dish",
     "evolution": "Tentacool, Tentacruel",
-    "img": "73"
+    "img": "73",
+    "canEvolve": false
   },
   "Geodude": {
     "id": 74,
@@ -1681,7 +1779,8 @@ const POKEMON_DATA = {
     "passive": "Dry Skin",
     "hidden": "Sand Veil",
     "evolution": "Geodude, Graveler, Golem",
-    "img": "74"
+    "img": "74",
+    "canEvolve": true
   },
   "Graveler": {
     "id": 75,
@@ -1698,7 +1797,8 @@ const POKEMON_DATA = {
     "passive": "Dry Skin",
     "hidden": "Sand Veil",
     "evolution": "Geodude, Graveler, Golem",
-    "img": "75"
+    "img": "75",
+    "canEvolve": true
   },
   "Golem": {
     "id": 76,
@@ -1715,7 +1815,8 @@ const POKEMON_DATA = {
     "passive": "Dry Skin",
     "hidden": "Sand Veil",
     "evolution": "Geodude, Graveler, Golem",
-    "img": "76"
+    "img": "76",
+    "canEvolve": false
   },
   "Ponyta": {
     "id": 77,
@@ -1732,7 +1833,8 @@ const POKEMON_DATA = {
     "passive": "Fire Mane",
     "hidden": "Flame Body",
     "evolution": "Ponyta, Rapidash",
-    "img": "77"
+    "img": "77",
+    "canEvolve": true
   },
   "Rapidash": {
     "id": 78,
@@ -1749,7 +1851,8 @@ const POKEMON_DATA = {
     "passive": "Fire Mane",
     "hidden": "Flame Body",
     "evolution": "Ponyta, Rapidash",
-    "img": "78"
+    "img": "78",
+    "canEvolve": false
   },
   "Slowpoke": {
     "id": 79,
@@ -1766,7 +1869,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Regenerator",
     "evolution": "Slowpoke, Slowbro, Mega Slowbro, Slowking",
-    "img": "79"
+    "img": "79",
+    "canEvolve": true
   },
   "Slowbro": {
     "id": 80,
@@ -1783,7 +1887,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Regenerator",
     "evolution": "Slowpoke, Slowbro, Mega Slowbro, Slowking",
-    "img": "80"
+    "img": "80",
+    "canEvolve": false
   },
   "Mega Slowbro": {
     "id": 80,
@@ -1800,7 +1905,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "",
     "evolution": "Slowpoke, Slowbro, Mega Slowbro, Slowking",
-    "img": "80-mega"
+    "img": "80-mega",
+    "canEvolve": false
   },
   "Magnemite": {
     "id": 81,
@@ -1817,7 +1923,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "Analytic",
     "evolution": "Magnemite, Magneton, Magnezone",
-    "img": "81"
+    "img": "81",
+    "canEvolve": true
   },
   "Magneton": {
     "id": 82,
@@ -1834,7 +1941,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "Analytic",
     "evolution": "Magnemite, Magneton, Magnezone",
-    "img": "82"
+    "img": "82",
+    "canEvolve": true
   },
   "Farfetch’d": {
     "id": 83,
@@ -1851,7 +1959,8 @@ const POKEMON_DATA = {
     "passive": "Sniper",
     "hidden": "Defiant",
     "evolution": "Farfetch’d",
-    "img": "83"
+    "img": "83",
+    "canEvolve": false
   },
   "Doduo": {
     "id": 84,
@@ -1868,7 +1977,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Tangled Feet",
     "evolution": "Doduo, Dodrio",
-    "img": "84"
+    "img": "84",
+    "canEvolve": true
   },
   "Dodrio": {
     "id": 85,
@@ -1885,7 +1995,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Tangled Feet",
     "evolution": "Doduo, Dodrio",
-    "img": "85"
+    "img": "85",
+    "canEvolve": false
   },
   "Seel": {
     "id": 86,
@@ -1902,7 +2013,8 @@ const POKEMON_DATA = {
     "passive": "Water Bubble",
     "hidden": "Ice Body",
     "evolution": "Seel, Dewgong",
-    "img": "86"
+    "img": "86",
+    "canEvolve": true
   },
   "Dewgong": {
     "id": 87,
@@ -1919,7 +2031,8 @@ const POKEMON_DATA = {
     "passive": "Water Bubble",
     "hidden": "Ice Body",
     "evolution": "Seel, Dewgong",
-    "img": "87"
+    "img": "87",
+    "canEvolve": false
   },
   "Grimer": {
     "id": 88,
@@ -1936,7 +2049,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Poison Touch",
     "evolution": "Grimer, Muk",
-    "img": "88"
+    "img": "88",
+    "canEvolve": true
   },
   "Muk": {
     "id": 89,
@@ -1953,7 +2067,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Poison Touch",
     "evolution": "Grimer, Muk",
-    "img": "89"
+    "img": "89",
+    "canEvolve": false
   },
   "Shellder": {
     "id": 90,
@@ -1970,7 +2085,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Overcoat",
     "evolution": "Shellder, Cloyster",
-    "img": "90"
+    "img": "90",
+    "canEvolve": true
   },
   "Cloyster": {
     "id": 91,
@@ -1987,7 +2103,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Overcoat",
     "evolution": "Shellder, Cloyster",
-    "img": "91"
+    "img": "91",
+    "canEvolve": false
   },
   "Gastly": {
     "id": 92,
@@ -2004,7 +2121,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "",
     "evolution": "Gastly, Haunter, Gengar, Mega Gengar, Gigantamax Gengar",
-    "img": "92"
+    "img": "92",
+    "canEvolve": true
   },
   "Haunter": {
     "id": 93,
@@ -2021,7 +2139,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "",
     "evolution": "Gastly, Haunter, Gengar, Mega Gengar, Gigantamax Gengar",
-    "img": "93"
+    "img": "93",
+    "canEvolve": true
   },
   "Gengar": {
     "id": 94,
@@ -2038,7 +2157,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "",
     "evolution": "Gastly, Haunter, Gengar, Mega Gengar, Gigantamax Gengar",
-    "img": "94"
+    "img": "94",
+    "canEvolve": false
   },
   "Mega Gengar": {
     "id": 94,
@@ -2055,7 +2175,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "Gastly, Haunter, Gengar, Mega Gengar, Gigantamax Gengar",
-    "img": "94-mega"
+    "img": "94-mega",
+    "canEvolve": false
   },
   "Gigantamax Gengar": {
     "id": 94,
@@ -2072,7 +2193,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "",
     "evolution": "Gastly, Haunter, Gengar, Mega Gengar, Gigantamax Gengar",
-    "img": "94-gigantamax"
+    "img": "94-gigantamax",
+    "canEvolve": false
   },
   "Onix": {
     "id": 95,
@@ -2089,7 +2211,8 @@ const POKEMON_DATA = {
     "passive": "Rocky Payload",
     "hidden": "Weak Armor",
     "evolution": "Onix, Steelix, Mega Steelix",
-    "img": "95"
+    "img": "95",
+    "canEvolve": true
   },
   "Drowzee": {
     "id": 96,
@@ -2106,7 +2229,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "Inner Focus",
     "evolution": "Drowzee, Hypno",
-    "img": "96"
+    "img": "96",
+    "canEvolve": true
   },
   "Hypno": {
     "id": 97,
@@ -2123,7 +2247,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "Inner Focus",
     "evolution": "Drowzee, Hypno",
-    "img": "97"
+    "img": "97",
+    "canEvolve": false
   },
   "Krabby": {
     "id": 98,
@@ -2140,7 +2265,8 @@ const POKEMON_DATA = {
     "passive": "Unburden",
     "hidden": "Sheer Force",
     "evolution": "Krabby, Kingler, Gigantamax Kingler",
-    "img": "98"
+    "img": "98",
+    "canEvolve": true
   },
   "Kingler": {
     "id": 99,
@@ -2157,7 +2283,8 @@ const POKEMON_DATA = {
     "passive": "Unburden",
     "hidden": "Sheer Force",
     "evolution": "Krabby, Kingler, Gigantamax Kingler",
-    "img": "99"
+    "img": "99",
+    "canEvolve": false
   },
   "Gigantamax Kingler": {
     "id": 99,
@@ -2174,7 +2301,8 @@ const POKEMON_DATA = {
     "passive": "Unburden",
     "hidden": "",
     "evolution": "Krabby, Kingler, Gigantamax Kingler",
-    "img": "99-gigantamax"
+    "img": "99-gigantamax",
+    "canEvolve": false
   },
   "Voltorb": {
     "id": 100,
@@ -2191,7 +2319,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Aftermath",
     "evolution": "Voltorb, Electrode",
-    "img": "100"
+    "img": "100",
+    "canEvolve": true
   },
   "Electrode": {
     "id": 101,
@@ -2208,7 +2337,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Aftermath",
     "evolution": "Voltorb, Electrode",
-    "img": "101"
+    "img": "101",
+    "canEvolve": false
   },
   "Exeggcute": {
     "id": 102,
@@ -2225,7 +2355,8 @@ const POKEMON_DATA = {
     "passive": "Ripen",
     "hidden": "Harvest",
     "evolution": "Exeggcute, Exeggutor, Alola Exeggutor",
-    "img": "102"
+    "img": "102",
+    "canEvolve": true
   },
   "Exeggutor": {
     "id": 103,
@@ -2242,7 +2373,8 @@ const POKEMON_DATA = {
     "passive": "Ripen",
     "hidden": "Harvest",
     "evolution": "Exeggcute, Exeggutor, Alola Exeggutor",
-    "img": "103"
+    "img": "103",
+    "canEvolve": false
   },
   "Cubone": {
     "id": 104,
@@ -2259,7 +2391,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Battle Armor",
     "evolution": "Cubone, Marowak, Alola Marowak",
-    "img": "104"
+    "img": "104",
+    "canEvolve": true
   },
   "Marowak": {
     "id": 105,
@@ -2276,7 +2409,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Battle Armor",
     "evolution": "Cubone, Marowak, Alola Marowak",
-    "img": "105"
+    "img": "105",
+    "canEvolve": false
   },
   "Hitmonlee": {
     "id": 106,
@@ -2293,7 +2427,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Unburden",
     "evolution": "Hitmonlee, Hitmonchan, Tyrogue, Hitmontop",
-    "img": "106"
+    "img": "106",
+    "canEvolve": false
   },
   "Hitmonchan": {
     "id": 107,
@@ -2310,7 +2445,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Inner Focus",
     "evolution": "Hitmonlee, Hitmonchan, Tyrogue, Hitmontop",
-    "img": "107"
+    "img": "107",
+    "canEvolve": false
   },
   "Lickitung": {
     "id": 108,
@@ -2327,7 +2463,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Cloud Nine",
     "evolution": "Lickitung, Lickilicky",
-    "img": "108"
+    "img": "108",
+    "canEvolve": true
   },
   "Koffing": {
     "id": 109,
@@ -2344,7 +2481,8 @@ const POKEMON_DATA = {
     "passive": "White Smoke",
     "hidden": "Stench",
     "evolution": "Koffing, Weezing, Galar Weezing",
-    "img": "109"
+    "img": "109",
+    "canEvolve": true
   },
   "Weezing": {
     "id": 110,
@@ -2361,7 +2499,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Stench",
     "evolution": "Koffing, Weezing, Galar Weezing",
-    "img": "110"
+    "img": "110",
+    "canEvolve": false
   },
   "Rhyhorn": {
     "id": 111,
@@ -2378,7 +2517,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Reckless",
     "evolution": "Rhyhorn, Rhydon, Rhyperior",
-    "img": "111"
+    "img": "111",
+    "canEvolve": true
   },
   "Rhydon": {
     "id": 112,
@@ -2395,7 +2535,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Reckless",
     "evolution": "Rhyhorn, Rhydon, Rhyperior",
-    "img": "112"
+    "img": "112",
+    "canEvolve": true
   },
   "Chansey": {
     "id": 113,
@@ -2412,7 +2553,8 @@ const POKEMON_DATA = {
     "passive": "Friend Guard",
     "hidden": "Healer",
     "evolution": "Chansey, Blissey, Happiny",
-    "img": "113"
+    "img": "113",
+    "canEvolve": true
   },
   "Tangela": {
     "id": 114,
@@ -2429,7 +2571,8 @@ const POKEMON_DATA = {
     "passive": "Tangling Hair",
     "hidden": "Regenerator",
     "evolution": "Tangela, Tangrowth",
-    "img": "114"
+    "img": "114",
+    "canEvolve": true
   },
   "Kangaskhan": {
     "id": 115,
@@ -2446,7 +2589,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "Inner Focus",
     "evolution": "Kangaskhan, Mega Kangaskhan",
-    "img": "115"
+    "img": "115",
+    "canEvolve": false
   },
   "Mega Kangaskhan": {
     "id": 115,
@@ -2463,7 +2607,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "",
     "evolution": "Kangaskhan, Mega Kangaskhan",
-    "img": "115-mega"
+    "img": "115-mega",
+    "canEvolve": false
   },
   "Horsea": {
     "id": 116,
@@ -2480,7 +2625,8 @@ const POKEMON_DATA = {
     "passive": "Dragon’s Maw",
     "hidden": "Damp",
     "evolution": "Horsea, Seadra, Kingdra",
-    "img": "116"
+    "img": "116",
+    "canEvolve": true
   },
   "Seadra": {
     "id": 117,
@@ -2497,7 +2643,8 @@ const POKEMON_DATA = {
     "passive": "Dragon’s Maw",
     "hidden": "Damp",
     "evolution": "Horsea, Seadra, Kingdra",
-    "img": "117"
+    "img": "117",
+    "canEvolve": true
   },
   "Goldeen": {
     "id": 118,
@@ -2514,7 +2661,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Lightning Rod",
     "evolution": "Goldeen, Seaking",
-    "img": "118"
+    "img": "118",
+    "canEvolve": true
   },
   "Seaking": {
     "id": 119,
@@ -2531,7 +2679,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Lightning Rod",
     "evolution": "Goldeen, Seaking",
-    "img": "119"
+    "img": "119",
+    "canEvolve": false
   },
   "Staryu": {
     "id": 120,
@@ -2548,7 +2697,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Analytic",
     "evolution": "Staryu, Starmie, Mega Starmie",
-    "img": "120"
+    "img": "120",
+    "canEvolve": true
   },
   "Starmie": {
     "id": 121,
@@ -2565,7 +2715,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Analytic",
     "evolution": "Staryu, Starmie, Mega Starmie",
-    "img": "121"
+    "img": "121",
+    "canEvolve": false
   },
   "Mega Starmie": {
     "id": 121,
@@ -2582,7 +2733,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "",
     "evolution": "Staryu, Starmie, Mega Starmie",
-    "img": "121-mega"
+    "img": "121-mega",
+    "canEvolve": false
   },
   "Mr. Mime": {
     "id": 122,
@@ -2599,7 +2751,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Technician",
     "evolution": "Mr. Mime, Mime Jr., Mr. Rime, Galar Mr. Mime",
-    "img": "122"
+    "img": "122",
+    "canEvolve": false
   },
   "Scyther": {
     "id": 123,
@@ -2616,7 +2769,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "Steadfast",
     "evolution": "Scyther, Scizor, Mega Scizor, Kleavor",
-    "img": "123"
+    "img": "123",
+    "canEvolve": true
   },
   "Jynx": {
     "id": 124,
@@ -2633,7 +2787,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "Dry Skin",
     "evolution": "Jynx, Smoochum",
-    "img": "124"
+    "img": "124",
+    "canEvolve": false
   },
   "Electabuzz": {
     "id": 125,
@@ -2650,7 +2805,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Vital Spirit",
     "evolution": "Electabuzz, Elekid, Electivire",
-    "img": "125"
+    "img": "125",
+    "canEvolve": true
   },
   "Magmar": {
     "id": 126,
@@ -2667,7 +2823,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Vital Spirit",
     "evolution": "Magmar, Magby, Magmortar",
-    "img": "126"
+    "img": "126",
+    "canEvolve": true
   },
   "Pinsir": {
     "id": 127,
@@ -2684,7 +2841,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "Moxie",
     "evolution": "Pinsir, Mega Pinsir",
-    "img": "127"
+    "img": "127",
+    "canEvolve": false
   },
   "Mega Pinsir": {
     "id": 127,
@@ -2701,7 +2859,8 @@ const POKEMON_DATA = {
     "passive": "Mold Breaker",
     "hidden": "",
     "evolution": "Pinsir, Mega Pinsir",
-    "img": "127-mega"
+    "img": "127-mega",
+    "canEvolve": false
   },
   "Tauros": {
     "id": 128,
@@ -2718,7 +2877,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Sheer Force",
     "evolution": "Tauros",
-    "img": "128"
+    "img": "128",
+    "canEvolve": false
   },
   "Magikarp": {
     "id": 129,
@@ -2735,7 +2895,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Rattled",
     "evolution": "Magikarp, Gyarados, Mega Gyarados",
-    "img": "129"
+    "img": "129",
+    "canEvolve": true
   },
   "Gyarados": {
     "id": 130,
@@ -2752,7 +2913,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Moxie",
     "evolution": "Magikarp, Gyarados, Mega Gyarados",
-    "img": "130"
+    "img": "130",
+    "canEvolve": false
   },
   "Mega Gyarados": {
     "id": 130,
@@ -2769,7 +2931,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "",
     "evolution": "Magikarp, Gyarados, Mega Gyarados",
-    "img": "130-mega"
+    "img": "130-mega",
+    "canEvolve": false
   },
   "Lapras": {
     "id": 131,
@@ -2786,7 +2949,8 @@ const POKEMON_DATA = {
     "passive": "Filter",
     "hidden": "Hydration",
     "evolution": "Lapras, Gigantamax Lapras",
-    "img": "131"
+    "img": "131",
+    "canEvolve": false
   },
   "Gigantamax Lapras": {
     "id": 131,
@@ -2803,7 +2967,8 @@ const POKEMON_DATA = {
     "passive": "Filter",
     "hidden": "",
     "evolution": "Lapras, Gigantamax Lapras",
-    "img": "131-gigantamax"
+    "img": "131-gigantamax",
+    "canEvolve": false
   },
   "Ditto": {
     "id": 132,
@@ -2820,7 +2985,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Imposter",
     "evolution": "Ditto",
-    "img": "132"
+    "img": "132",
+    "canEvolve": false
   },
   "Eevee": {
     "id": 133,
@@ -2837,7 +3003,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Anticipation",
     "evolution": "Eevee, Partner Eevee, Gigantamax Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon",
-    "img": "133"
+    "img": "133",
+    "canEvolve": true
   },
   "Partner Eevee": {
     "id": 133,
@@ -2854,7 +3021,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Anticipation",
     "evolution": "Eevee, Partner Eevee, Gigantamax Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon",
-    "img": "133-partner"
+    "img": "133-partner",
+    "canEvolve": true
   },
   "Gigantamax Eevee": {
     "id": 133,
@@ -2871,7 +3039,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Eevee, Partner Eevee, Gigantamax Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon",
-    "img": "133-gigantamax"
+    "img": "133-gigantamax",
+    "canEvolve": true
   },
   "Vaporeon": {
     "id": 134,
@@ -2888,7 +3057,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Hydration",
     "evolution": "Eevee, Partner Eevee, Gigantamax Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon",
-    "img": "134"
+    "img": "134",
+    "canEvolve": false
   },
   "Jolteon": {
     "id": 135,
@@ -2905,7 +3075,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Quick Feet",
     "evolution": "Eevee, Partner Eevee, Gigantamax Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon",
-    "img": "135"
+    "img": "135",
+    "canEvolve": false
   },
   "Flareon": {
     "id": 136,
@@ -2922,7 +3093,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Guts",
     "evolution": "Eevee, Partner Eevee, Gigantamax Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon",
-    "img": "136"
+    "img": "136",
+    "canEvolve": false
   },
   "Porygon": {
     "id": 137,
@@ -2939,7 +3111,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Analytic",
     "evolution": "Porygon, Porygon2, Porygon-Z",
-    "img": "137"
+    "img": "137",
+    "canEvolve": true
   },
   "Omanyte": {
     "id": 138,
@@ -2956,7 +3129,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Weak Armor",
     "evolution": "Omanyte, Omastar",
-    "img": "138"
+    "img": "138",
+    "canEvolve": true
   },
   "Omastar": {
     "id": 139,
@@ -2973,7 +3147,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Weak Armor",
     "evolution": "Omanyte, Omastar",
-    "img": "139"
+    "img": "139",
+    "canEvolve": false
   },
   "Kabuto": {
     "id": 140,
@@ -2990,7 +3165,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Weak Armor",
     "evolution": "Kabuto, Kabutops",
-    "img": "140"
+    "img": "140",
+    "canEvolve": true
   },
   "Kabutops": {
     "id": 141,
@@ -3007,7 +3183,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Weak Armor",
     "evolution": "Kabuto, Kabutops",
-    "img": "141"
+    "img": "141",
+    "canEvolve": false
   },
   "Aerodactyl": {
     "id": 142,
@@ -3024,7 +3201,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Unnerve",
     "evolution": "Aerodactyl, Mega Aerodactyl",
-    "img": "142"
+    "img": "142",
+    "canEvolve": false
   },
   "Mega Aerodactyl": {
     "id": 142,
@@ -3041,7 +3219,8 @@ const POKEMON_DATA = {
     "passive": "Rocky Payload",
     "hidden": "",
     "evolution": "Aerodactyl, Mega Aerodactyl",
-    "img": "142-mega"
+    "img": "142-mega",
+    "canEvolve": false
   },
   "Snorlax": {
     "id": 143,
@@ -3058,7 +3237,8 @@ const POKEMON_DATA = {
     "passive": "Cheek Pouch",
     "hidden": "Gluttony",
     "evolution": "Snorlax, Gigantamax Snorlax, Munchlax",
-    "img": "143"
+    "img": "143",
+    "canEvolve": false
   },
   "Gigantamax Snorlax": {
     "id": 143,
@@ -3075,7 +3255,8 @@ const POKEMON_DATA = {
     "passive": "Gluttony",
     "hidden": "",
     "evolution": "Snorlax, Gigantamax Snorlax, Munchlax",
-    "img": "143-gigantamax"
+    "img": "143-gigantamax",
+    "canEvolve": false
   },
   "Articuno": {
     "id": 144,
@@ -3092,7 +3273,8 @@ const POKEMON_DATA = {
     "passive": "Snow Warning",
     "hidden": "Snow Cloak",
     "evolution": "Articuno",
-    "img": "144"
+    "img": "144",
+    "canEvolve": false
   },
   "Zapdos": {
     "id": 145,
@@ -3109,7 +3291,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "Static",
     "evolution": "Zapdos",
-    "img": "145"
+    "img": "145",
+    "canEvolve": false
   },
   "Moltres": {
     "id": 146,
@@ -3126,7 +3309,8 @@ const POKEMON_DATA = {
     "passive": "Drought",
     "hidden": "Flame Body",
     "evolution": "Moltres",
-    "img": "146"
+    "img": "146",
+    "canEvolve": false
   },
   "Dratini": {
     "id": 147,
@@ -3143,7 +3327,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Marvel Scale",
     "evolution": "Dratini, Dragonair, Dragonite, Mega Dragonite",
-    "img": "147"
+    "img": "147",
+    "canEvolve": true
   },
   "Dragonair": {
     "id": 148,
@@ -3160,7 +3345,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Marvel Scale",
     "evolution": "Dratini, Dragonair, Dragonite, Mega Dragonite",
-    "img": "148"
+    "img": "148",
+    "canEvolve": true
   },
   "Dragonite": {
     "id": 149,
@@ -3177,7 +3363,8 @@ const POKEMON_DATA = {
     "passive": "Aerilate",
     "hidden": "Multiscale",
     "evolution": "Dratini, Dragonair, Dragonite, Mega Dragonite",
-    "img": "149"
+    "img": "149",
+    "canEvolve": false
   },
   "Mega Dragonite": {
     "id": 149,
@@ -3194,7 +3381,8 @@ const POKEMON_DATA = {
     "passive": "Aerilate",
     "hidden": "",
     "evolution": "Dratini, Dragonair, Dragonite, Mega Dragonite",
-    "img": "149-mega"
+    "img": "149-mega",
+    "canEvolve": false
   },
   "Mewtwo": {
     "id": 150,
@@ -3211,7 +3399,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "Unnerve",
     "evolution": "Mewtwo, Mega X Mewtwo, Mega Y Mewtwo",
-    "img": "150"
+    "img": "150",
+    "canEvolve": false
   },
   "Mega X Mewtwo": {
     "id": 150,
@@ -3228,7 +3417,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "",
     "evolution": "Mewtwo, Mega X Mewtwo, Mega Y Mewtwo",
-    "img": "150-mega-x"
+    "img": "150-mega-x",
+    "canEvolve": false
   },
   "Mega Y Mewtwo": {
     "id": 150,
@@ -3245,7 +3435,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "",
     "evolution": "Mewtwo, Mega X Mewtwo, Mega Y Mewtwo",
-    "img": "150-mega-y"
+    "img": "150-mega-y",
+    "canEvolve": false
   },
   "Mew": {
     "id": 151,
@@ -3262,7 +3453,8 @@ const POKEMON_DATA = {
     "passive": "Protean",
     "hidden": "",
     "evolution": "Mew",
-    "img": "151"
+    "img": "151",
+    "canEvolve": false
   },
   "Chikorita": {
     "id": 152,
@@ -3279,7 +3471,8 @@ const POKEMON_DATA = {
     "passive": "Cute Charm",
     "hidden": "Leaf Guard",
     "evolution": "Chikorita, Bayleef, Meganium, Mega Meganium",
-    "img": "152"
+    "img": "152",
+    "canEvolve": true
   },
   "Bayleef": {
     "id": 153,
@@ -3296,7 +3489,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "Leaf Guard",
     "evolution": "Chikorita, Bayleef, Meganium, Mega Meganium",
-    "img": "153"
+    "img": "153",
+    "canEvolve": true
   },
   "Meganium": {
     "id": 154,
@@ -3313,7 +3507,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "Leaf Guard",
     "evolution": "Chikorita, Bayleef, Meganium, Mega Meganium",
-    "img": "154"
+    "img": "154",
+    "canEvolve": false
   },
   "Mega Meganium": {
     "id": 154,
@@ -3330,7 +3525,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "",
     "evolution": "Chikorita, Bayleef, Meganium, Mega Meganium",
-    "img": "154-mega"
+    "img": "154-mega",
+    "canEvolve": false
   },
   "Cyndaquil": {
     "id": 155,
@@ -3347,7 +3543,8 @@ const POKEMON_DATA = {
     "passive": "White Smoke",
     "hidden": "Flash Fire",
     "evolution": "Cyndaquil, Quilava, Typhlosion, Hisui Typhlosion",
-    "img": "155"
+    "img": "155",
+    "canEvolve": true
   },
   "Quilava": {
     "id": 156,
@@ -3364,7 +3561,8 @@ const POKEMON_DATA = {
     "passive": "Drought",
     "hidden": "Flash Fire",
     "evolution": "Cyndaquil, Quilava, Typhlosion, Hisui Typhlosion",
-    "img": "156"
+    "img": "156",
+    "canEvolve": true
   },
   "Typhlosion": {
     "id": 157,
@@ -3381,7 +3579,8 @@ const POKEMON_DATA = {
     "passive": "Drought",
     "hidden": "Flash Fire",
     "evolution": "Cyndaquil, Quilava, Typhlosion, Hisui Typhlosion",
-    "img": "157"
+    "img": "157",
+    "canEvolve": false
   },
   "Totodile": {
     "id": 158,
@@ -3398,7 +3597,8 @@ const POKEMON_DATA = {
     "passive": "Strong Jaw",
     "hidden": "Sheer Force",
     "evolution": "Totodile, Croconaw, Feraligatr, Mega Feraligatr",
-    "img": "158"
+    "img": "158",
+    "canEvolve": true
   },
   "Croconaw": {
     "id": 159,
@@ -3415,7 +3615,8 @@ const POKEMON_DATA = {
     "passive": "Strong Jaw",
     "hidden": "Sheer Force",
     "evolution": "Totodile, Croconaw, Feraligatr, Mega Feraligatr",
-    "img": "159"
+    "img": "159",
+    "canEvolve": true
   },
   "Feraligatr": {
     "id": 160,
@@ -3432,7 +3633,8 @@ const POKEMON_DATA = {
     "passive": "Strong Jaw",
     "hidden": "Sheer Force",
     "evolution": "Totodile, Croconaw, Feraligatr, Mega Feraligatr",
-    "img": "160"
+    "img": "160",
+    "canEvolve": false
   },
   "Mega Feraligatr": {
     "id": 160,
@@ -3449,7 +3651,8 @@ const POKEMON_DATA = {
     "passive": "Strong Jaw",
     "hidden": "",
     "evolution": "Totodile, Croconaw, Feraligatr, Mega Feraligatr",
-    "img": "160-mega"
+    "img": "160-mega",
+    "canEvolve": false
   },
   "Sentret": {
     "id": 161,
@@ -3466,7 +3669,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Frisk",
     "evolution": "Sentret, Furret",
-    "img": "161"
+    "img": "161",
+    "canEvolve": true
   },
   "Furret": {
     "id": 162,
@@ -3483,7 +3687,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Frisk",
     "evolution": "Sentret, Furret",
-    "img": "162"
+    "img": "162",
+    "canEvolve": false
   },
   "Hoothoot": {
     "id": 163,
@@ -3500,7 +3705,8 @@ const POKEMON_DATA = {
     "passive": "Aerilate",
     "hidden": "Tinted Lens",
     "evolution": "Hoothoot, Noctowl",
-    "img": "163"
+    "img": "163",
+    "canEvolve": true
   },
   "Noctowl": {
     "id": 164,
@@ -3517,7 +3723,8 @@ const POKEMON_DATA = {
     "passive": "Aerilate",
     "hidden": "Tinted Lens",
     "evolution": "Hoothoot, Noctowl",
-    "img": "164"
+    "img": "164",
+    "canEvolve": false
   },
   "Ledyba": {
     "id": 165,
@@ -3534,7 +3741,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Rattled",
     "evolution": "Ledyba, Ledian",
-    "img": "165"
+    "img": "165",
+    "canEvolve": true
   },
   "Ledian": {
     "id": 166,
@@ -3551,7 +3759,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Iron Fist",
     "evolution": "Ledyba, Ledian",
-    "img": "166"
+    "img": "166",
+    "canEvolve": false
   },
   "Spinarak": {
     "id": 167,
@@ -3568,7 +3777,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Sniper",
     "evolution": "Spinarak, Ariados",
-    "img": "167"
+    "img": "167",
+    "canEvolve": true
   },
   "Ariados": {
     "id": 168,
@@ -3585,7 +3795,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Sniper",
     "evolution": "Spinarak, Ariados",
-    "img": "168"
+    "img": "168",
+    "canEvolve": false
   },
   "Crobat": {
     "id": 169,
@@ -3602,7 +3813,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Infiltrator",
     "evolution": "Zubat, Golbat, Crobat",
-    "img": "169"
+    "img": "169",
+    "canEvolve": false
   },
   "Chinchou": {
     "id": 170,
@@ -3619,7 +3831,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Water Absorb",
     "evolution": "Chinchou, Lanturn",
-    "img": "170"
+    "img": "170",
+    "canEvolve": true
   },
   "Lanturn": {
     "id": 171,
@@ -3636,7 +3849,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Water Absorb",
     "evolution": "Chinchou, Lanturn",
-    "img": "171"
+    "img": "171",
+    "canEvolve": false
   },
   "Pichu": {
     "id": 172,
@@ -3653,7 +3867,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Lightning Rod",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "172"
+    "img": "172",
+    "canEvolve": true
   },
   "Spiky-Eared Pichu": {
     "id": 172,
@@ -3670,7 +3885,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Lightning Rod",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "172-spiky"
+    "img": "172-spiky",
+    "canEvolve": true
   },
   "Cleffa": {
     "id": 173,
@@ -3687,7 +3903,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Clefairy, Clefable, Mega Clefable, Cleffa",
-    "img": "173"
+    "img": "173",
+    "canEvolve": true
   },
   "Igglybuff": {
     "id": 174,
@@ -3704,7 +3921,8 @@ const POKEMON_DATA = {
     "passive": "Huge Power",
     "hidden": "Friend Guard",
     "evolution": "Jigglypuff, Wigglytuff, Igglybuff",
-    "img": "174"
+    "img": "174",
+    "canEvolve": true
   },
   "Togepi": {
     "id": 175,
@@ -3721,7 +3939,8 @@ const POKEMON_DATA = {
     "passive": "Pixilate",
     "hidden": "Super Luck",
     "evolution": "Togepi, Togetic, Togekiss",
-    "img": "175"
+    "img": "175",
+    "canEvolve": true
   },
   "Togetic": {
     "id": 176,
@@ -3738,7 +3957,8 @@ const POKEMON_DATA = {
     "passive": "Pixilate",
     "hidden": "Super Luck",
     "evolution": "Togepi, Togetic, Togekiss",
-    "img": "176"
+    "img": "176",
+    "canEvolve": true
   },
   "Natu": {
     "id": 177,
@@ -3755,7 +3975,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "Magic Bounce",
     "evolution": "Natu, Xatu",
-    "img": "177"
+    "img": "177",
+    "canEvolve": true
   },
   "Xatu": {
     "id": 178,
@@ -3772,7 +3993,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Magic Bounce",
     "evolution": "Natu, Xatu",
-    "img": "178"
+    "img": "178",
+    "canEvolve": false
   },
   "Mareep": {
     "id": 179,
@@ -3789,7 +4011,8 @@ const POKEMON_DATA = {
     "passive": "Electromorphosis",
     "hidden": "Plus",
     "evolution": "Mareep, Flaaffy, Ampharos, Mega Ampharos",
-    "img": "179"
+    "img": "179",
+    "canEvolve": true
   },
   "Flaaffy": {
     "id": 180,
@@ -3806,7 +4029,8 @@ const POKEMON_DATA = {
     "passive": "Electromorphosis",
     "hidden": "Plus",
     "evolution": "Mareep, Flaaffy, Ampharos, Mega Ampharos",
-    "img": "180"
+    "img": "180",
+    "canEvolve": true
   },
   "Ampharos": {
     "id": 181,
@@ -3823,7 +4047,8 @@ const POKEMON_DATA = {
     "passive": "Electromorphosis",
     "hidden": "Plus",
     "evolution": "Mareep, Flaaffy, Ampharos, Mega Ampharos",
-    "img": "181"
+    "img": "181",
+    "canEvolve": false
   },
   "Mega Ampharos": {
     "id": 181,
@@ -3840,7 +4065,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Mareep, Flaaffy, Ampharos, Mega Ampharos",
-    "img": "181-mega"
+    "img": "181-mega",
+    "canEvolve": false
   },
   "Bellossom": {
     "id": 182,
@@ -3857,7 +4083,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Healer",
     "evolution": "Oddish, Gloom, Vileplume, Bellossom",
-    "img": "182"
+    "img": "182",
+    "canEvolve": false
   },
   "Marill": {
     "id": 183,
@@ -3874,7 +4101,8 @@ const POKEMON_DATA = {
     "passive": "Misty Surge",
     "hidden": "Sap Sipper",
     "evolution": "Marill, Azumarill, Azurill",
-    "img": "183"
+    "img": "183",
+    "canEvolve": true
   },
   "Azumarill": {
     "id": 184,
@@ -3891,7 +4119,8 @@ const POKEMON_DATA = {
     "passive": "Misty Surge",
     "hidden": "Sap Sipper",
     "evolution": "Marill, Azumarill, Azurill",
-    "img": "184"
+    "img": "184",
+    "canEvolve": false
   },
   "Sudowoodo": {
     "id": 185,
@@ -3908,7 +4137,8 @@ const POKEMON_DATA = {
     "passive": "Sap Sipper",
     "hidden": "Rattled",
     "evolution": "Sudowoodo, Bonsly",
-    "img": "185"
+    "img": "185",
+    "canEvolve": false
   },
   "Politoed": {
     "id": 186,
@@ -3925,7 +4155,8 @@ const POKEMON_DATA = {
     "passive": "No Guard",
     "hidden": "Drizzle",
     "evolution": "Poliwag, Poliwhirl, Poliwrath, Politoed",
-    "img": "186"
+    "img": "186",
+    "canEvolve": false
   },
   "Hoppip": {
     "id": 187,
@@ -3942,7 +4173,8 @@ const POKEMON_DATA = {
     "passive": "Wind Rider",
     "hidden": "Infiltrator",
     "evolution": "Hoppip, Skiploom, Jumpluff",
-    "img": "187"
+    "img": "187",
+    "canEvolve": true
   },
   "Skiploom": {
     "id": 188,
@@ -3959,7 +4191,8 @@ const POKEMON_DATA = {
     "passive": "Wind Rider",
     "hidden": "Infiltrator",
     "evolution": "Hoppip, Skiploom, Jumpluff",
-    "img": "188"
+    "img": "188",
+    "canEvolve": true
   },
   "Jumpluff": {
     "id": 189,
@@ -3976,7 +4209,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "Infiltrator",
     "evolution": "Hoppip, Skiploom, Jumpluff",
-    "img": "189"
+    "img": "189",
+    "canEvolve": false
   },
   "Aipom": {
     "id": 190,
@@ -3993,7 +4227,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Skill Link",
     "evolution": "Aipom, Ambipom",
-    "img": "190"
+    "img": "190",
+    "canEvolve": true
   },
   "Sunkern": {
     "id": 191,
@@ -4010,7 +4245,8 @@ const POKEMON_DATA = {
     "passive": "Drought",
     "hidden": "Early Bird",
     "evolution": "Sunkern, Sunflora",
-    "img": "191"
+    "img": "191",
+    "canEvolve": true
   },
   "Sunflora": {
     "id": 192,
@@ -4027,7 +4263,8 @@ const POKEMON_DATA = {
     "passive": "Drought",
     "hidden": "Early Bird",
     "evolution": "Sunkern, Sunflora",
-    "img": "192"
+    "img": "192",
+    "canEvolve": false
   },
   "Yanma": {
     "id": 193,
@@ -4044,7 +4281,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "Frisk",
     "evolution": "Yanma, Yanmega",
-    "img": "193"
+    "img": "193",
+    "canEvolve": true
   },
   "Wooper": {
     "id": 194,
@@ -4061,7 +4299,8 @@ const POKEMON_DATA = {
     "passive": "Water Veil",
     "hidden": "Unaware",
     "evolution": "Wooper, Quagsire",
-    "img": "194"
+    "img": "194",
+    "canEvolve": true
   },
   "Quagsire": {
     "id": 195,
@@ -4078,7 +4317,8 @@ const POKEMON_DATA = {
     "passive": "Comatose",
     "hidden": "Unaware",
     "evolution": "Wooper, Quagsire",
-    "img": "195"
+    "img": "195",
+    "canEvolve": false
   },
   "Espeon": {
     "id": 196,
@@ -4095,7 +4335,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "Magic Bounce",
     "evolution": "Eevee, Partner Eevee, Gigantamax Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon",
-    "img": "196"
+    "img": "196",
+    "canEvolve": false
   },
   "Umbreon": {
     "id": 197,
@@ -4112,7 +4353,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Chain",
     "hidden": "Inner Focus",
     "evolution": "Eevee, Partner Eevee, Gigantamax Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon",
-    "img": "197"
+    "img": "197",
+    "canEvolve": false
   },
   "Murkrow": {
     "id": 198,
@@ -4129,7 +4371,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "Prankster",
     "evolution": "Murkrow, Honchkrow",
-    "img": "198"
+    "img": "198",
+    "canEvolve": true
   },
   "Slowking": {
     "id": 199,
@@ -4146,7 +4389,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Regenerator",
     "evolution": "Slowpoke, Slowbro, Mega Slowbro, Slowking",
-    "img": "199"
+    "img": "199",
+    "canEvolve": false
   },
   "Misdreavus": {
     "id": 200,
@@ -4163,7 +4407,8 @@ const POKEMON_DATA = {
     "passive": "Beads of Ruin",
     "hidden": "",
     "evolution": "Misdreavus, Mismagius",
-    "img": "200"
+    "img": "200",
+    "canEvolve": true
   },
   "A Unown": {
     "id": 201,
@@ -4180,7 +4425,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-a"
+    "img": "201-a",
+    "canEvolve": false
   },
   "B Unown": {
     "id": 201,
@@ -4197,7 +4443,8 @@ const POKEMON_DATA = {
     "passive": "Beast Boost",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-b"
+    "img": "201-b",
+    "canEvolve": false
   },
   "C Unown": {
     "id": 201,
@@ -4214,7 +4461,8 @@ const POKEMON_DATA = {
     "passive": "Contrary",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-c"
+    "img": "201-c",
+    "canEvolve": false
   },
   "D Unown": {
     "id": 201,
@@ -4231,7 +4479,8 @@ const POKEMON_DATA = {
     "passive": "Dazzling",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-d"
+    "img": "201-d",
+    "canEvolve": false
   },
   "E Unown": {
     "id": 201,
@@ -4248,7 +4497,8 @@ const POKEMON_DATA = {
     "passive": "Emergency Exit",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-e"
+    "img": "201-e",
+    "canEvolve": false
   },
   "F Unown": {
     "id": 201,
@@ -4265,7 +4515,8 @@ const POKEMON_DATA = {
     "passive": "Friend Guard",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-f"
+    "img": "201-f",
+    "canEvolve": false
   },
   "G Unown": {
     "id": 201,
@@ -4282,7 +4533,8 @@ const POKEMON_DATA = {
     "passive": "Good as Gold",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-g"
+    "img": "201-g",
+    "canEvolve": false
   },
   "H Unown": {
     "id": 201,
@@ -4299,7 +4551,8 @@ const POKEMON_DATA = {
     "passive": "Honey Gather",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-h"
+    "img": "201-h",
+    "canEvolve": false
   },
   "I Unown": {
     "id": 201,
@@ -4316,7 +4569,8 @@ const POKEMON_DATA = {
     "passive": "Imposter",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-i"
+    "img": "201-i",
+    "canEvolve": false
   },
   "J Unown": {
     "id": 201,
@@ -4333,7 +4587,8 @@ const POKEMON_DATA = {
     "passive": "Justified",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-j"
+    "img": "201-j",
+    "canEvolve": false
   },
   "K Unown": {
     "id": 201,
@@ -4350,7 +4605,8 @@ const POKEMON_DATA = {
     "passive": "Klutz",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-k"
+    "img": "201-k",
+    "canEvolve": false
   },
   "L Unown": {
     "id": 201,
@@ -4367,7 +4623,8 @@ const POKEMON_DATA = {
     "passive": "Libero",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-l"
+    "img": "201-l",
+    "canEvolve": false
   },
   "M Unown": {
     "id": 201,
@@ -4384,7 +4641,8 @@ const POKEMON_DATA = {
     "passive": "Moody",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-m"
+    "img": "201-m",
+    "canEvolve": false
   },
   "N Unown": {
     "id": 201,
@@ -4401,7 +4659,8 @@ const POKEMON_DATA = {
     "passive": "Neutralizing Gas",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-n"
+    "img": "201-n",
+    "canEvolve": false
   },
   "O Unown": {
     "id": 201,
@@ -4418,7 +4677,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-o"
+    "img": "201-o",
+    "canEvolve": false
   },
   "P Unown": {
     "id": 201,
@@ -4435,7 +4695,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-p"
+    "img": "201-p",
+    "canEvolve": false
   },
   "Q Unown": {
     "id": 201,
@@ -4452,7 +4713,8 @@ const POKEMON_DATA = {
     "passive": "Quick Draw",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-q"
+    "img": "201-q",
+    "canEvolve": false
   },
   "R Unown": {
     "id": 201,
@@ -4469,7 +4731,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-r"
+    "img": "201-r",
+    "canEvolve": false
   },
   "S Unown": {
     "id": 201,
@@ -4486,7 +4749,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-s"
+    "img": "201-s",
+    "canEvolve": false
   },
   "T Unown": {
     "id": 201,
@@ -4503,7 +4767,8 @@ const POKEMON_DATA = {
     "passive": "Trace",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-t"
+    "img": "201-t",
+    "canEvolve": false
   },
   "U Unown": {
     "id": 201,
@@ -4520,7 +4785,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-u"
+    "img": "201-u",
+    "canEvolve": false
   },
   "V Unown": {
     "id": 201,
@@ -4537,7 +4803,8 @@ const POKEMON_DATA = {
     "passive": "Victory Star",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-v"
+    "img": "201-v",
+    "canEvolve": false
   },
   "W Unown": {
     "id": 201,
@@ -4554,7 +4821,8 @@ const POKEMON_DATA = {
     "passive": "Wandering Spirit",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-w"
+    "img": "201-w",
+    "canEvolve": false
   },
   "X Unown": {
     "id": 201,
@@ -4571,7 +4839,8 @@ const POKEMON_DATA = {
     "passive": "Fairy Aura",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-x"
+    "img": "201-x",
+    "canEvolve": false
   },
   "Y Unown": {
     "id": 201,
@@ -4588,7 +4857,8 @@ const POKEMON_DATA = {
     "passive": "Dark Aura",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-y"
+    "img": "201-y",
+    "canEvolve": false
   },
   "Z Unown": {
     "id": 201,
@@ -4605,7 +4875,8 @@ const POKEMON_DATA = {
     "passive": "Aura Break",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-z"
+    "img": "201-z",
+    "canEvolve": false
   },
   "Exclamation Unown": {
     "id": 201,
@@ -4622,7 +4893,8 @@ const POKEMON_DATA = {
     "passive": "Pure Power",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-exclamation"
+    "img": "201-exclamation",
+    "canEvolve": false
   },
   "Question Unown": {
     "id": 201,
@@ -4639,7 +4911,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "",
     "evolution": "A Unown, B Unown, C Unown, D Unown, E Unown, F Unown, G Unown, H Unown, I Unown, J Unown, K Unown, L Unown, M Unown, N Unown, O Unown, P Unown, Q Unown, R Unown, S Unown, T Unown, U Unown, V Unown, W Unown, X Unown, Y Unown, Z Unown, Exclamation Unown, Question Unown",
-    "img": "201-question"
+    "img": "201-question",
+    "canEvolve": false
   },
   "Wobbuffet": {
     "id": 202,
@@ -4656,7 +4929,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Telepathy",
     "evolution": "Wobbuffet, Wynaut",
-    "img": "202"
+    "img": "202",
+    "canEvolve": false
   },
   "Girafarig": {
     "id": 203,
@@ -4673,7 +4947,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Sap Sipper",
     "evolution": "Girafarig, Farigiraf",
-    "img": "203"
+    "img": "203",
+    "canEvolve": true
   },
   "Pineco": {
     "id": 204,
@@ -4690,7 +4965,8 @@ const POKEMON_DATA = {
     "passive": "Rough Skin",
     "hidden": "Overcoat",
     "evolution": "Pineco, Forretress",
-    "img": "204"
+    "img": "204",
+    "canEvolve": true
   },
   "Forretress": {
     "id": 205,
@@ -4707,7 +4983,8 @@ const POKEMON_DATA = {
     "passive": "Iron Barbs",
     "hidden": "Overcoat",
     "evolution": "Pineco, Forretress",
-    "img": "205"
+    "img": "205",
+    "canEvolve": false
   },
   "Dunsparce": {
     "id": 206,
@@ -4724,7 +5001,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Rattled",
     "evolution": "Dunsparce, Two-Segment Dudunsparce, Three-Segment Dudunsparce",
-    "img": "206"
+    "img": "206",
+    "canEvolve": true
   },
   "Gligar": {
     "id": 207,
@@ -4741,7 +5019,8 @@ const POKEMON_DATA = {
     "passive": "Poison Touch",
     "hidden": "Immunity",
     "evolution": "Gligar, Gliscor",
-    "img": "207"
+    "img": "207",
+    "canEvolve": true
   },
   "Steelix": {
     "id": 208,
@@ -4758,7 +5037,8 @@ const POKEMON_DATA = {
     "passive": "Rocky Payload",
     "hidden": "Sheer Force",
     "evolution": "Onix, Steelix, Mega Steelix",
-    "img": "208"
+    "img": "208",
+    "canEvolve": false
   },
   "Mega Steelix": {
     "id": 208,
@@ -4775,7 +5055,8 @@ const POKEMON_DATA = {
     "passive": "Sand Spit",
     "hidden": "",
     "evolution": "Onix, Steelix, Mega Steelix",
-    "img": "208-mega"
+    "img": "208-mega",
+    "canEvolve": false
   },
   "Snubbull": {
     "id": 209,
@@ -4792,7 +5073,8 @@ const POKEMON_DATA = {
     "passive": "Pixilate",
     "hidden": "Rattled",
     "evolution": "Snubbull, Granbull",
-    "img": "209"
+    "img": "209",
+    "canEvolve": true
   },
   "Granbull": {
     "id": 210,
@@ -4809,7 +5091,8 @@ const POKEMON_DATA = {
     "passive": "Pixilate",
     "hidden": "Rattled",
     "evolution": "Snubbull, Granbull",
-    "img": "210"
+    "img": "210",
+    "canEvolve": false
   },
   "Qwilfish": {
     "id": 211,
@@ -4826,7 +5109,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Debris",
     "hidden": "Intimidate",
     "evolution": "Qwilfish",
-    "img": "211"
+    "img": "211",
+    "canEvolve": false
   },
   "Scizor": {
     "id": 212,
@@ -4843,7 +5127,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Light Metal",
     "evolution": "Scyther, Scizor, Mega Scizor, Kleavor",
-    "img": "212"
+    "img": "212",
+    "canEvolve": false
   },
   "Mega Scizor": {
     "id": 212,
@@ -4860,7 +5145,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "",
     "evolution": "Scyther, Scizor, Mega Scizor, Kleavor",
-    "img": "212-mega"
+    "img": "212-mega",
+    "canEvolve": false
   },
   "Shuckle": {
     "id": 213,
@@ -4877,7 +5163,8 @@ const POKEMON_DATA = {
     "passive": "Harvest",
     "hidden": "Contrary",
     "evolution": "Shuckle",
-    "img": "213"
+    "img": "213",
+    "canEvolve": false
   },
   "Heracross": {
     "id": 214,
@@ -4894,7 +5181,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "Moxie",
     "evolution": "Heracross, Mega Heracross",
-    "img": "214"
+    "img": "214",
+    "canEvolve": false
   },
   "Mega Heracross": {
     "id": 214,
@@ -4911,7 +5199,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "",
     "evolution": "Heracross, Mega Heracross",
-    "img": "214-mega"
+    "img": "214-mega",
+    "canEvolve": false
   },
   "Sneasel": {
     "id": 215,
@@ -4928,7 +5217,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Pickpocket",
     "evolution": "Sneasel, Weavile",
-    "img": "215"
+    "img": "215",
+    "canEvolve": true
   },
   "Teddiursa": {
     "id": 216,
@@ -4945,7 +5235,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Honey Gather",
     "evolution": "Teddiursa, Ursaring, Ursaluna",
-    "img": "216"
+    "img": "216",
+    "canEvolve": true
   },
   "Ursaring": {
     "id": 217,
@@ -4962,7 +5253,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "Unnerve",
     "evolution": "Teddiursa, Ursaring, Ursaluna",
-    "img": "217"
+    "img": "217",
+    "canEvolve": true
   },
   "Slugma": {
     "id": 218,
@@ -4979,7 +5271,8 @@ const POKEMON_DATA = {
     "passive": "Drought",
     "hidden": "Weak Armor",
     "evolution": "Slugma, Magcargo",
-    "img": "218"
+    "img": "218",
+    "canEvolve": true
   },
   "Magcargo": {
     "id": 219,
@@ -4996,7 +5289,8 @@ const POKEMON_DATA = {
     "passive": "Desolate Land",
     "hidden": "Weak Armor",
     "evolution": "Slugma, Magcargo",
-    "img": "219"
+    "img": "219",
+    "canEvolve": false
   },
   "Swinub": {
     "id": 220,
@@ -5013,7 +5307,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Thick Fat",
     "evolution": "Swinub, Piloswine, Mamoswine",
-    "img": "220"
+    "img": "220",
+    "canEvolve": true
   },
   "Piloswine": {
     "id": 221,
@@ -5030,7 +5325,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Thick Fat",
     "evolution": "Swinub, Piloswine, Mamoswine",
-    "img": "221"
+    "img": "221",
+    "canEvolve": true
   },
   "Corsola": {
     "id": 222,
@@ -5047,7 +5343,8 @@ const POKEMON_DATA = {
     "passive": "Storm Drain",
     "hidden": "Regenerator",
     "evolution": "Corsola",
-    "img": "222"
+    "img": "222",
+    "canEvolve": false
   },
   "Remoraid": {
     "id": 223,
@@ -5064,7 +5361,8 @@ const POKEMON_DATA = {
     "passive": "Special Order",
     "hidden": "Moody",
     "evolution": "Remoraid, Octillery",
-    "img": "223"
+    "img": "223",
+    "canEvolve": true
   },
   "Octillery": {
     "id": 224,
@@ -5081,7 +5379,8 @@ const POKEMON_DATA = {
     "passive": "Special Order",
     "hidden": "Moody",
     "evolution": "Remoraid, Octillery",
-    "img": "224"
+    "img": "224",
+    "canEvolve": false
   },
   "Delibird": {
     "id": 225,
@@ -5098,7 +5397,8 @@ const POKEMON_DATA = {
     "passive": "Huge Power",
     "hidden": "Insomnia",
     "evolution": "Delibird",
-    "img": "225"
+    "img": "225",
+    "canEvolve": false
   },
   "Mantine": {
     "id": 226,
@@ -5115,7 +5415,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Water Veil",
     "evolution": "Mantine, Mantyke",
-    "img": "226"
+    "img": "226",
+    "canEvolve": false
   },
   "Skarmory": {
     "id": 227,
@@ -5132,7 +5433,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Weak Armor",
     "evolution": "Skarmory, Mega Skarmory",
-    "img": "227"
+    "img": "227",
+    "canEvolve": false
   },
   "Mega Skarmory": {
     "id": 227,
@@ -5149,7 +5451,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "",
     "evolution": "Skarmory, Mega Skarmory",
-    "img": "227-mega"
+    "img": "227-mega",
+    "canEvolve": false
   },
   "Houndour": {
     "id": 228,
@@ -5166,7 +5469,8 @@ const POKEMON_DATA = {
     "passive": "Ball Fetch",
     "hidden": "Unnerve",
     "evolution": "Houndour, Houndoom, Mega Houndoom",
-    "img": "228"
+    "img": "228",
+    "canEvolve": true
   },
   "Houndoom": {
     "id": 229,
@@ -5183,7 +5487,8 @@ const POKEMON_DATA = {
     "passive": "Lightning Rod",
     "hidden": "Unnerve",
     "evolution": "Houndour, Houndoom, Mega Houndoom",
-    "img": "229"
+    "img": "229",
+    "canEvolve": false
   },
   "Mega Houndoom": {
     "id": 229,
@@ -5200,7 +5505,8 @@ const POKEMON_DATA = {
     "passive": "Lightning Rod",
     "hidden": "",
     "evolution": "Houndour, Houndoom, Mega Houndoom",
-    "img": "229-mega"
+    "img": "229-mega",
+    "canEvolve": false
   },
   "Kingdra": {
     "id": 230,
@@ -5217,7 +5523,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Damp",
     "evolution": "Horsea, Seadra, Kingdra",
-    "img": "230"
+    "img": "230",
+    "canEvolve": false
   },
   "Phanpy": {
     "id": 231,
@@ -5234,7 +5541,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Sand Veil",
     "evolution": "Phanpy, Donphan",
-    "img": "231"
+    "img": "231",
+    "canEvolve": true
   },
   "Donphan": {
     "id": 232,
@@ -5251,7 +5559,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Sand Veil",
     "evolution": "Phanpy, Donphan",
-    "img": "232"
+    "img": "232",
+    "canEvolve": false
   },
   "Porygon2": {
     "id": 233,
@@ -5268,7 +5577,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Analytic",
     "evolution": "Porygon, Porygon2, Porygon-Z",
-    "img": "233"
+    "img": "233",
+    "canEvolve": true
   },
   "Stantler": {
     "id": 234,
@@ -5285,7 +5595,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Sap Sipper",
     "evolution": "Stantler, Wyrdeer",
-    "img": "234"
+    "img": "234",
+    "canEvolve": true
   },
   "Smeargle": {
     "id": 235,
@@ -5302,7 +5613,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Moody",
     "evolution": "Smeargle",
-    "img": "235"
+    "img": "235",
+    "canEvolve": false
   },
   "Tyrogue": {
     "id": 236,
@@ -5319,7 +5631,8 @@ const POKEMON_DATA = {
     "passive": "Defiant",
     "hidden": "Vital Spirit",
     "evolution": "Hitmonlee, Hitmonchan, Tyrogue, Hitmontop",
-    "img": "236"
+    "img": "236",
+    "canEvolve": true
   },
   "Hitmontop": {
     "id": 237,
@@ -5336,7 +5649,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Steadfast",
     "evolution": "Hitmonlee, Hitmonchan, Tyrogue, Hitmontop",
-    "img": "237"
+    "img": "237",
+    "canEvolve": false
   },
   "Smoochum": {
     "id": 238,
@@ -5353,7 +5667,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "Hydration",
     "evolution": "Jynx, Smoochum",
-    "img": "238"
+    "img": "238",
+    "canEvolve": true
   },
   "Elekid": {
     "id": 239,
@@ -5370,7 +5685,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Vital Spirit",
     "evolution": "Electabuzz, Elekid, Electivire",
-    "img": "239"
+    "img": "239",
+    "canEvolve": true
   },
   "Magby": {
     "id": 240,
@@ -5387,7 +5703,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Vital Spirit",
     "evolution": "Magmar, Magby, Magmortar",
-    "img": "240"
+    "img": "240",
+    "canEvolve": true
   },
   "Miltank": {
     "id": 241,
@@ -5404,7 +5721,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "Sap Sipper",
     "evolution": "Miltank",
-    "img": "241"
+    "img": "241",
+    "canEvolve": false
   },
   "Blissey": {
     "id": 242,
@@ -5421,7 +5739,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Healer",
     "evolution": "Chansey, Blissey, Happiny",
-    "img": "242"
+    "img": "242",
+    "canEvolve": false
   },
   "Raikou": {
     "id": 243,
@@ -5438,7 +5757,8 @@ const POKEMON_DATA = {
     "passive": "Beast Boost",
     "hidden": "Inner Focus",
     "evolution": "Raikou",
-    "img": "243"
+    "img": "243",
+    "canEvolve": false
   },
   "Entei": {
     "id": 244,
@@ -5455,7 +5775,8 @@ const POKEMON_DATA = {
     "passive": "Beast Boost",
     "hidden": "Inner Focus",
     "evolution": "Entei",
-    "img": "244"
+    "img": "244",
+    "canEvolve": false
   },
   "Suicune": {
     "id": 245,
@@ -5472,7 +5793,8 @@ const POKEMON_DATA = {
     "passive": "Beast Boost",
     "hidden": "Inner Focus",
     "evolution": "Suicune",
-    "img": "245"
+    "img": "245",
+    "canEvolve": false
   },
   "Larvitar": {
     "id": 246,
@@ -5489,7 +5811,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Sand Veil",
     "evolution": "Larvitar, Pupitar, Tyranitar, Mega Tyranitar",
-    "img": "246"
+    "img": "246",
+    "canEvolve": true
   },
   "Pupitar": {
     "id": 247,
@@ -5506,7 +5829,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "",
     "evolution": "Larvitar, Pupitar, Tyranitar, Mega Tyranitar",
-    "img": "247"
+    "img": "247",
+    "canEvolve": true
   },
   "Tyranitar": {
     "id": 248,
@@ -5523,7 +5847,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Unnerve",
     "evolution": "Larvitar, Pupitar, Tyranitar, Mega Tyranitar",
-    "img": "248"
+    "img": "248",
+    "canEvolve": false
   },
   "Mega Tyranitar": {
     "id": 248,
@@ -5540,7 +5865,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "",
     "evolution": "Larvitar, Pupitar, Tyranitar, Mega Tyranitar",
-    "img": "248-mega"
+    "img": "248-mega",
+    "canEvolve": false
   },
   "Lugia": {
     "id": 249,
@@ -5557,7 +5883,8 @@ const POKEMON_DATA = {
     "passive": "Delta Stream",
     "hidden": "Multiscale",
     "evolution": "Lugia",
-    "img": "249"
+    "img": "249",
+    "canEvolve": false
   },
   "Ho-Oh": {
     "id": 250,
@@ -5574,7 +5901,8 @@ const POKEMON_DATA = {
     "passive": "Serene Grace",
     "hidden": "Regenerator",
     "evolution": "Ho-Oh",
-    "img": "250"
+    "img": "250",
+    "canEvolve": false
   },
   "Celebi": {
     "id": 251,
@@ -5591,7 +5919,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "",
     "evolution": "Celebi",
-    "img": "251"
+    "img": "251",
+    "canEvolve": false
   },
   "Treecko": {
     "id": 252,
@@ -5608,7 +5937,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "Unburden",
     "evolution": "Treecko, Grovyle, Sceptile, Mega Sceptile",
-    "img": "252"
+    "img": "252",
+    "canEvolve": true
   },
   "Grovyle": {
     "id": 253,
@@ -5625,7 +5955,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "Unburden",
     "evolution": "Treecko, Grovyle, Sceptile, Mega Sceptile",
-    "img": "253"
+    "img": "253",
+    "canEvolve": true
   },
   "Sceptile": {
     "id": 254,
@@ -5642,7 +5973,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "Unburden",
     "evolution": "Treecko, Grovyle, Sceptile, Mega Sceptile",
-    "img": "254"
+    "img": "254",
+    "canEvolve": false
   },
   "Mega Sceptile": {
     "id": 254,
@@ -5659,7 +5991,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "",
     "evolution": "Treecko, Grovyle, Sceptile, Mega Sceptile",
-    "img": "254-mega"
+    "img": "254-mega",
+    "canEvolve": false
   },
   "Torchic": {
     "id": 255,
@@ -5676,7 +6009,8 @@ const POKEMON_DATA = {
     "passive": "Defiant",
     "hidden": "Speed Boost",
     "evolution": "Torchic, Combusken, Blaziken, Mega Blaziken",
-    "img": "255"
+    "img": "255",
+    "canEvolve": true
   },
   "Combusken": {
     "id": 256,
@@ -5693,7 +6027,8 @@ const POKEMON_DATA = {
     "passive": "Defiant",
     "hidden": "Speed Boost",
     "evolution": "Torchic, Combusken, Blaziken, Mega Blaziken",
-    "img": "256"
+    "img": "256",
+    "canEvolve": true
   },
   "Blaziken": {
     "id": 257,
@@ -5710,7 +6045,8 @@ const POKEMON_DATA = {
     "passive": "Defiant",
     "hidden": "Speed Boost",
     "evolution": "Torchic, Combusken, Blaziken, Mega Blaziken",
-    "img": "257"
+    "img": "257",
+    "canEvolve": false
   },
   "Mega Blaziken": {
     "id": 257,
@@ -5727,7 +6063,8 @@ const POKEMON_DATA = {
     "passive": "Defiant",
     "hidden": "",
     "evolution": "Torchic, Combusken, Blaziken, Mega Blaziken",
-    "img": "257-mega"
+    "img": "257-mega",
+    "canEvolve": false
   },
   "Mudkip": {
     "id": 258,
@@ -5744,7 +6081,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Damp",
     "evolution": "Mudkip, Marshtomp, Swampert, Mega Swampert",
-    "img": "258"
+    "img": "258",
+    "canEvolve": true
   },
   "Marshtomp": {
     "id": 259,
@@ -5761,7 +6099,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Damp",
     "evolution": "Mudkip, Marshtomp, Swampert, Mega Swampert",
-    "img": "259"
+    "img": "259",
+    "canEvolve": true
   },
   "Swampert": {
     "id": 260,
@@ -5778,7 +6117,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Damp",
     "evolution": "Mudkip, Marshtomp, Swampert, Mega Swampert",
-    "img": "260"
+    "img": "260",
+    "canEvolve": false
   },
   "Mega Swampert": {
     "id": 260,
@@ -5795,7 +6135,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "",
     "evolution": "Mudkip, Marshtomp, Swampert, Mega Swampert",
-    "img": "260-mega"
+    "img": "260-mega",
+    "canEvolve": false
   },
   "Poochyena": {
     "id": 261,
@@ -5812,7 +6153,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Rattled",
     "evolution": "Poochyena, Mightyena",
-    "img": "261"
+    "img": "261",
+    "canEvolve": true
   },
   "Mightyena": {
     "id": 262,
@@ -5829,7 +6171,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Moxie",
     "evolution": "Poochyena, Mightyena",
-    "img": "262"
+    "img": "262",
+    "canEvolve": false
   },
   "Zigzagoon": {
     "id": 263,
@@ -5846,7 +6189,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Quick Feet",
     "evolution": "Zigzagoon, Linoone",
-    "img": "263"
+    "img": "263",
+    "canEvolve": true
   },
   "Linoone": {
     "id": 264,
@@ -5863,7 +6207,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Quick Feet",
     "evolution": "Zigzagoon, Linoone",
-    "img": "264"
+    "img": "264",
+    "canEvolve": false
   },
   "Wurmple": {
     "id": 265,
@@ -5880,7 +6225,8 @@ const POKEMON_DATA = {
     "passive": "Poison Point",
     "hidden": "Run Away",
     "evolution": "Wurmple, Silcoon, Beautifly, Cascoon, Dustox",
-    "img": "265"
+    "img": "265",
+    "canEvolve": true
   },
   "Silcoon": {
     "id": 266,
@@ -5897,7 +6243,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Wurmple, Silcoon, Beautifly, Cascoon, Dustox",
-    "img": "266"
+    "img": "266",
+    "canEvolve": true
   },
   "Beautifly": {
     "id": 267,
@@ -5914,7 +6261,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Rivalry",
     "evolution": "Wurmple, Silcoon, Beautifly, Cascoon, Dustox",
-    "img": "267"
+    "img": "267",
+    "canEvolve": false
   },
   "Cascoon": {
     "id": 268,
@@ -5931,7 +6279,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Wurmple, Silcoon, Beautifly, Cascoon, Dustox",
-    "img": "268"
+    "img": "268",
+    "canEvolve": true
   },
   "Dustox": {
     "id": 269,
@@ -5948,7 +6297,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Compound Eyes",
     "evolution": "Wurmple, Silcoon, Beautifly, Cascoon, Dustox",
-    "img": "269"
+    "img": "269",
+    "canEvolve": false
   },
   "Lotad": {
     "id": 270,
@@ -5965,7 +6315,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "Own Tempo",
     "evolution": "Lotad, Lombre, Ludicolo",
-    "img": "270"
+    "img": "270",
+    "canEvolve": true
   },
   "Lombre": {
     "id": 271,
@@ -5982,7 +6333,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "Own Tempo",
     "evolution": "Lotad, Lombre, Ludicolo",
-    "img": "271"
+    "img": "271",
+    "canEvolve": true
   },
   "Ludicolo": {
     "id": 272,
@@ -5999,7 +6351,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "Own Tempo",
     "evolution": "Lotad, Lombre, Ludicolo",
-    "img": "272"
+    "img": "272",
+    "canEvolve": false
   },
   "Seedot": {
     "id": 273,
@@ -6016,7 +6369,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Pickpocket",
     "evolution": "Seedot, Nuzleaf, Shiftry",
-    "img": "273"
+    "img": "273",
+    "canEvolve": true
   },
   "Nuzleaf": {
     "id": 274,
@@ -6033,7 +6387,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "Pickpocket",
     "evolution": "Seedot, Nuzleaf, Shiftry",
-    "img": "274"
+    "img": "274",
+    "canEvolve": true
   },
   "Shiftry": {
     "id": 275,
@@ -6050,7 +6405,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "Pickpocket",
     "evolution": "Seedot, Nuzleaf, Shiftry",
-    "img": "275"
+    "img": "275",
+    "canEvolve": false
   },
   "Taillow": {
     "id": 276,
@@ -6067,7 +6423,8 @@ const POKEMON_DATA = {
     "passive": "Flare Boost",
     "hidden": "Scrappy",
     "evolution": "Taillow, Swellow",
-    "img": "276"
+    "img": "276",
+    "canEvolve": true
   },
   "Swellow": {
     "id": 277,
@@ -6084,7 +6441,8 @@ const POKEMON_DATA = {
     "passive": "Flare Boost",
     "hidden": "Scrappy",
     "evolution": "Taillow, Swellow",
-    "img": "277"
+    "img": "277",
+    "canEvolve": false
   },
   "Wingull": {
     "id": 278,
@@ -6101,7 +6459,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Rain Dish",
     "evolution": "Wingull, Pelipper",
-    "img": "278"
+    "img": "278",
+    "canEvolve": true
   },
   "Pelipper": {
     "id": 279,
@@ -6118,7 +6477,8 @@ const POKEMON_DATA = {
     "passive": "Swift Swim",
     "hidden": "Rain Dish",
     "evolution": "Wingull, Pelipper",
-    "img": "279"
+    "img": "279",
+    "canEvolve": false
   },
   "Ralts": {
     "id": 280,
@@ -6135,7 +6495,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "Telepathy",
     "evolution": "Ralts, Kirlia, Gardevoir, Mega Gardevoir, Gallade, Mega Gallade",
-    "img": "280"
+    "img": "280",
+    "canEvolve": true
   },
   "Kirlia": {
     "id": 281,
@@ -6152,7 +6513,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "Telepathy",
     "evolution": "Ralts, Kirlia, Gardevoir, Mega Gardevoir, Gallade, Mega Gallade",
-    "img": "281"
+    "img": "281",
+    "canEvolve": true
   },
   "Gardevoir": {
     "id": 282,
@@ -6169,7 +6531,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "Telepathy",
     "evolution": "Ralts, Kirlia, Gardevoir, Mega Gardevoir, Gallade, Mega Gallade",
-    "img": "282"
+    "img": "282",
+    "canEvolve": false
   },
   "Mega Gardevoir": {
     "id": 282,
@@ -6186,7 +6549,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "",
     "evolution": "Ralts, Kirlia, Gardevoir, Mega Gardevoir, Gallade, Mega Gallade",
-    "img": "282-mega"
+    "img": "282-mega",
+    "canEvolve": false
   },
   "Surskit": {
     "id": 283,
@@ -6203,7 +6567,8 @@ const POKEMON_DATA = {
     "passive": "Water Bubble",
     "hidden": "Rain Dish",
     "evolution": "Surskit, Masquerain",
-    "img": "283"
+    "img": "283",
+    "canEvolve": true
   },
   "Masquerain": {
     "id": 284,
@@ -6220,7 +6585,8 @@ const POKEMON_DATA = {
     "passive": "Water Bubble",
     "hidden": "Unnerve",
     "evolution": "Surskit, Masquerain",
-    "img": "284"
+    "img": "284",
+    "canEvolve": false
   },
   "Shroomish": {
     "id": 285,
@@ -6237,7 +6603,8 @@ const POKEMON_DATA = {
     "passive": "Guts",
     "hidden": "Quick Feet",
     "evolution": "Shroomish, Breloom",
-    "img": "285"
+    "img": "285",
+    "canEvolve": true
   },
   "Breloom": {
     "id": 286,
@@ -6254,7 +6621,8 @@ const POKEMON_DATA = {
     "passive": "Guts",
     "hidden": "Technician",
     "evolution": "Shroomish, Breloom",
-    "img": "286"
+    "img": "286",
+    "canEvolve": false
   },
   "Slakoth": {
     "id": 287,
@@ -6271,7 +6639,8 @@ const POKEMON_DATA = {
     "passive": "Comatose",
     "hidden": "Stall",
     "evolution": "Slakoth, Vigoroth, Slaking",
-    "img": "287"
+    "img": "287",
+    "canEvolve": true
   },
   "Vigoroth": {
     "id": 288,
@@ -6288,7 +6657,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Insomnia",
     "evolution": "Slakoth, Vigoroth, Slaking",
-    "img": "288"
+    "img": "288",
+    "canEvolve": true
   },
   "Slaking": {
     "id": 289,
@@ -6305,7 +6675,8 @@ const POKEMON_DATA = {
     "passive": "Comatose",
     "hidden": "Stall",
     "evolution": "Slakoth, Vigoroth, Slaking",
-    "img": "289"
+    "img": "289",
+    "canEvolve": false
   },
   "Nincada": {
     "id": 290,
@@ -6322,7 +6693,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "Run Away",
     "evolution": "Nincada, Ninjask, Shedinja",
-    "img": "290"
+    "img": "290",
+    "canEvolve": true
   },
   "Ninjask": {
     "id": 291,
@@ -6339,7 +6711,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "Infiltrator",
     "evolution": "Nincada, Ninjask, Shedinja",
-    "img": "291"
+    "img": "291",
+    "canEvolve": false
   },
   "Shedinja": {
     "id": 292,
@@ -6356,7 +6729,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "",
     "evolution": "Nincada, Ninjask, Shedinja",
-    "img": "292"
+    "img": "292",
+    "canEvolve": false
   },
   "Whismur": {
     "id": 293,
@@ -6373,7 +6747,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "Rattled",
     "evolution": "Whismur, Loudred, Exploud",
-    "img": "293"
+    "img": "293",
+    "canEvolve": true
   },
   "Loudred": {
     "id": 294,
@@ -6390,7 +6765,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "Scrappy",
     "evolution": "Whismur, Loudred, Exploud",
-    "img": "294"
+    "img": "294",
+    "canEvolve": true
   },
   "Exploud": {
     "id": 295,
@@ -6407,7 +6783,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "Scrappy",
     "evolution": "Whismur, Loudred, Exploud",
-    "img": "295"
+    "img": "295",
+    "canEvolve": false
   },
   "Makuhita": {
     "id": 296,
@@ -6424,7 +6801,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "Sheer Force",
     "evolution": "Makuhita, Hariyama",
-    "img": "296"
+    "img": "296",
+    "canEvolve": true
   },
   "Hariyama": {
     "id": 297,
@@ -6441,7 +6819,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "Sheer Force",
     "evolution": "Makuhita, Hariyama",
-    "img": "297"
+    "img": "297",
+    "canEvolve": false
   },
   "Azurill": {
     "id": 298,
@@ -6458,7 +6837,8 @@ const POKEMON_DATA = {
     "passive": "Misty Surge",
     "hidden": "Sap Sipper",
     "evolution": "Marill, Azumarill, Azurill",
-    "img": "298"
+    "img": "298",
+    "canEvolve": true
   },
   "Nosepass": {
     "id": 299,
@@ -6475,7 +6855,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Sand Force",
     "evolution": "Nosepass, Probopass",
-    "img": "299"
+    "img": "299",
+    "canEvolve": true
   },
   "Skitty": {
     "id": 300,
@@ -6492,7 +6873,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Wonder Skin",
     "evolution": "Skitty, Delcatty",
-    "img": "300"
+    "img": "300",
+    "canEvolve": true
   },
   "Delcatty": {
     "id": 301,
@@ -6509,7 +6891,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Wonder Skin",
     "evolution": "Skitty, Delcatty",
-    "img": "301"
+    "img": "301",
+    "canEvolve": false
   },
   "Sableye": {
     "id": 302,
@@ -6526,7 +6909,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "Prankster",
     "evolution": "Sableye, Mega Sableye",
-    "img": "302"
+    "img": "302",
+    "canEvolve": false
   },
   "Mega Sableye": {
     "id": 302,
@@ -6543,7 +6927,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "Sableye, Mega Sableye",
-    "img": "302-mega"
+    "img": "302-mega",
+    "canEvolve": false
   },
   "Mawile": {
     "id": 303,
@@ -6560,7 +6945,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Sheer Force",
     "evolution": "Mawile, Mega Mawile",
-    "img": "303"
+    "img": "303",
+    "canEvolve": false
   },
   "Mega Mawile": {
     "id": 303,
@@ -6577,7 +6963,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "",
     "evolution": "Mawile, Mega Mawile",
-    "img": "303-mega"
+    "img": "303-mega",
+    "canEvolve": false
   },
   "Aron": {
     "id": 304,
@@ -6594,7 +6981,8 @@ const POKEMON_DATA = {
     "passive": "Earth Eater",
     "hidden": "Heavy Metal",
     "evolution": "Aron, Lairon, Aggron, Mega Aggron",
-    "img": "304"
+    "img": "304",
+    "canEvolve": true
   },
   "Lairon": {
     "id": 305,
@@ -6611,7 +6999,8 @@ const POKEMON_DATA = {
     "passive": "Earth Eater",
     "hidden": "Heavy Metal",
     "evolution": "Aron, Lairon, Aggron, Mega Aggron",
-    "img": "305"
+    "img": "305",
+    "canEvolve": true
   },
   "Aggron": {
     "id": 306,
@@ -6628,7 +7017,8 @@ const POKEMON_DATA = {
     "passive": "Earth Eater",
     "hidden": "Heavy Metal",
     "evolution": "Aron, Lairon, Aggron, Mega Aggron",
-    "img": "306"
+    "img": "306",
+    "canEvolve": false
   },
   "Mega Aggron": {
     "id": 306,
@@ -6645,7 +7035,8 @@ const POKEMON_DATA = {
     "passive": "Rocky Payload",
     "hidden": "",
     "evolution": "Aron, Lairon, Aggron, Mega Aggron",
-    "img": "306-mega"
+    "img": "306-mega",
+    "canEvolve": false
   },
   "Meditite": {
     "id": 307,
@@ -6662,7 +7053,8 @@ const POKEMON_DATA = {
     "passive": "Mind’s Eye",
     "hidden": "Telepathy",
     "evolution": "Meditite, Medicham, Mega Medicham",
-    "img": "307"
+    "img": "307",
+    "canEvolve": true
   },
   "Medicham": {
     "id": 308,
@@ -6679,7 +7071,8 @@ const POKEMON_DATA = {
     "passive": "Mind’s Eye",
     "hidden": "Telepathy",
     "evolution": "Meditite, Medicham, Mega Medicham",
-    "img": "308"
+    "img": "308",
+    "canEvolve": false
   },
   "Mega Medicham": {
     "id": 308,
@@ -6696,7 +7089,8 @@ const POKEMON_DATA = {
     "passive": "Mind’s Eye",
     "hidden": "",
     "evolution": "Meditite, Medicham, Mega Medicham",
-    "img": "308-mega"
+    "img": "308-mega",
+    "canEvolve": false
   },
   "Electrike": {
     "id": 309,
@@ -6713,7 +7107,8 @@ const POKEMON_DATA = {
     "passive": "Ball Fetch",
     "hidden": "Minus",
     "evolution": "Electrike, Manectric, Mega Manectric",
-    "img": "309"
+    "img": "309",
+    "canEvolve": true
   },
   "Manectric": {
     "id": 310,
@@ -6730,7 +7125,8 @@ const POKEMON_DATA = {
     "passive": "Flash Fire",
     "hidden": "Minus",
     "evolution": "Electrike, Manectric, Mega Manectric",
-    "img": "310"
+    "img": "310",
+    "canEvolve": false
   },
   "Mega Manectric": {
     "id": 310,
@@ -6747,7 +7143,8 @@ const POKEMON_DATA = {
     "passive": "Flash Fire",
     "hidden": "",
     "evolution": "Electrike, Manectric, Mega Manectric",
-    "img": "310-mega"
+    "img": "310-mega",
+    "canEvolve": false
   },
   "Plusle": {
     "id": 311,
@@ -6764,7 +7161,8 @@ const POKEMON_DATA = {
     "passive": "Power Spot",
     "hidden": "Lightning Rod",
     "evolution": "Plusle",
-    "img": "311"
+    "img": "311",
+    "canEvolve": false
   },
   "Minun": {
     "id": 312,
@@ -6781,7 +7179,8 @@ const POKEMON_DATA = {
     "passive": "Friend Guard",
     "hidden": "Volt Absorb",
     "evolution": "Minun",
-    "img": "312"
+    "img": "312",
+    "canEvolve": false
   },
   "Volbeat": {
     "id": 313,
@@ -6798,7 +7197,8 @@ const POKEMON_DATA = {
     "passive": "Honey Gather",
     "hidden": "Prankster",
     "evolution": "Volbeat",
-    "img": "313"
+    "img": "313",
+    "canEvolve": false
   },
   "Illumise": {
     "id": 314,
@@ -6815,7 +7215,8 @@ const POKEMON_DATA = {
     "passive": "Honey Gather",
     "hidden": "Prankster",
     "evolution": "Illumise",
-    "img": "314"
+    "img": "314",
+    "canEvolve": false
   },
   "Roselia": {
     "id": 315,
@@ -6832,7 +7233,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Leaf Guard",
     "evolution": "Roselia, Budew, Roserade",
-    "img": "315"
+    "img": "315",
+    "canEvolve": true
   },
   "Gulpin": {
     "id": 316,
@@ -6849,7 +7251,8 @@ const POKEMON_DATA = {
     "passive": "Earth Eater",
     "hidden": "Gluttony",
     "evolution": "Gulpin, Swalot",
-    "img": "316"
+    "img": "316",
+    "canEvolve": true
   },
   "Swalot": {
     "id": 317,
@@ -6866,7 +7269,8 @@ const POKEMON_DATA = {
     "passive": "Earth Eater",
     "hidden": "Gluttony",
     "evolution": "Gulpin, Swalot",
-    "img": "317"
+    "img": "317",
+    "canEvolve": false
   },
   "Carvanha": {
     "id": 318,
@@ -6883,7 +7287,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Speed Boost",
     "evolution": "Carvanha, Sharpedo, Mega Sharpedo",
-    "img": "318"
+    "img": "318",
+    "canEvolve": true
   },
   "Sharpedo": {
     "id": 319,
@@ -6900,7 +7305,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Speed Boost",
     "evolution": "Carvanha, Sharpedo, Mega Sharpedo",
-    "img": "319"
+    "img": "319",
+    "canEvolve": false
   },
   "Mega Sharpedo": {
     "id": 319,
@@ -6917,7 +7323,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "",
     "evolution": "Carvanha, Sharpedo, Mega Sharpedo",
-    "img": "319-mega"
+    "img": "319-mega",
+    "canEvolve": false
   },
   "Wailmer": {
     "id": 320,
@@ -6934,7 +7341,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "Pressure",
     "evolution": "Wailmer, Wailord",
-    "img": "320"
+    "img": "320",
+    "canEvolve": true
   },
   "Wailord": {
     "id": 321,
@@ -6951,7 +7359,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "Pressure",
     "evolution": "Wailmer, Wailord",
-    "img": "321"
+    "img": "321",
+    "canEvolve": false
   },
   "Numel": {
     "id": 322,
@@ -6968,7 +7377,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Own Tempo",
     "evolution": "Numel, Camerupt, Mega Camerupt",
-    "img": "322"
+    "img": "322",
+    "canEvolve": true
   },
   "Camerupt": {
     "id": 323,
@@ -6985,7 +7395,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Anger Point",
     "evolution": "Numel, Camerupt, Mega Camerupt",
-    "img": "323"
+    "img": "323",
+    "canEvolve": false
   },
   "Mega Camerupt": {
     "id": 323,
@@ -7002,7 +7413,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "",
     "evolution": "Numel, Camerupt, Mega Camerupt",
-    "img": "323-mega"
+    "img": "323-mega",
+    "canEvolve": false
   },
   "Torkoal": {
     "id": 324,
@@ -7019,7 +7431,8 @@ const POKEMON_DATA = {
     "passive": "Analytic",
     "hidden": "Shell Armor",
     "evolution": "Torkoal",
-    "img": "324"
+    "img": "324",
+    "canEvolve": false
   },
   "Spoink": {
     "id": 325,
@@ -7036,7 +7449,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "Gluttony",
     "evolution": "Spoink, Grumpig",
-    "img": "325"
+    "img": "325",
+    "canEvolve": true
   },
   "Grumpig": {
     "id": 326,
@@ -7053,7 +7467,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "Gluttony",
     "evolution": "Spoink, Grumpig",
-    "img": "326"
+    "img": "326",
+    "canEvolve": false
   },
   "Spinda": {
     "id": 327,
@@ -7070,7 +7485,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Contrary",
     "evolution": "Spinda",
-    "img": "327"
+    "img": "327",
+    "canEvolve": false
   },
   "Trapinch": {
     "id": 328,
@@ -7087,7 +7503,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Sheer Force",
     "evolution": "Trapinch, Vibrava, Flygon",
-    "img": "328"
+    "img": "328",
+    "canEvolve": true
   },
   "Vibrava": {
     "id": 329,
@@ -7104,7 +7521,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Trapinch, Vibrava, Flygon",
-    "img": "329"
+    "img": "329",
+    "canEvolve": true
   },
   "Flygon": {
     "id": 330,
@@ -7121,7 +7539,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Trapinch, Vibrava, Flygon",
-    "img": "330"
+    "img": "330",
+    "canEvolve": false
   },
   "Cacnea": {
     "id": 331,
@@ -7138,7 +7557,8 @@ const POKEMON_DATA = {
     "passive": "Sand Rush",
     "hidden": "Water Absorb",
     "evolution": "Cacnea, Cacturne",
-    "img": "331"
+    "img": "331",
+    "canEvolve": true
   },
   "Cacturne": {
     "id": 332,
@@ -7155,7 +7575,8 @@ const POKEMON_DATA = {
     "passive": "Sand Rush",
     "hidden": "Water Absorb",
     "evolution": "Cacnea, Cacturne",
-    "img": "332"
+    "img": "332",
+    "canEvolve": false
   },
   "Swablu": {
     "id": 333,
@@ -7172,7 +7593,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "Cloud Nine",
     "evolution": "Swablu, Altaria, Mega Altaria",
-    "img": "333"
+    "img": "333",
+    "canEvolve": true
   },
   "Altaria": {
     "id": 334,
@@ -7189,7 +7611,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "Cloud Nine",
     "evolution": "Swablu, Altaria, Mega Altaria",
-    "img": "334"
+    "img": "334",
+    "canEvolve": false
   },
   "Mega Altaria": {
     "id": 334,
@@ -7206,7 +7629,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Swablu, Altaria, Mega Altaria",
-    "img": "334-mega"
+    "img": "334-mega",
+    "canEvolve": false
   },
   "Zangoose": {
     "id": 335,
@@ -7223,7 +7647,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Toxic Boost",
     "evolution": "Zangoose",
-    "img": "335"
+    "img": "335",
+    "canEvolve": false
   },
   "Seviper": {
     "id": 336,
@@ -7240,7 +7665,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Infiltrator",
     "evolution": "Seviper",
-    "img": "336"
+    "img": "336",
+    "canEvolve": false
   },
   "Lunatone": {
     "id": 337,
@@ -7257,7 +7683,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "",
     "evolution": "Lunatone",
-    "img": "337"
+    "img": "337",
+    "canEvolve": false
   },
   "Solrock": {
     "id": 338,
@@ -7274,7 +7701,8 @@ const POKEMON_DATA = {
     "passive": "Drought",
     "hidden": "",
     "evolution": "Solrock",
-    "img": "338"
+    "img": "338",
+    "canEvolve": false
   },
   "Barboach": {
     "id": 339,
@@ -7291,7 +7719,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Hydration",
     "evolution": "Barboach, Whiscash",
-    "img": "339"
+    "img": "339",
+    "canEvolve": true
   },
   "Whiscash": {
     "id": 340,
@@ -7308,7 +7737,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Hydration",
     "evolution": "Barboach, Whiscash",
-    "img": "340"
+    "img": "340",
+    "canEvolve": false
   },
   "Corphish": {
     "id": 341,
@@ -7325,7 +7755,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Adaptability",
     "evolution": "Corphish, Crawdaunt",
-    "img": "341"
+    "img": "341",
+    "canEvolve": true
   },
   "Crawdaunt": {
     "id": 342,
@@ -7342,7 +7773,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Adaptability",
     "evolution": "Corphish, Crawdaunt",
-    "img": "342"
+    "img": "342",
+    "canEvolve": false
   },
   "Baltoy": {
     "id": 343,
@@ -7359,7 +7791,8 @@ const POKEMON_DATA = {
     "passive": "Well-Baked Body",
     "hidden": "",
     "evolution": "Baltoy, Claydol",
-    "img": "343"
+    "img": "343",
+    "canEvolve": true
   },
   "Claydol": {
     "id": 344,
@@ -7376,7 +7809,8 @@ const POKEMON_DATA = {
     "passive": "Well-Baked Body",
     "hidden": "",
     "evolution": "Baltoy, Claydol",
-    "img": "344"
+    "img": "344",
+    "canEvolve": false
   },
   "Lileep": {
     "id": 345,
@@ -7393,7 +7827,8 @@ const POKEMON_DATA = {
     "passive": "Seed Sower",
     "hidden": "Storm Drain",
     "evolution": "Lileep, Cradily",
-    "img": "345"
+    "img": "345",
+    "canEvolve": true
   },
   "Cradily": {
     "id": 346,
@@ -7410,7 +7845,8 @@ const POKEMON_DATA = {
     "passive": "Seed Sower",
     "hidden": "Storm Drain",
     "evolution": "Lileep, Cradily",
-    "img": "346"
+    "img": "346",
+    "canEvolve": false
   },
   "Anorith": {
     "id": 347,
@@ -7427,7 +7863,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Swift Swim",
     "evolution": "Anorith, Armaldo",
-    "img": "347"
+    "img": "347",
+    "canEvolve": true
   },
   "Armaldo": {
     "id": 348,
@@ -7444,7 +7881,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Swift Swim",
     "evolution": "Anorith, Armaldo",
-    "img": "348"
+    "img": "348",
+    "canEvolve": false
   },
   "Feebas": {
     "id": 349,
@@ -7461,7 +7899,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Adaptability",
     "evolution": "Feebas, Milotic",
-    "img": "349"
+    "img": "349",
+    "canEvolve": true
   },
   "Milotic": {
     "id": 350,
@@ -7478,7 +7917,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "Cute Charm",
     "evolution": "Feebas, Milotic",
-    "img": "350"
+    "img": "350",
+    "canEvolve": false
   },
   "Castform": {
     "id": 351,
@@ -7495,7 +7935,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Castform, Sunny Castform, Rainy Castform, Snowy Castform",
-    "img": "351"
+    "img": "351",
+    "canEvolve": false
   },
   "Sunny Castform": {
     "id": 351,
@@ -7512,7 +7953,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Castform, Sunny Castform, Rainy Castform, Snowy Castform",
-    "img": "351-sunny"
+    "img": "351-sunny",
+    "canEvolve": false
   },
   "Rainy Castform": {
     "id": 351,
@@ -7529,7 +7971,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Castform, Sunny Castform, Rainy Castform, Snowy Castform",
-    "img": "351-rainy"
+    "img": "351-rainy",
+    "canEvolve": false
   },
   "Snowy Castform": {
     "id": 351,
@@ -7546,7 +7989,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Castform, Sunny Castform, Rainy Castform, Snowy Castform",
-    "img": "351-snowy"
+    "img": "351-snowy",
+    "canEvolve": false
   },
   "Kecleon": {
     "id": 352,
@@ -7563,7 +8007,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Protean",
     "evolution": "Kecleon",
-    "img": "352"
+    "img": "352",
+    "canEvolve": false
   },
   "Shuppet": {
     "id": 353,
@@ -7580,7 +8025,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "Cursed Body",
     "evolution": "Shuppet, Banette, Mega Banette",
-    "img": "353"
+    "img": "353",
+    "canEvolve": true
   },
   "Banette": {
     "id": 354,
@@ -7597,7 +8043,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "Cursed Body",
     "evolution": "Shuppet, Banette, Mega Banette",
-    "img": "354"
+    "img": "354",
+    "canEvolve": false
   },
   "Mega Banette": {
     "id": 354,
@@ -7614,7 +8061,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "",
     "evolution": "Shuppet, Banette, Mega Banette",
-    "img": "354-mega"
+    "img": "354-mega",
+    "canEvolve": false
   },
   "Duskull": {
     "id": 355,
@@ -7631,7 +8079,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "Frisk",
     "evolution": "Duskull, Dusclops, Dusknoir",
-    "img": "355"
+    "img": "355",
+    "canEvolve": true
   },
   "Dusclops": {
     "id": 356,
@@ -7648,7 +8097,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "Frisk",
     "evolution": "Duskull, Dusclops, Dusknoir",
-    "img": "356"
+    "img": "356",
+    "canEvolve": true
   },
   "Tropius": {
     "id": 357,
@@ -7665,7 +8115,8 @@ const POKEMON_DATA = {
     "passive": "Ripen",
     "hidden": "Harvest",
     "evolution": "Tropius",
-    "img": "357"
+    "img": "357",
+    "canEvolve": false
   },
   "Chimecho": {
     "id": 358,
@@ -7682,7 +8133,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "",
     "evolution": "Chimecho, Mega Chimecho, Chingling",
-    "img": "358"
+    "img": "358",
+    "canEvolve": false
   },
   "Mega Chimecho": {
     "id": 358,
@@ -7699,7 +8151,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "",
     "evolution": "Chimecho, Mega Chimecho, Chingling",
-    "img": "358-mega"
+    "img": "358-mega",
+    "canEvolve": false
   },
   "Absol": {
     "id": 359,
@@ -7716,7 +8169,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Justified",
     "evolution": "Absol, Mega Absol, Mega Z Absol",
-    "img": "359"
+    "img": "359",
+    "canEvolve": false
   },
   "Mega Absol": {
     "id": 359,
@@ -7733,7 +8187,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "",
     "evolution": "Absol, Mega Absol, Mega Z Absol",
-    "img": "359-mega"
+    "img": "359-mega",
+    "canEvolve": false
   },
   "Mega Z Absol": {
     "id": 359,
@@ -7750,7 +8205,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "",
     "evolution": "Absol, Mega Absol, Mega Z Absol",
-    "img": "359-mega-z"
+    "img": "359-mega-z",
+    "canEvolve": false
   },
   "Wynaut": {
     "id": 360,
@@ -7767,7 +8223,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Telepathy",
     "evolution": "Wobbuffet, Wynaut",
-    "img": "360"
+    "img": "360",
+    "canEvolve": true
   },
   "Snorunt": {
     "id": 361,
@@ -7784,7 +8241,8 @@ const POKEMON_DATA = {
     "passive": "Overcoat",
     "hidden": "Moody",
     "evolution": "Snorunt, Glalie, Mega Glalie, Froslass, Mega Froslass",
-    "img": "361"
+    "img": "361",
+    "canEvolve": true
   },
   "Glalie": {
     "id": 362,
@@ -7801,7 +8259,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Moody",
     "evolution": "Snorunt, Glalie, Mega Glalie, Froslass, Mega Froslass",
-    "img": "362"
+    "img": "362",
+    "canEvolve": false
   },
   "Mega Glalie": {
     "id": 362,
@@ -7818,7 +8277,8 @@ const POKEMON_DATA = {
     "passive": "Moody",
     "hidden": "",
     "evolution": "Snorunt, Glalie, Mega Glalie, Froslass, Mega Froslass",
-    "img": "362-mega"
+    "img": "362-mega",
+    "canEvolve": false
   },
   "Spheal": {
     "id": 363,
@@ -7835,7 +8295,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Oblivious",
     "evolution": "Spheal, Sealeo, Walrein",
-    "img": "363"
+    "img": "363",
+    "canEvolve": true
   },
   "Sealeo": {
     "id": 364,
@@ -7852,7 +8313,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Oblivious",
     "evolution": "Spheal, Sealeo, Walrein",
-    "img": "364"
+    "img": "364",
+    "canEvolve": true
   },
   "Walrein": {
     "id": 365,
@@ -7869,7 +8331,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Oblivious",
     "evolution": "Spheal, Sealeo, Walrein",
-    "img": "365"
+    "img": "365",
+    "canEvolve": false
   },
   "Clamperl": {
     "id": 366,
@@ -7886,7 +8349,8 @@ const POKEMON_DATA = {
     "passive": "Comatose",
     "hidden": "Rattled",
     "evolution": "Clamperl, Huntail, Gorebyss",
-    "img": "366"
+    "img": "366",
+    "canEvolve": true
   },
   "Huntail": {
     "id": 367,
@@ -7903,7 +8367,8 @@ const POKEMON_DATA = {
     "passive": "Arena Trap",
     "hidden": "Water Veil",
     "evolution": "Clamperl, Huntail, Gorebyss",
-    "img": "367"
+    "img": "367",
+    "canEvolve": false
   },
   "Gorebyss": {
     "id": 368,
@@ -7920,7 +8385,8 @@ const POKEMON_DATA = {
     "passive": "Arena Trap",
     "hidden": "Hydration",
     "evolution": "Clamperl, Huntail, Gorebyss",
-    "img": "368"
+    "img": "368",
+    "canEvolve": false
   },
   "Relicanth": {
     "id": 369,
@@ -7937,7 +8403,8 @@ const POKEMON_DATA = {
     "passive": "Primordial Sea",
     "hidden": "Sturdy",
     "evolution": "Relicanth",
-    "img": "369"
+    "img": "369",
+    "canEvolve": false
   },
   "Luvdisc": {
     "id": 370,
@@ -7954,7 +8421,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Hydration",
     "evolution": "Luvdisc",
-    "img": "370"
+    "img": "370",
+    "canEvolve": false
   },
   "Bagon": {
     "id": 371,
@@ -7971,7 +8439,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Sheer Force",
     "evolution": "Bagon, Shelgon, Salamence, Mega Salamence",
-    "img": "371"
+    "img": "371",
+    "canEvolve": true
   },
   "Shelgon": {
     "id": 372,
@@ -7988,7 +8457,8 @@ const POKEMON_DATA = {
     "passive": "Anger Shell",
     "hidden": "Overcoat",
     "evolution": "Bagon, Shelgon, Salamence, Mega Salamence",
-    "img": "372"
+    "img": "372",
+    "canEvolve": true
   },
   "Salamence": {
     "id": 373,
@@ -8005,7 +8475,8 @@ const POKEMON_DATA = {
     "passive": "Own Tempo",
     "hidden": "Moxie",
     "evolution": "Bagon, Shelgon, Salamence, Mega Salamence",
-    "img": "373"
+    "img": "373",
+    "canEvolve": false
   },
   "Mega Salamence": {
     "id": 373,
@@ -8022,7 +8493,8 @@ const POKEMON_DATA = {
     "passive": "Rock Head",
     "hidden": "",
     "evolution": "Bagon, Shelgon, Salamence, Mega Salamence",
-    "img": "373-mega"
+    "img": "373-mega",
+    "canEvolve": false
   },
   "Beldum": {
     "id": 374,
@@ -8039,7 +8511,8 @@ const POKEMON_DATA = {
     "passive": "Rock Head",
     "hidden": "Light Metal",
     "evolution": "Beldum, Metang, Metagross, Mega Metagross",
-    "img": "374"
+    "img": "374",
+    "canEvolve": true
   },
   "Metang": {
     "id": 375,
@@ -8056,7 +8529,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "Light Metal",
     "evolution": "Beldum, Metang, Metagross, Mega Metagross",
-    "img": "375"
+    "img": "375",
+    "canEvolve": true
   },
   "Metagross": {
     "id": 376,
@@ -8073,7 +8547,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "Light Metal",
     "evolution": "Beldum, Metang, Metagross, Mega Metagross",
-    "img": "376"
+    "img": "376",
+    "canEvolve": false
   },
   "Mega Metagross": {
     "id": 376,
@@ -8090,7 +8565,8 @@ const POKEMON_DATA = {
     "passive": "Full Metal Body",
     "hidden": "",
     "evolution": "Beldum, Metang, Metagross, Mega Metagross",
-    "img": "376-mega"
+    "img": "376-mega",
+    "canEvolve": false
   },
   "Regirock": {
     "id": 377,
@@ -8107,7 +8583,8 @@ const POKEMON_DATA = {
     "passive": "Sand Stream",
     "hidden": "Sturdy",
     "evolution": "Regirock",
-    "img": "377"
+    "img": "377",
+    "canEvolve": false
   },
   "Regice": {
     "id": 378,
@@ -8124,7 +8601,8 @@ const POKEMON_DATA = {
     "passive": "Snow Warning",
     "hidden": "Ice Body",
     "evolution": "Regice",
-    "img": "378"
+    "img": "378",
+    "canEvolve": false
   },
   "Registeel": {
     "id": 379,
@@ -8141,7 +8619,8 @@ const POKEMON_DATA = {
     "passive": "Steely Spirit",
     "hidden": "Light Metal",
     "evolution": "Registeel",
-    "img": "379"
+    "img": "379",
+    "canEvolve": false
   },
   "Latias": {
     "id": 380,
@@ -8158,7 +8637,8 @@ const POKEMON_DATA = {
     "passive": "Prism Armor",
     "hidden": "",
     "evolution": "Latias, Mega Latias",
-    "img": "380"
+    "img": "380",
+    "canEvolve": false
   },
   "Mega Latias": {
     "id": 380,
@@ -8175,7 +8655,8 @@ const POKEMON_DATA = {
     "passive": "Prism Armor",
     "hidden": "",
     "evolution": "Latias, Mega Latias",
-    "img": "380-mega"
+    "img": "380-mega",
+    "canEvolve": false
   },
   "Latios": {
     "id": 381,
@@ -8192,7 +8673,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "",
     "evolution": "Latios, Mega Latios",
-    "img": "381"
+    "img": "381",
+    "canEvolve": false
   },
   "Mega Latios": {
     "id": 381,
@@ -8209,7 +8691,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "",
     "evolution": "Latios, Mega Latios",
-    "img": "381-mega"
+    "img": "381-mega",
+    "canEvolve": false
   },
   "Kyogre": {
     "id": 382,
@@ -8226,7 +8709,8 @@ const POKEMON_DATA = {
     "passive": "Mold Breaker",
     "hidden": "",
     "evolution": "Kyogre, Primal Kyogre",
-    "img": "382"
+    "img": "382",
+    "canEvolve": false
   },
   "Primal Kyogre": {
     "id": 382,
@@ -8243,7 +8727,8 @@ const POKEMON_DATA = {
     "passive": "Teravolt",
     "hidden": "",
     "evolution": "Kyogre, Primal Kyogre",
-    "img": "382-primal"
+    "img": "382-primal",
+    "canEvolve": false
   },
   "Groudon": {
     "id": 383,
@@ -8260,7 +8745,8 @@ const POKEMON_DATA = {
     "passive": "Mold Breaker",
     "hidden": "",
     "evolution": "Groudon, Primal Groudon",
-    "img": "383"
+    "img": "383",
+    "canEvolve": false
   },
   "Primal Groudon": {
     "id": 383,
@@ -8277,7 +8763,8 @@ const POKEMON_DATA = {
     "passive": "Turboblaze",
     "hidden": "",
     "evolution": "Groudon, Primal Groudon",
-    "img": "383-primal"
+    "img": "383-primal",
+    "canEvolve": false
   },
   "Rayquaza": {
     "id": 384,
@@ -8294,7 +8781,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "Rayquaza, Mega Rayquaza",
-    "img": "384"
+    "img": "384",
+    "canEvolve": false
   },
   "Mega Rayquaza": {
     "id": 384,
@@ -8311,7 +8799,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "Rayquaza, Mega Rayquaza",
-    "img": "384-mega"
+    "img": "384-mega",
+    "canEvolve": false
   },
   "Jirachi": {
     "id": 385,
@@ -8328,7 +8817,8 @@ const POKEMON_DATA = {
     "passive": "Purifying Salt",
     "hidden": "",
     "evolution": "Jirachi",
-    "img": "385"
+    "img": "385",
+    "canEvolve": false
   },
   "Normal Deoxys": {
     "id": 386,
@@ -8345,7 +8835,8 @@ const POKEMON_DATA = {
     "passive": "Protean",
     "hidden": "",
     "evolution": "Normal Deoxys, Attack Deoxys, Defense Deoxys, Speed Deoxys",
-    "img": "386"
+    "img": "386",
+    "canEvolve": false
   },
   "Attack Deoxys": {
     "id": 386,
@@ -8362,7 +8853,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Deoxys, Attack Deoxys, Defense Deoxys, Speed Deoxys",
-    "img": "386-attack"
+    "img": "386-attack",
+    "canEvolve": false
   },
   "Defense Deoxys": {
     "id": 386,
@@ -8379,7 +8871,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "",
     "evolution": "Normal Deoxys, Attack Deoxys, Defense Deoxys, Speed Deoxys",
-    "img": "386-defense"
+    "img": "386-defense",
+    "canEvolve": false
   },
   "Speed Deoxys": {
     "id": 386,
@@ -8396,7 +8889,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "",
     "evolution": "Normal Deoxys, Attack Deoxys, Defense Deoxys, Speed Deoxys",
-    "img": "386-speed"
+    "img": "386-speed",
+    "canEvolve": false
   },
   "Turtwig": {
     "id": 387,
@@ -8413,7 +8907,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Shell Armor",
     "evolution": "Turtwig, Grotle, Torterra",
-    "img": "387"
+    "img": "387",
+    "canEvolve": true
   },
   "Grotle": {
     "id": 388,
@@ -8430,7 +8925,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Shell Armor",
     "evolution": "Turtwig, Grotle, Torterra",
-    "img": "388"
+    "img": "388",
+    "canEvolve": true
   },
   "Torterra": {
     "id": 389,
@@ -8447,7 +8943,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "Shell Armor",
     "evolution": "Turtwig, Grotle, Torterra",
-    "img": "389"
+    "img": "389",
+    "canEvolve": false
   },
   "Chimchar": {
     "id": 390,
@@ -8464,7 +8961,8 @@ const POKEMON_DATA = {
     "passive": "Defiant",
     "hidden": "Iron Fist",
     "evolution": "Chimchar, Monferno, Infernape",
-    "img": "390"
+    "img": "390",
+    "canEvolve": true
   },
   "Monferno": {
     "id": 391,
@@ -8481,7 +8979,8 @@ const POKEMON_DATA = {
     "passive": "Defiant",
     "hidden": "Iron Fist",
     "evolution": "Chimchar, Monferno, Infernape",
-    "img": "391"
+    "img": "391",
+    "canEvolve": true
   },
   "Infernape": {
     "id": 392,
@@ -8498,7 +8997,8 @@ const POKEMON_DATA = {
     "passive": "Battle Bond",
     "hidden": "Iron Fist",
     "evolution": "Chimchar, Monferno, Infernape",
-    "img": "392"
+    "img": "392",
+    "canEvolve": false
   },
   "Piplup": {
     "id": 393,
@@ -8515,7 +9015,8 @@ const POKEMON_DATA = {
     "passive": "Cute Charm",
     "hidden": "Competitive",
     "evolution": "Piplup, Prinplup, Empoleon",
-    "img": "393"
+    "img": "393",
+    "canEvolve": true
   },
   "Prinplup": {
     "id": 394,
@@ -8532,7 +9033,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "Competitive",
     "evolution": "Piplup, Prinplup, Empoleon",
-    "img": "394"
+    "img": "394",
+    "canEvolve": true
   },
   "Empoleon": {
     "id": 395,
@@ -8549,7 +9051,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "Competitive",
     "evolution": "Piplup, Prinplup, Empoleon",
-    "img": "395"
+    "img": "395",
+    "canEvolve": false
   },
   "Starly": {
     "id": 396,
@@ -8566,7 +9069,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Reckless",
     "evolution": "Starly, Staravia, Staraptor, Mega Staraptor",
-    "img": "396"
+    "img": "396",
+    "canEvolve": true
   },
   "Staravia": {
     "id": 397,
@@ -8583,7 +9087,8 @@ const POKEMON_DATA = {
     "passive": "Rock Head",
     "hidden": "Reckless",
     "evolution": "Starly, Staravia, Staraptor, Mega Staraptor",
-    "img": "397"
+    "img": "397",
+    "canEvolve": true
   },
   "Staraptor": {
     "id": 398,
@@ -8600,7 +9105,8 @@ const POKEMON_DATA = {
     "passive": "Rock Head",
     "hidden": "Reckless",
     "evolution": "Starly, Staravia, Staraptor, Mega Staraptor",
-    "img": "398"
+    "img": "398",
+    "canEvolve": false
   },
   "Mega Staraptor": {
     "id": 398,
@@ -8617,7 +9123,8 @@ const POKEMON_DATA = {
     "passive": "Rock Head",
     "hidden": "",
     "evolution": "Starly, Staravia, Staraptor, Mega Staraptor",
-    "img": "398-mega"
+    "img": "398-mega",
+    "canEvolve": false
   },
   "Bidoof": {
     "id": 399,
@@ -8634,7 +9141,8 @@ const POKEMON_DATA = {
     "passive": "Sap Sipper",
     "hidden": "Moody",
     "evolution": "Bidoof, Bibarel",
-    "img": "399"
+    "img": "399",
+    "canEvolve": true
   },
   "Bibarel": {
     "id": 400,
@@ -8651,7 +9159,8 @@ const POKEMON_DATA = {
     "passive": "Sap Sipper",
     "hidden": "Moody",
     "evolution": "Bidoof, Bibarel",
-    "img": "400"
+    "img": "400",
+    "canEvolve": false
   },
   "Kricketot": {
     "id": 401,
@@ -8668,7 +9177,8 @@ const POKEMON_DATA = {
     "passive": "Honey Gather",
     "hidden": "Run Away",
     "evolution": "Kricketot, Kricketune",
-    "img": "401"
+    "img": "401",
+    "canEvolve": true
   },
   "Kricketune": {
     "id": 402,
@@ -8685,7 +9195,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "Technician",
     "evolution": "Kricketot, Kricketune",
-    "img": "402"
+    "img": "402",
+    "canEvolve": false
   },
   "Shinx": {
     "id": 403,
@@ -8702,7 +9213,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Guts",
     "evolution": "Shinx, Luxio, Luxray",
-    "img": "403"
+    "img": "403",
+    "canEvolve": true
   },
   "Luxio": {
     "id": 404,
@@ -8719,7 +9231,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Guts",
     "evolution": "Shinx, Luxio, Luxray",
-    "img": "404"
+    "img": "404",
+    "canEvolve": true
   },
   "Luxray": {
     "id": 405,
@@ -8736,7 +9249,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Guts",
     "evolution": "Shinx, Luxio, Luxray",
-    "img": "405"
+    "img": "405",
+    "canEvolve": false
   },
   "Budew": {
     "id": 406,
@@ -8753,7 +9267,8 @@ const POKEMON_DATA = {
     "passive": "Seed Sower",
     "hidden": "Leaf Guard",
     "evolution": "Roselia, Budew, Roserade",
-    "img": "406"
+    "img": "406",
+    "canEvolve": true
   },
   "Roserade": {
     "id": 407,
@@ -8770,7 +9285,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Technician",
     "evolution": "Roselia, Budew, Roserade",
-    "img": "407"
+    "img": "407",
+    "canEvolve": false
   },
   "Cranidos": {
     "id": 408,
@@ -8787,7 +9303,8 @@ const POKEMON_DATA = {
     "passive": "Rock Head",
     "hidden": "Sheer Force",
     "evolution": "Cranidos, Rampardos",
-    "img": "408"
+    "img": "408",
+    "canEvolve": true
   },
   "Rampardos": {
     "id": 409,
@@ -8804,7 +9321,8 @@ const POKEMON_DATA = {
     "passive": "Rock Head",
     "hidden": "Sheer Force",
     "evolution": "Cranidos, Rampardos",
-    "img": "409"
+    "img": "409",
+    "canEvolve": false
   },
   "Shieldon": {
     "id": 410,
@@ -8821,7 +9339,8 @@ const POKEMON_DATA = {
     "passive": "Earth Eater",
     "hidden": "Soundproof",
     "evolution": "Shieldon, Bastiodon",
-    "img": "410"
+    "img": "410",
+    "canEvolve": true
   },
   "Bastiodon": {
     "id": 411,
@@ -8838,7 +9357,8 @@ const POKEMON_DATA = {
     "passive": "Earth Eater",
     "hidden": "Soundproof",
     "evolution": "Shieldon, Bastiodon",
-    "img": "411"
+    "img": "411",
+    "canEvolve": false
   },
   "Plant Burmy": {
     "id": 412,
@@ -8855,7 +9375,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Overcoat",
     "evolution": "Plant Burmy, Sandy Burmy, Trash Burmy, Plant Wormadam, Sandy Wormadam, Trash Wormadam, Mothim",
-    "img": "412-plant"
+    "img": "412-plant",
+    "canEvolve": true
   },
   "Sandy Burmy": {
     "id": 412,
@@ -8872,7 +9393,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Overcoat",
     "evolution": "Plant Burmy, Sandy Burmy, Trash Burmy, Plant Wormadam, Sandy Wormadam, Trash Wormadam, Mothim",
-    "img": "412-sandy"
+    "img": "412-sandy",
+    "canEvolve": true
   },
   "Trash Burmy": {
     "id": 412,
@@ -8889,7 +9411,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Overcoat",
     "evolution": "Plant Burmy, Sandy Burmy, Trash Burmy, Plant Wormadam, Sandy Wormadam, Trash Wormadam, Mothim",
-    "img": "412-trash"
+    "img": "412-trash",
+    "canEvolve": true
   },
   "Plant Wormadam": {
     "id": 413,
@@ -8906,7 +9429,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Overcoat",
     "evolution": "Plant Burmy, Sandy Burmy, Trash Burmy, Plant Wormadam, Sandy Wormadam, Trash Wormadam, Mothim",
-    "img": "413-plant"
+    "img": "413-plant",
+    "canEvolve": false
   },
   "Sandy Wormadam": {
     "id": 413,
@@ -8923,7 +9447,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Overcoat",
     "evolution": "Plant Burmy, Sandy Burmy, Trash Burmy, Plant Wormadam, Sandy Wormadam, Trash Wormadam, Mothim",
-    "img": "413-sandy"
+    "img": "413-sandy",
+    "canEvolve": false
   },
   "Trash Wormadam": {
     "id": 413,
@@ -8940,7 +9465,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Overcoat",
     "evolution": "Plant Burmy, Sandy Burmy, Trash Burmy, Plant Wormadam, Sandy Wormadam, Trash Wormadam, Mothim",
-    "img": "413-trash"
+    "img": "413-trash",
+    "canEvolve": false
   },
   "Mothim": {
     "id": 414,
@@ -8957,7 +9483,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Tinted Lens",
     "evolution": "Plant Burmy, Sandy Burmy, Trash Burmy, Plant Wormadam, Sandy Wormadam, Trash Wormadam, Mothim",
-    "img": "414"
+    "img": "414",
+    "canEvolve": false
   },
   "Combee": {
     "id": 415,
@@ -8974,7 +9501,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Hustle",
     "evolution": "Combee, Vespiquen",
-    "img": "415"
+    "img": "415",
+    "canEvolve": true
   },
   "Vespiquen": {
     "id": 416,
@@ -8991,7 +9519,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Unnerve",
     "evolution": "Combee, Vespiquen",
-    "img": "416"
+    "img": "416",
+    "canEvolve": false
   },
   "Pachirisu": {
     "id": 417,
@@ -9008,7 +9537,8 @@ const POKEMON_DATA = {
     "passive": "Honey Gather",
     "hidden": "Volt Absorb",
     "evolution": "Pachirisu",
-    "img": "417"
+    "img": "417",
+    "canEvolve": false
   },
   "Buizel": {
     "id": 418,
@@ -9025,7 +9555,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Water Veil",
     "evolution": "Buizel, Floatzel",
-    "img": "418"
+    "img": "418",
+    "canEvolve": true
   },
   "Floatzel": {
     "id": 419,
@@ -9042,7 +9573,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Water Veil",
     "evolution": "Buizel, Floatzel",
-    "img": "419"
+    "img": "419",
+    "canEvolve": false
   },
   "Cherubi": {
     "id": 420,
@@ -9059,7 +9591,8 @@ const POKEMON_DATA = {
     "passive": "Drought",
     "hidden": "",
     "evolution": "Cherubi, Overcast Cherrim, Sunshine Cherrim",
-    "img": "420"
+    "img": "420",
+    "canEvolve": true
   },
   "Overcast Cherrim": {
     "id": 421,
@@ -9076,7 +9609,8 @@ const POKEMON_DATA = {
     "passive": "Drought",
     "hidden": "",
     "evolution": "Cherubi, Overcast Cherrim, Sunshine Cherrim",
-    "img": "421-overcast"
+    "img": "421-overcast",
+    "canEvolve": false
   },
   "Sunshine Cherrim": {
     "id": 421,
@@ -9093,7 +9627,8 @@ const POKEMON_DATA = {
     "passive": "Chlorophyll",
     "hidden": "",
     "evolution": "Cherubi, Overcast Cherrim, Sunshine Cherrim",
-    "img": "421-sunshine"
+    "img": "421-sunshine",
+    "canEvolve": false
   },
   "East Shellos": {
     "id": 422,
@@ -9110,7 +9645,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Sand Force",
     "evolution": "East Shellos, West Shellos, East Gastrodon, West Gastrodon",
-    "img": "422-east"
+    "img": "422-east",
+    "canEvolve": true
   },
   "West Shellos": {
     "id": 422,
@@ -9127,7 +9663,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Sand Force",
     "evolution": "East Shellos, West Shellos, East Gastrodon, West Gastrodon",
-    "img": "422-west"
+    "img": "422-west",
+    "canEvolve": true
   },
   "East Gastrodon": {
     "id": 423,
@@ -9144,7 +9681,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Sand Force",
     "evolution": "East Shellos, West Shellos, East Gastrodon, West Gastrodon",
-    "img": "423-east"
+    "img": "423-east",
+    "canEvolve": false
   },
   "West Gastrodon": {
     "id": 423,
@@ -9161,7 +9699,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Sand Force",
     "evolution": "East Shellos, West Shellos, East Gastrodon, West Gastrodon",
-    "img": "423-west"
+    "img": "423-west",
+    "canEvolve": false
   },
   "Ambipom": {
     "id": 424,
@@ -9178,7 +9717,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Skill Link",
     "evolution": "Aipom, Ambipom",
-    "img": "424"
+    "img": "424",
+    "canEvolve": false
   },
   "Drifloon": {
     "id": 425,
@@ -9195,7 +9735,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "Flare Boost",
     "evolution": "Drifloon, Drifblim",
-    "img": "425"
+    "img": "425",
+    "canEvolve": true
   },
   "Drifblim": {
     "id": 426,
@@ -9212,7 +9753,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "Flare Boost",
     "evolution": "Drifloon, Drifblim",
-    "img": "426"
+    "img": "426",
+    "canEvolve": false
   },
   "Buneary": {
     "id": 427,
@@ -9229,7 +9771,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Limber",
     "evolution": "Buneary, Lopunny, Mega Lopunny",
-    "img": "427"
+    "img": "427",
+    "canEvolve": true
   },
   "Lopunny": {
     "id": 428,
@@ -9246,7 +9789,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Limber",
     "evolution": "Buneary, Lopunny, Mega Lopunny",
-    "img": "428"
+    "img": "428",
+    "canEvolve": false
   },
   "Mega Lopunny": {
     "id": 428,
@@ -9263,7 +9807,8 @@ const POKEMON_DATA = {
     "passive": "Long Reach",
     "hidden": "",
     "evolution": "Buneary, Lopunny, Mega Lopunny",
-    "img": "428-mega"
+    "img": "428-mega",
+    "canEvolve": false
   },
   "Mismagius": {
     "id": 429,
@@ -9280,7 +9825,8 @@ const POKEMON_DATA = {
     "passive": "Beads of Ruin",
     "hidden": "",
     "evolution": "Misdreavus, Mismagius",
-    "img": "429"
+    "img": "429",
+    "canEvolve": false
   },
   "Honchkrow": {
     "id": 430,
@@ -9297,7 +9843,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Moxie",
     "evolution": "Murkrow, Honchkrow",
-    "img": "430"
+    "img": "430",
+    "canEvolve": false
   },
   "Glameow": {
     "id": 431,
@@ -9314,7 +9861,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Keen Eye",
     "evolution": "Glameow, Purugly",
-    "img": "431"
+    "img": "431",
+    "canEvolve": true
   },
   "Purugly": {
     "id": 432,
@@ -9331,7 +9879,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Defiant",
     "evolution": "Glameow, Purugly",
-    "img": "432"
+    "img": "432",
+    "canEvolve": false
   },
   "Chingling": {
     "id": 433,
@@ -9348,7 +9897,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "",
     "evolution": "Chimecho, Mega Chimecho, Chingling",
-    "img": "433"
+    "img": "433",
+    "canEvolve": true
   },
   "Stunky": {
     "id": 434,
@@ -9365,7 +9915,8 @@ const POKEMON_DATA = {
     "passive": "Neutralizing Gas",
     "hidden": "Keen Eye",
     "evolution": "Stunky, Skuntank",
-    "img": "434"
+    "img": "434",
+    "canEvolve": true
   },
   "Skuntank": {
     "id": 435,
@@ -9382,7 +9933,8 @@ const POKEMON_DATA = {
     "passive": "Neutralizing Gas",
     "hidden": "Keen Eye",
     "evolution": "Stunky, Skuntank",
-    "img": "435"
+    "img": "435",
+    "canEvolve": false
   },
   "Bronzor": {
     "id": 436,
@@ -9399,7 +9951,8 @@ const POKEMON_DATA = {
     "passive": "Mirror Armor",
     "hidden": "Heavy Metal",
     "evolution": "Bronzor, Bronzong",
-    "img": "436"
+    "img": "436",
+    "canEvolve": true
   },
   "Bronzong": {
     "id": 437,
@@ -9416,7 +9969,8 @@ const POKEMON_DATA = {
     "passive": "Mirror Armor",
     "hidden": "Heavy Metal",
     "evolution": "Bronzor, Bronzong",
-    "img": "437"
+    "img": "437",
+    "canEvolve": false
   },
   "Bonsly": {
     "id": 438,
@@ -9433,7 +9987,8 @@ const POKEMON_DATA = {
     "passive": "Sap Sipper",
     "hidden": "Rattled",
     "evolution": "Sudowoodo, Bonsly",
-    "img": "438"
+    "img": "438",
+    "canEvolve": true
   },
   "Mime Jr.": {
     "id": 439,
@@ -9450,7 +10005,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Technician",
     "evolution": "Mr. Mime, Mime Jr., Mr. Rime, Galar Mr. Mime",
-    "img": "439"
+    "img": "439",
+    "canEvolve": true
   },
   "Happiny": {
     "id": 440,
@@ -9467,7 +10023,8 @@ const POKEMON_DATA = {
     "passive": "Hospitality",
     "hidden": "Friend Guard",
     "evolution": "Chansey, Blissey, Happiny",
-    "img": "440"
+    "img": "440",
+    "canEvolve": true
   },
   "Chatot": {
     "id": 441,
@@ -9484,7 +10041,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "Big Pecks",
     "evolution": "Chatot",
-    "img": "441"
+    "img": "441",
+    "canEvolve": false
   },
   "Spiritomb": {
     "id": 442,
@@ -9501,7 +10059,8 @@ const POKEMON_DATA = {
     "passive": "Vessel of Ruin",
     "hidden": "Infiltrator",
     "evolution": "Spiritomb",
-    "img": "442"
+    "img": "442",
+    "canEvolve": false
   },
   "Gible": {
     "id": 443,
@@ -9518,7 +10077,8 @@ const POKEMON_DATA = {
     "passive": "Arena Trap",
     "hidden": "Rough Skin",
     "evolution": "Gible, Gabite, Garchomp, Mega Garchomp, Mega Z Garchomp",
-    "img": "443"
+    "img": "443",
+    "canEvolve": true
   },
   "Gabite": {
     "id": 444,
@@ -9535,7 +10095,8 @@ const POKEMON_DATA = {
     "passive": "Arena Trap",
     "hidden": "Rough Skin",
     "evolution": "Gible, Gabite, Garchomp, Mega Garchomp, Mega Z Garchomp",
-    "img": "444"
+    "img": "444",
+    "canEvolve": true
   },
   "Garchomp": {
     "id": 445,
@@ -9552,7 +10113,8 @@ const POKEMON_DATA = {
     "passive": "Arena Trap",
     "hidden": "Rough Skin",
     "evolution": "Gible, Gabite, Garchomp, Mega Garchomp, Mega Z Garchomp",
-    "img": "445"
+    "img": "445",
+    "canEvolve": false
   },
   "Mega Garchomp": {
     "id": 445,
@@ -9569,7 +10131,8 @@ const POKEMON_DATA = {
     "passive": "Mold Breaker",
     "hidden": "",
     "evolution": "Gible, Gabite, Garchomp, Mega Garchomp, Mega Z Garchomp",
-    "img": "445-mega"
+    "img": "445-mega",
+    "canEvolve": false
   },
   "Mega Z Garchomp": {
     "id": 445,
@@ -9586,7 +10149,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "",
     "evolution": "Gible, Gabite, Garchomp, Mega Garchomp, Mega Z Garchomp",
-    "img": "445-mega-z"
+    "img": "445-mega-z",
+    "canEvolve": false
   },
   "Munchlax": {
     "id": 446,
@@ -9603,7 +10167,8 @@ const POKEMON_DATA = {
     "passive": "Cheek Pouch",
     "hidden": "Gluttony",
     "evolution": "Snorlax, Gigantamax Snorlax, Munchlax",
-    "img": "446"
+    "img": "446",
+    "canEvolve": true
   },
   "Riolu": {
     "id": 447,
@@ -9620,7 +10185,8 @@ const POKEMON_DATA = {
     "passive": "Mind’s Eye",
     "hidden": "Prankster",
     "evolution": "Riolu, Lucario, Mega Lucario, Mega Z Lucario",
-    "img": "447"
+    "img": "447",
+    "canEvolve": true
   },
   "Lucario": {
     "id": 448,
@@ -9637,7 +10203,8 @@ const POKEMON_DATA = {
     "passive": "Mind’s Eye",
     "hidden": "Justified",
     "evolution": "Riolu, Lucario, Mega Lucario, Mega Z Lucario",
-    "img": "448"
+    "img": "448",
+    "canEvolve": false
   },
   "Mega Lucario": {
     "id": 448,
@@ -9654,7 +10221,8 @@ const POKEMON_DATA = {
     "passive": "Mind’s Eye",
     "hidden": "",
     "evolution": "Riolu, Lucario, Mega Lucario, Mega Z Lucario",
-    "img": "448-mega"
+    "img": "448-mega",
+    "canEvolve": false
   },
   "Mega Z Lucario": {
     "id": 448,
@@ -9671,7 +10239,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "",
     "evolution": "Riolu, Lucario, Mega Lucario, Mega Z Lucario",
-    "img": "448-mega-z"
+    "img": "448-mega-z",
+    "canEvolve": false
   },
   "Hippopotas": {
     "id": 449,
@@ -9688,7 +10257,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Sand Force",
     "evolution": "Hippopotas, Hippowdon",
-    "img": "449"
+    "img": "449",
+    "canEvolve": true
   },
   "Hippowdon": {
     "id": 450,
@@ -9705,7 +10275,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Sand Force",
     "evolution": "Hippopotas, Hippowdon",
-    "img": "450"
+    "img": "450",
+    "canEvolve": false
   },
   "Skorupi": {
     "id": 451,
@@ -9722,7 +10293,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "Keen Eye",
     "evolution": "Skorupi, Drapion",
-    "img": "451"
+    "img": "451",
+    "canEvolve": true
   },
   "Drapion": {
     "id": 452,
@@ -9739,7 +10311,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "Keen Eye",
     "evolution": "Skorupi, Drapion",
-    "img": "452"
+    "img": "452",
+    "canEvolve": false
   },
   "Croagunk": {
     "id": 453,
@@ -9756,7 +10329,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Poison Touch",
     "evolution": "Croagunk, Toxicroak",
-    "img": "453"
+    "img": "453",
+    "canEvolve": true
   },
   "Toxicroak": {
     "id": 454,
@@ -9773,7 +10347,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Poison Touch",
     "evolution": "Croagunk, Toxicroak",
-    "img": "454"
+    "img": "454",
+    "canEvolve": false
   },
   "Carnivine": {
     "id": 455,
@@ -9790,7 +10365,8 @@ const POKEMON_DATA = {
     "passive": "Arena Trap",
     "hidden": "",
     "evolution": "Carnivine",
-    "img": "455"
+    "img": "455",
+    "canEvolve": false
   },
   "Finneon": {
     "id": 456,
@@ -9807,7 +10383,8 @@ const POKEMON_DATA = {
     "passive": "Water Bubble",
     "hidden": "Water Veil",
     "evolution": "Finneon, Lumineon",
-    "img": "456"
+    "img": "456",
+    "canEvolve": true
   },
   "Lumineon": {
     "id": 457,
@@ -9824,7 +10401,8 @@ const POKEMON_DATA = {
     "passive": "Water Bubble",
     "hidden": "Water Veil",
     "evolution": "Finneon, Lumineon",
-    "img": "457"
+    "img": "457",
+    "canEvolve": false
   },
   "Mantyke": {
     "id": 458,
@@ -9841,7 +10419,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Water Veil",
     "evolution": "Mantine, Mantyke",
-    "img": "458"
+    "img": "458",
+    "canEvolve": true
   },
   "Snover": {
     "id": 459,
@@ -9858,7 +10437,8 @@ const POKEMON_DATA = {
     "passive": "Ice Body",
     "hidden": "Soundproof",
     "evolution": "Snover, Abomasnow, Mega Abomasnow",
-    "img": "459"
+    "img": "459",
+    "canEvolve": true
   },
   "Abomasnow": {
     "id": 460,
@@ -9875,7 +10455,8 @@ const POKEMON_DATA = {
     "passive": "Ice Body",
     "hidden": "Soundproof",
     "evolution": "Snover, Abomasnow, Mega Abomasnow",
-    "img": "460"
+    "img": "460",
+    "canEvolve": false
   },
   "Mega Abomasnow": {
     "id": 460,
@@ -9892,7 +10473,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "",
     "evolution": "Snover, Abomasnow, Mega Abomasnow",
-    "img": "460-mega"
+    "img": "460-mega",
+    "canEvolve": false
   },
   "Weavile": {
     "id": 461,
@@ -9909,7 +10491,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Pickpocket",
     "evolution": "Sneasel, Weavile",
-    "img": "461"
+    "img": "461",
+    "canEvolve": false
   },
   "Magnezone": {
     "id": 462,
@@ -9926,7 +10509,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "Analytic",
     "evolution": "Magnemite, Magneton, Magnezone",
-    "img": "462"
+    "img": "462",
+    "canEvolve": false
   },
   "Lickilicky": {
     "id": 463,
@@ -9943,7 +10527,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Cloud Nine",
     "evolution": "Lickitung, Lickilicky",
-    "img": "463"
+    "img": "463",
+    "canEvolve": false
   },
   "Rhyperior": {
     "id": 464,
@@ -9960,7 +10545,8 @@ const POKEMON_DATA = {
     "passive": "Filter",
     "hidden": "Reckless",
     "evolution": "Rhyhorn, Rhydon, Rhyperior",
-    "img": "464"
+    "img": "464",
+    "canEvolve": false
   },
   "Tangrowth": {
     "id": 465,
@@ -9977,7 +10563,8 @@ const POKEMON_DATA = {
     "passive": "Tangling Hair",
     "hidden": "Regenerator",
     "evolution": "Tangela, Tangrowth",
-    "img": "465"
+    "img": "465",
+    "canEvolve": false
   },
   "Electivire": {
     "id": 466,
@@ -9994,7 +10581,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Vital Spirit",
     "evolution": "Electabuzz, Elekid, Electivire",
-    "img": "466"
+    "img": "466",
+    "canEvolve": false
   },
   "Magmortar": {
     "id": 467,
@@ -10011,7 +10599,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Vital Spirit",
     "evolution": "Magmar, Magby, Magmortar",
-    "img": "467"
+    "img": "467",
+    "canEvolve": false
   },
   "Togekiss": {
     "id": 468,
@@ -10028,7 +10617,8 @@ const POKEMON_DATA = {
     "passive": "Pixilate",
     "hidden": "Super Luck",
     "evolution": "Togepi, Togetic, Togekiss",
-    "img": "468"
+    "img": "468",
+    "canEvolve": false
   },
   "Yanmega": {
     "id": 469,
@@ -10045,7 +10635,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Frisk",
     "evolution": "Yanma, Yanmega",
-    "img": "469"
+    "img": "469",
+    "canEvolve": false
   },
   "Leafeon": {
     "id": 470,
@@ -10062,7 +10653,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Chlorophyll",
     "evolution": "Eevee, Partner Eevee, Gigantamax Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon",
-    "img": "470"
+    "img": "470",
+    "canEvolve": false
   },
   "Glaceon": {
     "id": 471,
@@ -10079,7 +10671,8 @@ const POKEMON_DATA = {
     "passive": "Snow Warning",
     "hidden": "Ice Body",
     "evolution": "Eevee, Partner Eevee, Gigantamax Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon",
-    "img": "471"
+    "img": "471",
+    "canEvolve": false
   },
   "Gliscor": {
     "id": 472,
@@ -10096,7 +10689,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Poison Heal",
     "evolution": "Gligar, Gliscor",
-    "img": "472"
+    "img": "472",
+    "canEvolve": false
   },
   "Mamoswine": {
     "id": 473,
@@ -10113,7 +10707,8 @@ const POKEMON_DATA = {
     "passive": "Slush Rush",
     "hidden": "Thick Fat",
     "evolution": "Swinub, Piloswine, Mamoswine",
-    "img": "473"
+    "img": "473",
+    "canEvolve": false
   },
   "Porygon-Z": {
     "id": 474,
@@ -10130,7 +10725,8 @@ const POKEMON_DATA = {
     "passive": "Protean",
     "hidden": "Analytic",
     "evolution": "Porygon, Porygon2, Porygon-Z",
-    "img": "474"
+    "img": "474",
+    "canEvolve": false
   },
   "Gallade": {
     "id": 475,
@@ -10147,7 +10743,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "Justified",
     "evolution": "Ralts, Kirlia, Gardevoir, Mega Gardevoir, Gallade, Mega Gallade",
-    "img": "475"
+    "img": "475",
+    "canEvolve": false
   },
   "Mega Gallade": {
     "id": 475,
@@ -10164,7 +10761,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "",
     "evolution": "Ralts, Kirlia, Gardevoir, Mega Gardevoir, Gallade, Mega Gallade",
-    "img": "475-mega"
+    "img": "475-mega",
+    "canEvolve": false
   },
   "Probopass": {
     "id": 476,
@@ -10181,7 +10779,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "Sand Force",
     "evolution": "Nosepass, Probopass",
-    "img": "476"
+    "img": "476",
+    "canEvolve": false
   },
   "Dusknoir": {
     "id": 477,
@@ -10198,7 +10797,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "Frisk",
     "evolution": "Duskull, Dusclops, Dusknoir",
-    "img": "477"
+    "img": "477",
+    "canEvolve": false
   },
   "Froslass": {
     "id": 478,
@@ -10215,7 +10815,8 @@ const POKEMON_DATA = {
     "passive": "Dazzling",
     "hidden": "Cursed Body",
     "evolution": "Snorunt, Glalie, Mega Glalie, Froslass, Mega Froslass",
-    "img": "478"
+    "img": "478",
+    "canEvolve": false
   },
   "Mega Froslass": {
     "id": 478,
@@ -10232,7 +10833,8 @@ const POKEMON_DATA = {
     "passive": "Queenly Majesty",
     "hidden": "",
     "evolution": "Snorunt, Glalie, Mega Glalie, Froslass, Mega Froslass",
-    "img": "478-mega"
+    "img": "478-mega",
+    "canEvolve": false
   },
   "Rotom": {
     "id": 479,
@@ -10249,7 +10851,8 @@ const POKEMON_DATA = {
     "passive": "Hadron Engine",
     "hidden": "",
     "evolution": "Rotom, Heat Rotom, Wash Rotom, Frost Rotom, Fan Rotom, Mow Rotom",
-    "img": "479"
+    "img": "479",
+    "canEvolve": false
   },
   "Heat Rotom": {
     "id": 479,
@@ -10266,7 +10869,8 @@ const POKEMON_DATA = {
     "passive": "Hadron Engine",
     "hidden": "",
     "evolution": "Rotom, Heat Rotom, Wash Rotom, Frost Rotom, Fan Rotom, Mow Rotom",
-    "img": "479-heat"
+    "img": "479-heat",
+    "canEvolve": false
   },
   "Wash Rotom": {
     "id": 479,
@@ -10283,7 +10887,8 @@ const POKEMON_DATA = {
     "passive": "Hadron Engine",
     "hidden": "",
     "evolution": "Rotom, Heat Rotom, Wash Rotom, Frost Rotom, Fan Rotom, Mow Rotom",
-    "img": "479-wash"
+    "img": "479-wash",
+    "canEvolve": false
   },
   "Frost Rotom": {
     "id": 479,
@@ -10300,7 +10905,8 @@ const POKEMON_DATA = {
     "passive": "Hadron Engine",
     "hidden": "",
     "evolution": "Rotom, Heat Rotom, Wash Rotom, Frost Rotom, Fan Rotom, Mow Rotom",
-    "img": "479-frost"
+    "img": "479-frost",
+    "canEvolve": false
   },
   "Fan Rotom": {
     "id": 479,
@@ -10317,7 +10923,8 @@ const POKEMON_DATA = {
     "passive": "Hadron Engine",
     "hidden": "",
     "evolution": "Rotom, Heat Rotom, Wash Rotom, Frost Rotom, Fan Rotom, Mow Rotom",
-    "img": "479-fan"
+    "img": "479-fan",
+    "canEvolve": false
   },
   "Mow Rotom": {
     "id": 479,
@@ -10334,7 +10941,8 @@ const POKEMON_DATA = {
     "passive": "Hadron Engine",
     "hidden": "",
     "evolution": "Rotom, Heat Rotom, Wash Rotom, Frost Rotom, Fan Rotom, Mow Rotom",
-    "img": "479-mow"
+    "img": "479-mow",
+    "canEvolve": false
   },
   "Uxie": {
     "id": 480,
@@ -10351,7 +10959,8 @@ const POKEMON_DATA = {
     "passive": "Aura Guard",
     "hidden": "",
     "evolution": "Uxie",
-    "img": "480"
+    "img": "480",
+    "canEvolve": false
   },
   "Mesprit": {
     "id": 481,
@@ -10368,7 +10977,8 @@ const POKEMON_DATA = {
     "passive": "Moody",
     "hidden": "",
     "evolution": "Mesprit",
-    "img": "481"
+    "img": "481",
+    "canEvolve": false
   },
   "Azelf": {
     "id": 482,
@@ -10385,7 +10995,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "",
     "evolution": "Azelf",
-    "img": "482"
+    "img": "482",
+    "canEvolve": false
   },
   "Dialga": {
     "id": 483,
@@ -10402,7 +11013,8 @@ const POKEMON_DATA = {
     "passive": "Berserk",
     "hidden": "Telepathy",
     "evolution": "Dialga, Origin Dialga",
-    "img": "483"
+    "img": "483",
+    "canEvolve": false
   },
   "Origin Dialga": {
     "id": 483,
@@ -10419,7 +11031,8 @@ const POKEMON_DATA = {
     "passive": "Berserk",
     "hidden": "Telepathy",
     "evolution": "Dialga, Origin Dialga",
-    "img": "483-origin"
+    "img": "483-origin",
+    "canEvolve": false
   },
   "Palkia": {
     "id": 484,
@@ -10436,7 +11049,8 @@ const POKEMON_DATA = {
     "passive": "Berserk",
     "hidden": "Telepathy",
     "evolution": "Palkia, Origin Palkia",
-    "img": "484"
+    "img": "484",
+    "canEvolve": false
   },
   "Origin Palkia": {
     "id": 484,
@@ -10453,7 +11067,8 @@ const POKEMON_DATA = {
     "passive": "Berserk",
     "hidden": "Telepathy",
     "evolution": "Palkia, Origin Palkia",
-    "img": "484-origin"
+    "img": "484-origin",
+    "canEvolve": false
   },
   "Heatran": {
     "id": 485,
@@ -10470,7 +11085,8 @@ const POKEMON_DATA = {
     "passive": "Filter",
     "hidden": "Flame Body",
     "evolution": "Heatran, Mega Heatran",
-    "img": "485"
+    "img": "485",
+    "canEvolve": false
   },
   "Mega Heatran": {
     "id": 485,
@@ -10487,7 +11103,8 @@ const POKEMON_DATA = {
     "passive": "Filter",
     "hidden": "",
     "evolution": "Heatran, Mega Heatran",
-    "img": "485-mega"
+    "img": "485-mega",
+    "canEvolve": false
   },
   "Regigigas": {
     "id": 486,
@@ -10504,7 +11121,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Normalize",
     "evolution": "Regigigas",
-    "img": "486"
+    "img": "486",
+    "canEvolve": false
   },
   "Altered Giratina": {
     "id": 487,
@@ -10521,7 +11139,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "Telepathy",
     "evolution": "Altered Giratina, Origin Giratina",
-    "img": "487-altered"
+    "img": "487-altered",
+    "canEvolve": false
   },
   "Origin Giratina": {
     "id": 487,
@@ -10538,7 +11157,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "",
     "evolution": "Altered Giratina, Origin Giratina",
-    "img": "487-origin"
+    "img": "487-origin",
+    "canEvolve": false
   },
   "Cresselia": {
     "id": 488,
@@ -10555,7 +11175,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "",
     "evolution": "Cresselia",
-    "img": "488"
+    "img": "488",
+    "canEvolve": false
   },
   "Phione": {
     "id": 489,
@@ -10572,7 +11193,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "",
     "evolution": "Phione",
-    "img": "489"
+    "img": "489",
+    "canEvolve": false
   },
   "Manaphy": {
     "id": 490,
@@ -10589,7 +11211,8 @@ const POKEMON_DATA = {
     "passive": "Primordial Sea",
     "hidden": "",
     "evolution": "Manaphy",
-    "img": "490"
+    "img": "490",
+    "canEvolve": false
   },
   "Darkrai": {
     "id": 491,
@@ -10606,7 +11229,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "Darkrai, Mega Darkrai",
-    "img": "491"
+    "img": "491",
+    "canEvolve": false
   },
   "Mega Darkrai": {
     "id": 491,
@@ -10623,7 +11247,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "Darkrai, Mega Darkrai",
-    "img": "491-mega"
+    "img": "491-mega",
+    "canEvolve": false
   },
   "Land Shaymin": {
     "id": 492,
@@ -10640,7 +11265,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "",
     "evolution": "Land Shaymin, Sky Shaymin",
-    "img": "492-land"
+    "img": "492-land",
+    "canEvolve": false
   },
   "Sky Shaymin": {
     "id": 492,
@@ -10657,7 +11283,8 @@ const POKEMON_DATA = {
     "passive": "Delta Stream",
     "hidden": "",
     "evolution": "Land Shaymin, Sky Shaymin",
-    "img": "492-sky"
+    "img": "492-sky",
+    "canEvolve": false
   },
   "Normal Arceus": {
     "id": 493,
@@ -10674,7 +11301,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-normal"
+    "img": "493-normal",
+    "canEvolve": false
   },
   "Fighting Arceus": {
     "id": 493,
@@ -10691,7 +11319,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-fighting"
+    "img": "493-fighting",
+    "canEvolve": false
   },
   "Flying Arceus": {
     "id": 493,
@@ -10708,7 +11337,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-flying"
+    "img": "493-flying",
+    "canEvolve": false
   },
   "Poison Arceus": {
     "id": 493,
@@ -10725,7 +11355,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-poison"
+    "img": "493-poison",
+    "canEvolve": false
   },
   "Ground Arceus": {
     "id": 493,
@@ -10742,7 +11373,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-ground"
+    "img": "493-ground",
+    "canEvolve": false
   },
   "Rock Arceus": {
     "id": 493,
@@ -10759,7 +11391,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-rock"
+    "img": "493-rock",
+    "canEvolve": false
   },
   "Bug Arceus": {
     "id": 493,
@@ -10776,7 +11409,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-bug"
+    "img": "493-bug",
+    "canEvolve": false
   },
   "Ghost Arceus": {
     "id": 493,
@@ -10793,7 +11427,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-ghost"
+    "img": "493-ghost",
+    "canEvolve": false
   },
   "Steel Arceus": {
     "id": 493,
@@ -10810,7 +11445,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-steel"
+    "img": "493-steel",
+    "canEvolve": false
   },
   "Fire Arceus": {
     "id": 493,
@@ -10827,7 +11463,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-fire"
+    "img": "493-fire",
+    "canEvolve": false
   },
   "Water Arceus": {
     "id": 493,
@@ -10844,7 +11481,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-water"
+    "img": "493-water",
+    "canEvolve": false
   },
   "Grass Arceus": {
     "id": 493,
@@ -10861,7 +11499,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-grass"
+    "img": "493-grass",
+    "canEvolve": false
   },
   "Electric Arceus": {
     "id": 493,
@@ -10878,7 +11517,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-electric"
+    "img": "493-electric",
+    "canEvolve": false
   },
   "Psychic Arceus": {
     "id": 493,
@@ -10895,7 +11535,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-psychic"
+    "img": "493-psychic",
+    "canEvolve": false
   },
   "Ice Arceus": {
     "id": 493,
@@ -10912,7 +11553,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-ice"
+    "img": "493-ice",
+    "canEvolve": false
   },
   "Dragon Arceus": {
     "id": 493,
@@ -10929,7 +11571,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-dragon"
+    "img": "493-dragon",
+    "canEvolve": false
   },
   "Dark Arceus": {
     "id": 493,
@@ -10946,7 +11589,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-dark"
+    "img": "493-dark",
+    "canEvolve": false
   },
   "Fairy Arceus": {
     "id": 493,
@@ -10963,7 +11607,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Normal Arceus, Fighting Arceus, Flying Arceus, Poison Arceus, Ground Arceus, Rock Arceus, Bug Arceus, Ghost Arceus, Steel Arceus, Fire Arceus, Water Arceus, Grass Arceus, Electric Arceus, Psychic Arceus, Ice Arceus, Dragon Arceus, Dark Arceus, Fairy Arceus",
-    "img": "493-fairy"
+    "img": "493-fairy",
+    "canEvolve": false
   },
   "Victini": {
     "id": 494,
@@ -10980,7 +11625,8 @@ const POKEMON_DATA = {
     "passive": "Serene Grace",
     "hidden": "",
     "evolution": "Victini",
-    "img": "494"
+    "img": "494",
+    "canEvolve": false
   },
   "Snivy": {
     "id": 495,
@@ -10997,7 +11643,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Contrary",
     "evolution": "Snivy, Servine, Serperior",
-    "img": "495"
+    "img": "495",
+    "canEvolve": true
   },
   "Servine": {
     "id": 496,
@@ -11014,7 +11661,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Contrary",
     "evolution": "Snivy, Servine, Serperior",
-    "img": "496"
+    "img": "496",
+    "canEvolve": true
   },
   "Serperior": {
     "id": 497,
@@ -11031,7 +11679,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Contrary",
     "evolution": "Snivy, Servine, Serperior",
-    "img": "497"
+    "img": "497",
+    "canEvolve": false
   },
   "Tepig": {
     "id": 498,
@@ -11048,7 +11697,8 @@ const POKEMON_DATA = {
     "passive": "Gluttony",
     "hidden": "Thick Fat",
     "evolution": "Tepig, Pignite, Emboar, Mega Emboar",
-    "img": "498"
+    "img": "498",
+    "canEvolve": true
   },
   "Pignite": {
     "id": 499,
@@ -11065,7 +11715,8 @@ const POKEMON_DATA = {
     "passive": "Rock Head",
     "hidden": "Thick Fat",
     "evolution": "Tepig, Pignite, Emboar, Mega Emboar",
-    "img": "499"
+    "img": "499",
+    "canEvolve": true
   },
   "Emboar": {
     "id": 500,
@@ -11082,7 +11733,8 @@ const POKEMON_DATA = {
     "passive": "Rock Head",
     "hidden": "Reckless",
     "evolution": "Tepig, Pignite, Emboar, Mega Emboar",
-    "img": "500"
+    "img": "500",
+    "canEvolve": false
   },
   "Mega Emboar": {
     "id": 500,
@@ -11099,7 +11751,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "",
     "evolution": "Tepig, Pignite, Emboar, Mega Emboar",
-    "img": "500-mega"
+    "img": "500-mega",
+    "canEvolve": false
   },
   "Oshawott": {
     "id": 501,
@@ -11116,7 +11769,8 @@ const POKEMON_DATA = {
     "passive": "Mold Breaker",
     "hidden": "Shell Armor",
     "evolution": "Oshawott, Dewott, Samurott, Hisui Samurott",
-    "img": "501"
+    "img": "501",
+    "canEvolve": true
   },
   "Dewott": {
     "id": 502,
@@ -11133,7 +11787,8 @@ const POKEMON_DATA = {
     "passive": "Mold Breaker",
     "hidden": "Shell Armor",
     "evolution": "Oshawott, Dewott, Samurott, Hisui Samurott",
-    "img": "502"
+    "img": "502",
+    "canEvolve": true
   },
   "Samurott": {
     "id": 503,
@@ -11150,7 +11805,8 @@ const POKEMON_DATA = {
     "passive": "Lightning Rod",
     "hidden": "Shell Armor",
     "evolution": "Oshawott, Dewott, Samurott, Hisui Samurott",
-    "img": "503"
+    "img": "503",
+    "canEvolve": false
   },
   "Patrat": {
     "id": 504,
@@ -11167,7 +11823,8 @@ const POKEMON_DATA = {
     "passive": "No Guard",
     "hidden": "Analytic",
     "evolution": "Patrat, Watchog",
-    "img": "504"
+    "img": "504",
+    "canEvolve": true
   },
   "Watchog": {
     "id": 505,
@@ -11184,7 +11841,8 @@ const POKEMON_DATA = {
     "passive": "No Guard",
     "hidden": "Analytic",
     "evolution": "Patrat, Watchog",
-    "img": "505"
+    "img": "505",
+    "canEvolve": false
   },
   "Lillipup": {
     "id": 506,
@@ -11201,7 +11859,8 @@ const POKEMON_DATA = {
     "passive": "Ball Fetch",
     "hidden": "Run Away",
     "evolution": "Lillipup, Herdier, Stoutland",
-    "img": "506"
+    "img": "506",
+    "canEvolve": true
   },
   "Herdier": {
     "id": 507,
@@ -11218,7 +11877,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Scrappy",
     "evolution": "Lillipup, Herdier, Stoutland",
-    "img": "507"
+    "img": "507",
+    "canEvolve": true
   },
   "Stoutland": {
     "id": 508,
@@ -11235,7 +11895,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Scrappy",
     "evolution": "Lillipup, Herdier, Stoutland",
-    "img": "508"
+    "img": "508",
+    "canEvolve": false
   },
   "Purrloin": {
     "id": 509,
@@ -11252,7 +11913,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Prankster",
     "evolution": "Purrloin, Liepard",
-    "img": "509"
+    "img": "509",
+    "canEvolve": true
   },
   "Liepard": {
     "id": 510,
@@ -11269,7 +11931,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Prankster",
     "evolution": "Purrloin, Liepard",
-    "img": "510"
+    "img": "510",
+    "canEvolve": false
   },
   "Pansage": {
     "id": 511,
@@ -11286,7 +11949,8 @@ const POKEMON_DATA = {
     "passive": "Well-Baked Body",
     "hidden": "Overgrow",
     "evolution": "Pansage, Simisage",
-    "img": "511"
+    "img": "511",
+    "canEvolve": true
   },
   "Simisage": {
     "id": 512,
@@ -11303,7 +11967,8 @@ const POKEMON_DATA = {
     "passive": "Well-Baked Body",
     "hidden": "Overgrow",
     "evolution": "Pansage, Simisage",
-    "img": "512"
+    "img": "512",
+    "canEvolve": false
   },
   "Pansear": {
     "id": 513,
@@ -11320,7 +11985,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Blaze",
     "evolution": "Pansear, Simisear",
-    "img": "513"
+    "img": "513",
+    "canEvolve": true
   },
   "Simisear": {
     "id": 514,
@@ -11337,7 +12003,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Blaze",
     "evolution": "Pansear, Simisear",
-    "img": "514"
+    "img": "514",
+    "canEvolve": false
   },
   "Panpour": {
     "id": 515,
@@ -11354,7 +12021,8 @@ const POKEMON_DATA = {
     "passive": "Sap Sipper",
     "hidden": "Torrent",
     "evolution": "Panpour, Simipour",
-    "img": "515"
+    "img": "515",
+    "canEvolve": true
   },
   "Simipour": {
     "id": 516,
@@ -11371,7 +12039,8 @@ const POKEMON_DATA = {
     "passive": "Sap Sipper",
     "hidden": "Torrent",
     "evolution": "Panpour, Simipour",
-    "img": "516"
+    "img": "516",
+    "canEvolve": false
   },
   "Munna": {
     "id": 517,
@@ -11388,7 +12057,8 @@ const POKEMON_DATA = {
     "passive": "Neutralizing Gas",
     "hidden": "Telepathy",
     "evolution": "Munna, Musharna",
-    "img": "517"
+    "img": "517",
+    "canEvolve": true
   },
   "Musharna": {
     "id": 518,
@@ -11405,7 +12075,8 @@ const POKEMON_DATA = {
     "passive": "Neutralizing Gas",
     "hidden": "Telepathy",
     "evolution": "Munna, Musharna",
-    "img": "518"
+    "img": "518",
+    "canEvolve": false
   },
   "Pidove": {
     "id": 519,
@@ -11422,7 +12093,8 @@ const POKEMON_DATA = {
     "passive": "Sniper",
     "hidden": "Rivalry",
     "evolution": "Pidove, Tranquill, Unfezant",
-    "img": "519"
+    "img": "519",
+    "canEvolve": true
   },
   "Tranquill": {
     "id": 520,
@@ -11439,7 +12111,8 @@ const POKEMON_DATA = {
     "passive": "Sniper",
     "hidden": "Rivalry",
     "evolution": "Pidove, Tranquill, Unfezant",
-    "img": "520"
+    "img": "520",
+    "canEvolve": true
   },
   "Unfezant": {
     "id": 521,
@@ -11456,7 +12129,8 @@ const POKEMON_DATA = {
     "passive": "Sniper",
     "hidden": "Rivalry",
     "evolution": "Pidove, Tranquill, Unfezant",
-    "img": "521"
+    "img": "521",
+    "canEvolve": false
   },
   "Blitzle": {
     "id": 522,
@@ -11473,7 +12147,8 @@ const POKEMON_DATA = {
     "passive": "Electric Surge",
     "hidden": "Sap Sipper",
     "evolution": "Blitzle, Zebstrika",
-    "img": "522"
+    "img": "522",
+    "canEvolve": true
   },
   "Zebstrika": {
     "id": 523,
@@ -11490,7 +12165,8 @@ const POKEMON_DATA = {
     "passive": "Electric Surge",
     "hidden": "Sap Sipper",
     "evolution": "Blitzle, Zebstrika",
-    "img": "523"
+    "img": "523",
+    "canEvolve": false
   },
   "Roggenrola": {
     "id": 524,
@@ -11507,7 +12183,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Sand Force",
     "evolution": "Roggenrola, Boldore, Gigalith",
-    "img": "524"
+    "img": "524",
+    "canEvolve": true
   },
   "Boldore": {
     "id": 525,
@@ -11524,7 +12201,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Sand Force",
     "evolution": "Roggenrola, Boldore, Gigalith",
-    "img": "525"
+    "img": "525",
+    "canEvolve": true
   },
   "Gigalith": {
     "id": 526,
@@ -11541,7 +12219,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Sand Force",
     "evolution": "Roggenrola, Boldore, Gigalith",
-    "img": "526"
+    "img": "526",
+    "canEvolve": false
   },
   "Woobat": {
     "id": 527,
@@ -11558,7 +12237,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "Simple",
     "evolution": "Woobat, Swoobat",
-    "img": "527"
+    "img": "527",
+    "canEvolve": true
   },
   "Swoobat": {
     "id": 528,
@@ -11575,7 +12255,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "Simple",
     "evolution": "Woobat, Swoobat",
-    "img": "528"
+    "img": "528",
+    "canEvolve": false
   },
   "Drilbur": {
     "id": 529,
@@ -11592,7 +12273,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Mold Breaker",
     "evolution": "Drilbur, Excadrill, Mega Excadrill",
-    "img": "529"
+    "img": "529",
+    "canEvolve": true
   },
   "Excadrill": {
     "id": 530,
@@ -11609,7 +12291,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Mold Breaker",
     "evolution": "Drilbur, Excadrill, Mega Excadrill",
-    "img": "530"
+    "img": "530",
+    "canEvolve": false
   },
   "Mega Excadrill": {
     "id": 530,
@@ -11626,7 +12309,8 @@ const POKEMON_DATA = {
     "passive": "Mold Breaker",
     "hidden": "",
     "evolution": "Drilbur, Excadrill, Mega Excadrill",
-    "img": "530-mega"
+    "img": "530-mega",
+    "canEvolve": false
   },
   "Audino": {
     "id": 531,
@@ -11643,7 +12327,8 @@ const POKEMON_DATA = {
     "passive": "Friend Guard",
     "hidden": "Klutz",
     "evolution": "Audino, Mega Audino",
-    "img": "531"
+    "img": "531",
+    "canEvolve": false
   },
   "Mega Audino": {
     "id": 531,
@@ -11660,7 +12345,8 @@ const POKEMON_DATA = {
     "passive": "Fairy Aura",
     "hidden": "",
     "evolution": "Audino, Mega Audino",
-    "img": "531-mega"
+    "img": "531-mega",
+    "canEvolve": false
   },
   "Timburr": {
     "id": 532,
@@ -11677,7 +12363,8 @@ const POKEMON_DATA = {
     "passive": "Rocky Payload",
     "hidden": "Iron Fist",
     "evolution": "Timburr, Gurdurr, Conkeldurr",
-    "img": "532"
+    "img": "532",
+    "canEvolve": true
   },
   "Gurdurr": {
     "id": 533,
@@ -11694,7 +12381,8 @@ const POKEMON_DATA = {
     "passive": "Rocky Payload",
     "hidden": "Iron Fist",
     "evolution": "Timburr, Gurdurr, Conkeldurr",
-    "img": "533"
+    "img": "533",
+    "canEvolve": true
   },
   "Conkeldurr": {
     "id": 534,
@@ -11711,7 +12399,8 @@ const POKEMON_DATA = {
     "passive": "Rocky Payload",
     "hidden": "Iron Fist",
     "evolution": "Timburr, Gurdurr, Conkeldurr",
-    "img": "534"
+    "img": "534",
+    "canEvolve": false
   },
   "Tympole": {
     "id": 535,
@@ -11728,7 +12417,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Water Absorb",
     "evolution": "Tympole, Palpitoad, Seismitoad",
-    "img": "535"
+    "img": "535",
+    "canEvolve": true
   },
   "Palpitoad": {
     "id": 536,
@@ -11745,7 +12435,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Water Absorb",
     "evolution": "Tympole, Palpitoad, Seismitoad",
-    "img": "536"
+    "img": "536",
+    "canEvolve": true
   },
   "Seismitoad": {
     "id": 537,
@@ -11762,7 +12453,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Water Absorb",
     "evolution": "Tympole, Palpitoad, Seismitoad",
-    "img": "537"
+    "img": "537",
+    "canEvolve": false
   },
   "Throh": {
     "id": 538,
@@ -11779,7 +12471,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "Mold Breaker",
     "evolution": "Throh",
-    "img": "538"
+    "img": "538",
+    "canEvolve": false
   },
   "Sawk": {
     "id": 539,
@@ -11796,7 +12489,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Mold Breaker",
     "evolution": "Sawk",
-    "img": "539"
+    "img": "539",
+    "canEvolve": false
   },
   "Sewaddle": {
     "id": 540,
@@ -11813,7 +12507,8 @@ const POKEMON_DATA = {
     "passive": "Shield Dust",
     "hidden": "Overcoat",
     "evolution": "Sewaddle, Swadloon, Leavanny",
-    "img": "540"
+    "img": "540",
+    "canEvolve": true
   },
   "Swadloon": {
     "id": 541,
@@ -11830,7 +12525,8 @@ const POKEMON_DATA = {
     "passive": "Shield Dust",
     "hidden": "Overcoat",
     "evolution": "Sewaddle, Swadloon, Leavanny",
-    "img": "541"
+    "img": "541",
+    "canEvolve": true
   },
   "Leavanny": {
     "id": 542,
@@ -11847,7 +12543,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "Overcoat",
     "evolution": "Sewaddle, Swadloon, Leavanny",
-    "img": "542"
+    "img": "542",
+    "canEvolve": false
   },
   "Venipede": {
     "id": 543,
@@ -11864,7 +12561,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "Speed Boost",
     "evolution": "Venipede, Whirlipede, Scolipede, Mega Scolipede",
-    "img": "543"
+    "img": "543",
+    "canEvolve": true
   },
   "Whirlipede": {
     "id": 544,
@@ -11881,7 +12579,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "Speed Boost",
     "evolution": "Venipede, Whirlipede, Scolipede, Mega Scolipede",
-    "img": "544"
+    "img": "544",
+    "canEvolve": true
   },
   "Scolipede": {
     "id": 545,
@@ -11898,7 +12597,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "Speed Boost",
     "evolution": "Venipede, Whirlipede, Scolipede, Mega Scolipede",
-    "img": "545"
+    "img": "545",
+    "canEvolve": false
   },
   "Mega Scolipede": {
     "id": 545,
@@ -11915,7 +12615,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "",
     "evolution": "Venipede, Whirlipede, Scolipede, Mega Scolipede",
-    "img": "545-mega"
+    "img": "545-mega",
+    "canEvolve": false
   },
   "Cottonee": {
     "id": 546,
@@ -11932,7 +12633,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "Chlorophyll",
     "evolution": "Cottonee, Whimsicott",
-    "img": "546"
+    "img": "546",
+    "canEvolve": true
   },
   "Whimsicott": {
     "id": 547,
@@ -11949,7 +12651,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "Chlorophyll",
     "evolution": "Cottonee, Whimsicott",
-    "img": "547"
+    "img": "547",
+    "canEvolve": false
   },
   "Petilil": {
     "id": 548,
@@ -11966,7 +12669,8 @@ const POKEMON_DATA = {
     "passive": "Flower Veil",
     "hidden": "Leaf Guard",
     "evolution": "Petilil, Lilligant, Hisui Lilligant",
-    "img": "548"
+    "img": "548",
+    "canEvolve": true
   },
   "Lilligant": {
     "id": 549,
@@ -11983,7 +12687,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Leaf Guard",
     "evolution": "Petilil, Lilligant, Hisui Lilligant",
-    "img": "549"
+    "img": "549",
+    "canEvolve": false
   },
   "Red-Striped Basculin": {
     "id": 550,
@@ -12000,7 +12705,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Mold Breaker",
     "evolution": "Red-Striped Basculin, Blue-Striped Basculin",
-    "img": "550-red-striped"
+    "img": "550-red-striped",
+    "canEvolve": false
   },
   "Blue-Striped Basculin": {
     "id": 550,
@@ -12017,7 +12723,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Mold Breaker",
     "evolution": "Red-Striped Basculin, Blue-Striped Basculin",
-    "img": "550-blue-striped"
+    "img": "550-blue-striped",
+    "canEvolve": false
   },
   "Sandile": {
     "id": 551,
@@ -12034,7 +12741,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Anger Point",
     "evolution": "Sandile, Krokorok, Krookodile",
-    "img": "551"
+    "img": "551",
+    "canEvolve": true
   },
   "Krokorok": {
     "id": 552,
@@ -12051,7 +12759,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Anger Point",
     "evolution": "Sandile, Krokorok, Krookodile",
-    "img": "552"
+    "img": "552",
+    "canEvolve": true
   },
   "Krookodile": {
     "id": 553,
@@ -12068,7 +12777,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Anger Point",
     "evolution": "Sandile, Krokorok, Krookodile",
-    "img": "553"
+    "img": "553",
+    "canEvolve": false
   },
   "Darumaka": {
     "id": 554,
@@ -12085,7 +12795,8 @@ const POKEMON_DATA = {
     "passive": "Gorilla Tactics",
     "hidden": "Inner Focus",
     "evolution": "Darumaka, Darmanitan, Zen Darmanitan",
-    "img": "554"
+    "img": "554",
+    "canEvolve": true
   },
   "Darmanitan": {
     "id": 555,
@@ -12102,7 +12813,8 @@ const POKEMON_DATA = {
     "passive": "Gorilla Tactics",
     "hidden": "Zen Mode",
     "evolution": "Darumaka, Darmanitan, Zen Darmanitan",
-    "img": "555"
+    "img": "555",
+    "canEvolve": false
   },
   "Zen Darmanitan": {
     "id": 555,
@@ -12119,7 +12831,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "Zen Mode",
     "evolution": "Darumaka, Darmanitan, Zen Darmanitan",
-    "img": "555-zen"
+    "img": "555-zen",
+    "canEvolve": false
   },
   "Maractus": {
     "id": 556,
@@ -12136,7 +12849,8 @@ const POKEMON_DATA = {
     "passive": "Well-Baked Body",
     "hidden": "Storm Drain",
     "evolution": "Maractus",
-    "img": "556"
+    "img": "556",
+    "canEvolve": false
   },
   "Dwebble": {
     "id": 557,
@@ -12153,7 +12867,8 @@ const POKEMON_DATA = {
     "passive": "Rocky Payload",
     "hidden": "Weak Armor",
     "evolution": "Dwebble, Crustle",
-    "img": "557"
+    "img": "557",
+    "canEvolve": true
   },
   "Crustle": {
     "id": 558,
@@ -12170,7 +12885,8 @@ const POKEMON_DATA = {
     "passive": "Rocky Payload",
     "hidden": "Weak Armor",
     "evolution": "Dwebble, Crustle",
-    "img": "558"
+    "img": "558",
+    "canEvolve": false
   },
   "Scraggy": {
     "id": 559,
@@ -12187,7 +12903,8 @@ const POKEMON_DATA = {
     "passive": "Unburden",
     "hidden": "Intimidate",
     "evolution": "Scraggy, Scrafty, Mega Scrafty",
-    "img": "559"
+    "img": "559",
+    "canEvolve": true
   },
   "Scrafty": {
     "id": 560,
@@ -12204,7 +12921,8 @@ const POKEMON_DATA = {
     "passive": "Unburden",
     "hidden": "Intimidate",
     "evolution": "Scraggy, Scrafty, Mega Scrafty",
-    "img": "560"
+    "img": "560",
+    "canEvolve": false
   },
   "Mega Scrafty": {
     "id": 560,
@@ -12221,7 +12939,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "",
     "evolution": "Scraggy, Scrafty, Mega Scrafty",
-    "img": "560-mega"
+    "img": "560-mega",
+    "canEvolve": false
   },
   "Sigilyph": {
     "id": 561,
@@ -12238,7 +12957,8 @@ const POKEMON_DATA = {
     "passive": "Flare Boost",
     "hidden": "Tinted Lens",
     "evolution": "Sigilyph",
-    "img": "561"
+    "img": "561",
+    "canEvolve": false
   },
   "Yamask": {
     "id": 562,
@@ -12255,7 +12975,8 @@ const POKEMON_DATA = {
     "passive": "Purifying Salt",
     "hidden": "",
     "evolution": "Yamask, Cofagrigus",
-    "img": "562"
+    "img": "562",
+    "canEvolve": true
   },
   "Cofagrigus": {
     "id": 563,
@@ -12272,7 +12993,8 @@ const POKEMON_DATA = {
     "passive": "Purifying Salt",
     "hidden": "",
     "evolution": "Yamask, Cofagrigus",
-    "img": "563"
+    "img": "563",
+    "canEvolve": false
   },
   "Tirtouga": {
     "id": 564,
@@ -12289,7 +13011,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Swift Swim",
     "evolution": "Tirtouga, Carracosta",
-    "img": "564"
+    "img": "564",
+    "canEvolve": true
   },
   "Carracosta": {
     "id": 565,
@@ -12306,7 +13029,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Swift Swim",
     "evolution": "Tirtouga, Carracosta",
-    "img": "565"
+    "img": "565",
+    "canEvolve": false
   },
   "Archen": {
     "id": 566,
@@ -12323,7 +13047,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Wimp Out",
     "evolution": "Archen, Archeops",
-    "img": "566"
+    "img": "566",
+    "canEvolve": true
   },
   "Archeops": {
     "id": 567,
@@ -12340,7 +13065,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Emergency Exit",
     "evolution": "Archen, Archeops",
-    "img": "567"
+    "img": "567",
+    "canEvolve": false
   },
   "Trubbish": {
     "id": 568,
@@ -12357,7 +13083,8 @@ const POKEMON_DATA = {
     "passive": "Neutralizing Gas",
     "hidden": "Aftermath",
     "evolution": "Trubbish, Garbodor, Gigantamax Garbodor",
-    "img": "568"
+    "img": "568",
+    "canEvolve": true
   },
   "Garbodor": {
     "id": 569,
@@ -12374,7 +13101,8 @@ const POKEMON_DATA = {
     "passive": "Neutralizing Gas",
     "hidden": "Aftermath",
     "evolution": "Trubbish, Garbodor, Gigantamax Garbodor",
-    "img": "569"
+    "img": "569",
+    "canEvolve": false
   },
   "Gigantamax Garbodor": {
     "id": 569,
@@ -12391,7 +13119,8 @@ const POKEMON_DATA = {
     "passive": "Neutralizing Gas",
     "hidden": "",
     "evolution": "Trubbish, Garbodor, Gigantamax Garbodor",
-    "img": "569-gigantamax"
+    "img": "569-gigantamax",
+    "canEvolve": false
   },
   "Zorua": {
     "id": 570,
@@ -12408,7 +13137,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Zorua, Zoroark",
-    "img": "570"
+    "img": "570",
+    "canEvolve": true
   },
   "Zoroark": {
     "id": 571,
@@ -12425,7 +13155,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Zorua, Zoroark",
-    "img": "571"
+    "img": "571",
+    "canEvolve": false
   },
   "Minccino": {
     "id": 572,
@@ -12442,7 +13173,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Skill Link",
     "evolution": "Minccino, Cinccino",
-    "img": "572"
+    "img": "572",
+    "canEvolve": true
   },
   "Cinccino": {
     "id": 573,
@@ -12459,7 +13191,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Skill Link",
     "evolution": "Minccino, Cinccino",
-    "img": "573"
+    "img": "573",
+    "canEvolve": false
   },
   "Gothita": {
     "id": 574,
@@ -12476,7 +13209,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "Shadow Tag",
     "evolution": "Gothita, Gothorita, Gothitelle",
-    "img": "574"
+    "img": "574",
+    "canEvolve": true
   },
   "Gothorita": {
     "id": 575,
@@ -12493,7 +13227,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "Shadow Tag",
     "evolution": "Gothita, Gothorita, Gothitelle",
-    "img": "575"
+    "img": "575",
+    "canEvolve": true
   },
   "Gothitelle": {
     "id": 576,
@@ -12510,7 +13245,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "Shadow Tag",
     "evolution": "Gothita, Gothorita, Gothitelle",
-    "img": "576"
+    "img": "576",
+    "canEvolve": false
   },
   "Solosis": {
     "id": 577,
@@ -12527,7 +13263,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "Regenerator",
     "evolution": "Solosis, Duosion, Reuniclus",
-    "img": "577"
+    "img": "577",
+    "canEvolve": true
   },
   "Duosion": {
     "id": 578,
@@ -12544,7 +13281,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "Regenerator",
     "evolution": "Solosis, Duosion, Reuniclus",
-    "img": "578"
+    "img": "578",
+    "canEvolve": true
   },
   "Reuniclus": {
     "id": 579,
@@ -12561,7 +13299,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "Regenerator",
     "evolution": "Solosis, Duosion, Reuniclus",
-    "img": "579"
+    "img": "579",
+    "canEvolve": false
   },
   "Ducklett": {
     "id": 580,
@@ -12578,7 +13317,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "Hydration",
     "evolution": "Ducklett, Swanna",
-    "img": "580"
+    "img": "580",
+    "canEvolve": true
   },
   "Swanna": {
     "id": 581,
@@ -12595,7 +13335,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "Hydration",
     "evolution": "Ducklett, Swanna",
-    "img": "581"
+    "img": "581",
+    "canEvolve": false
   },
   "Vanillite": {
     "id": 582,
@@ -12612,7 +13353,8 @@ const POKEMON_DATA = {
     "passive": "Refrigerate",
     "hidden": "Weak Armor",
     "evolution": "Vanillite, Vanillish, Vanilluxe",
-    "img": "582"
+    "img": "582",
+    "canEvolve": true
   },
   "Vanillish": {
     "id": 583,
@@ -12629,7 +13371,8 @@ const POKEMON_DATA = {
     "passive": "Refrigerate",
     "hidden": "Weak Armor",
     "evolution": "Vanillite, Vanillish, Vanilluxe",
-    "img": "583"
+    "img": "583",
+    "canEvolve": true
   },
   "Vanilluxe": {
     "id": 584,
@@ -12646,7 +13389,8 @@ const POKEMON_DATA = {
     "passive": "Slush Rush",
     "hidden": "Weak Armor",
     "evolution": "Vanillite, Vanillish, Vanilluxe",
-    "img": "584"
+    "img": "584",
+    "canEvolve": false
   },
   "Spring Deerling": {
     "id": 585,
@@ -12663,7 +13407,8 @@ const POKEMON_DATA = {
     "passive": "Flower Veil",
     "hidden": "Serene Grace",
     "evolution": "Spring Deerling, Summer Deerling, Autumn Deerling, Winter Deerling, Spring Sawsbuck, Summer Sawsbuck, Autumn Sawsbuck, Winter Sawsbuck",
-    "img": "585-spring"
+    "img": "585-spring",
+    "canEvolve": true
   },
   "Summer Deerling": {
     "id": 585,
@@ -12680,7 +13425,8 @@ const POKEMON_DATA = {
     "passive": "Cud Chew",
     "hidden": "Serene Grace",
     "evolution": "Spring Deerling, Summer Deerling, Autumn Deerling, Winter Deerling, Spring Sawsbuck, Summer Sawsbuck, Autumn Sawsbuck, Winter Sawsbuck",
-    "img": "585-summer"
+    "img": "585-summer",
+    "canEvolve": true
   },
   "Autumn Deerling": {
     "id": 585,
@@ -12697,7 +13443,8 @@ const POKEMON_DATA = {
     "passive": "Harvest",
     "hidden": "Serene Grace",
     "evolution": "Spring Deerling, Summer Deerling, Autumn Deerling, Winter Deerling, Spring Sawsbuck, Summer Sawsbuck, Autumn Sawsbuck, Winter Sawsbuck",
-    "img": "585-autumn"
+    "img": "585-autumn",
+    "canEvolve": true
   },
   "Winter Deerling": {
     "id": 585,
@@ -12714,7 +13461,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Serene Grace",
     "evolution": "Spring Deerling, Summer Deerling, Autumn Deerling, Winter Deerling, Spring Sawsbuck, Summer Sawsbuck, Autumn Sawsbuck, Winter Sawsbuck",
-    "img": "585-winter"
+    "img": "585-winter",
+    "canEvolve": true
   },
   "Spring Sawsbuck": {
     "id": 586,
@@ -12731,7 +13479,8 @@ const POKEMON_DATA = {
     "passive": "Flower Veil",
     "hidden": "Serene Grace",
     "evolution": "Spring Deerling, Summer Deerling, Autumn Deerling, Winter Deerling, Spring Sawsbuck, Summer Sawsbuck, Autumn Sawsbuck, Winter Sawsbuck",
-    "img": "586-spring"
+    "img": "586-spring",
+    "canEvolve": false
   },
   "Summer Sawsbuck": {
     "id": 586,
@@ -12748,7 +13497,8 @@ const POKEMON_DATA = {
     "passive": "Cud Chew",
     "hidden": "Serene Grace",
     "evolution": "Spring Deerling, Summer Deerling, Autumn Deerling, Winter Deerling, Spring Sawsbuck, Summer Sawsbuck, Autumn Sawsbuck, Winter Sawsbuck",
-    "img": "586-summer"
+    "img": "586-summer",
+    "canEvolve": false
   },
   "Autumn Sawsbuck": {
     "id": 586,
@@ -12765,7 +13515,8 @@ const POKEMON_DATA = {
     "passive": "Harvest",
     "hidden": "Serene Grace",
     "evolution": "Spring Deerling, Summer Deerling, Autumn Deerling, Winter Deerling, Spring Sawsbuck, Summer Sawsbuck, Autumn Sawsbuck, Winter Sawsbuck",
-    "img": "586-autumn"
+    "img": "586-autumn",
+    "canEvolve": false
   },
   "Winter Sawsbuck": {
     "id": 586,
@@ -12782,7 +13533,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Serene Grace",
     "evolution": "Spring Deerling, Summer Deerling, Autumn Deerling, Winter Deerling, Spring Sawsbuck, Summer Sawsbuck, Autumn Sawsbuck, Winter Sawsbuck",
-    "img": "586-winter"
+    "img": "586-winter",
+    "canEvolve": false
   },
   "Emolga": {
     "id": 587,
@@ -12799,7 +13551,8 @@ const POKEMON_DATA = {
     "passive": "Serene Grace",
     "hidden": "Motor Drive",
     "evolution": "Emolga",
-    "img": "587"
+    "img": "587",
+    "canEvolve": false
   },
   "Karrablast": {
     "id": 588,
@@ -12816,7 +13569,8 @@ const POKEMON_DATA = {
     "passive": "Quick Draw",
     "hidden": "No Guard",
     "evolution": "Karrablast, Escavalier",
-    "img": "588"
+    "img": "588",
+    "canEvolve": true
   },
   "Escavalier": {
     "id": 589,
@@ -12833,7 +13587,8 @@ const POKEMON_DATA = {
     "passive": "Quick Draw",
     "hidden": "Overcoat",
     "evolution": "Karrablast, Escavalier",
-    "img": "589"
+    "img": "589",
+    "canEvolve": false
   },
   "Foongus": {
     "id": 590,
@@ -12850,7 +13605,8 @@ const POKEMON_DATA = {
     "passive": "Mycelium Might",
     "hidden": "Regenerator",
     "evolution": "Foongus, Amoonguss",
-    "img": "590"
+    "img": "590",
+    "canEvolve": true
   },
   "Amoonguss": {
     "id": 591,
@@ -12867,7 +13623,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "Regenerator",
     "evolution": "Foongus, Amoonguss",
-    "img": "591"
+    "img": "591",
+    "canEvolve": false
   },
   "Frillish": {
     "id": 592,
@@ -12884,7 +13641,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Damp",
     "evolution": "Frillish, Jellicent",
-    "img": "592"
+    "img": "592",
+    "canEvolve": true
   },
   "Jellicent": {
     "id": 593,
@@ -12901,7 +13659,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Damp",
     "evolution": "Frillish, Jellicent",
-    "img": "593"
+    "img": "593",
+    "canEvolve": false
   },
   "Alomomola": {
     "id": 594,
@@ -12918,7 +13677,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Regenerator",
     "evolution": "Alomomola",
-    "img": "594"
+    "img": "594",
+    "canEvolve": false
   },
   "Joltik": {
     "id": 595,
@@ -12935,7 +13695,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Swarm",
     "evolution": "Joltik, Galvantula",
-    "img": "595"
+    "img": "595",
+    "canEvolve": true
   },
   "Galvantula": {
     "id": 596,
@@ -12952,7 +13713,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Swarm",
     "evolution": "Joltik, Galvantula",
-    "img": "596"
+    "img": "596",
+    "canEvolve": false
   },
   "Ferroseed": {
     "id": 597,
@@ -12969,7 +13731,8 @@ const POKEMON_DATA = {
     "passive": "Rough Skin",
     "hidden": "Anticipation",
     "evolution": "Ferroseed, Ferrothorn",
-    "img": "597"
+    "img": "597",
+    "canEvolve": true
   },
   "Ferrothorn": {
     "id": 598,
@@ -12986,7 +13749,8 @@ const POKEMON_DATA = {
     "passive": "Rough Skin",
     "hidden": "Anticipation",
     "evolution": "Ferroseed, Ferrothorn",
-    "img": "598"
+    "img": "598",
+    "canEvolve": false
   },
   "Klink": {
     "id": 599,
@@ -13003,7 +13767,8 @@ const POKEMON_DATA = {
     "passive": "Steely Spirit",
     "hidden": "Clear Body",
     "evolution": "Klink, Klang, Klinklang",
-    "img": "599"
+    "img": "599",
+    "canEvolve": true
   },
   "Klang": {
     "id": 600,
@@ -13020,7 +13785,8 @@ const POKEMON_DATA = {
     "passive": "Steely Spirit",
     "hidden": "Clear Body",
     "evolution": "Klink, Klang, Klinklang",
-    "img": "600"
+    "img": "600",
+    "canEvolve": true
   },
   "Klinklang": {
     "id": 601,
@@ -13037,7 +13803,8 @@ const POKEMON_DATA = {
     "passive": "Steely Spirit",
     "hidden": "Clear Body",
     "evolution": "Klink, Klang, Klinklang",
-    "img": "601"
+    "img": "601",
+    "canEvolve": false
   },
   "Tynamo": {
     "id": 602,
@@ -13054,7 +13821,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "",
     "evolution": "Tynamo, Eelektrik, Eelektross, Mega Eelektross",
-    "img": "602"
+    "img": "602",
+    "canEvolve": true
   },
   "Eelektrik": {
     "id": 603,
@@ -13071,7 +13839,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "",
     "evolution": "Tynamo, Eelektrik, Eelektross, Mega Eelektross",
-    "img": "603"
+    "img": "603",
+    "canEvolve": true
   },
   "Eelektross": {
     "id": 604,
@@ -13088,7 +13857,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "",
     "evolution": "Tynamo, Eelektrik, Eelektross, Mega Eelektross",
-    "img": "604"
+    "img": "604",
+    "canEvolve": false
   },
   "Mega Eelektross": {
     "id": 604,
@@ -13105,7 +13875,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "",
     "evolution": "Tynamo, Eelektrik, Eelektross, Mega Eelektross",
-    "img": "604-mega"
+    "img": "604-mega",
+    "canEvolve": false
   },
   "Elgyem": {
     "id": 605,
@@ -13122,7 +13893,8 @@ const POKEMON_DATA = {
     "passive": "Beads of Ruin",
     "hidden": "Analytic",
     "evolution": "Elgyem, Beheeyem",
-    "img": "605"
+    "img": "605",
+    "canEvolve": true
   },
   "Beheeyem": {
     "id": 606,
@@ -13139,7 +13911,8 @@ const POKEMON_DATA = {
     "passive": "Beads of Ruin",
     "hidden": "Analytic",
     "evolution": "Elgyem, Beheeyem",
-    "img": "606"
+    "img": "606",
+    "canEvolve": false
   },
   "Litwick": {
     "id": 607,
@@ -13156,7 +13929,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Tag",
     "hidden": "Infiltrator",
     "evolution": "Litwick, Lampent, Chandelure, Mega Chandelure",
-    "img": "607"
+    "img": "607",
+    "canEvolve": true
   },
   "Lampent": {
     "id": 608,
@@ -13173,7 +13947,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Tag",
     "hidden": "Infiltrator",
     "evolution": "Litwick, Lampent, Chandelure, Mega Chandelure",
-    "img": "608"
+    "img": "608",
+    "canEvolve": true
   },
   "Chandelure": {
     "id": 609,
@@ -13190,7 +13965,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Tag",
     "hidden": "Infiltrator",
     "evolution": "Litwick, Lampent, Chandelure, Mega Chandelure",
-    "img": "609"
+    "img": "609",
+    "canEvolve": false
   },
   "Mega Chandelure": {
     "id": 609,
@@ -13207,7 +13983,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Tag",
     "hidden": "",
     "evolution": "Litwick, Lampent, Chandelure, Mega Chandelure",
-    "img": "609-mega"
+    "img": "609-mega",
+    "canEvolve": false
   },
   "Axew": {
     "id": 610,
@@ -13224,7 +14001,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "Unnerve",
     "evolution": "Axew, Fraxure, Haxorus",
-    "img": "610"
+    "img": "610",
+    "canEvolve": true
   },
   "Fraxure": {
     "id": 611,
@@ -13241,7 +14019,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "Unnerve",
     "evolution": "Axew, Fraxure, Haxorus",
-    "img": "611"
+    "img": "611",
+    "canEvolve": true
   },
   "Haxorus": {
     "id": 612,
@@ -13258,7 +14037,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "Unnerve",
     "evolution": "Axew, Fraxure, Haxorus",
-    "img": "612"
+    "img": "612",
+    "canEvolve": false
   },
   "Cubchoo": {
     "id": 613,
@@ -13275,7 +14055,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Rattled",
     "evolution": "Cubchoo, Beartic",
-    "img": "613"
+    "img": "613",
+    "canEvolve": true
   },
   "Beartic": {
     "id": 614,
@@ -13292,7 +14073,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Swift Swim",
     "evolution": "Cubchoo, Beartic",
-    "img": "614"
+    "img": "614",
+    "canEvolve": false
   },
   "Cryogonal": {
     "id": 615,
@@ -13309,7 +14091,8 @@ const POKEMON_DATA = {
     "passive": "Snow Warning",
     "hidden": "",
     "evolution": "Cryogonal",
-    "img": "615"
+    "img": "615",
+    "canEvolve": false
   },
   "Shelmet": {
     "id": 616,
@@ -13326,7 +14109,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "Overcoat",
     "evolution": "Shelmet, Accelgor",
-    "img": "616"
+    "img": "616",
+    "canEvolve": true
   },
   "Accelgor": {
     "id": 617,
@@ -13343,7 +14127,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "Unburden",
     "evolution": "Shelmet, Accelgor",
-    "img": "617"
+    "img": "617",
+    "canEvolve": false
   },
   "Stunfisk": {
     "id": 618,
@@ -13360,7 +14145,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Sand Veil",
     "evolution": "Stunfisk",
-    "img": "618"
+    "img": "618",
+    "canEvolve": false
   },
   "Mienfoo": {
     "id": 619,
@@ -13377,7 +14163,8 @@ const POKEMON_DATA = {
     "passive": "No Guard",
     "hidden": "Reckless",
     "evolution": "Mienfoo, Mienshao",
-    "img": "619"
+    "img": "619",
+    "canEvolve": true
   },
   "Mienshao": {
     "id": 620,
@@ -13394,7 +14181,8 @@ const POKEMON_DATA = {
     "passive": "No Guard",
     "hidden": "Reckless",
     "evolution": "Mienfoo, Mienshao",
-    "img": "620"
+    "img": "620",
+    "canEvolve": false
   },
   "Druddigon": {
     "id": 621,
@@ -13411,7 +14199,8 @@ const POKEMON_DATA = {
     "passive": "Dragonize",
     "hidden": "Mold Breaker",
     "evolution": "Druddigon",
-    "img": "621"
+    "img": "621",
+    "canEvolve": false
   },
   "Golett": {
     "id": 622,
@@ -13428,7 +14217,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "No Guard",
     "evolution": "Golett, Golurk, Mega Golurk",
-    "img": "622"
+    "img": "622",
+    "canEvolve": true
   },
   "Golurk": {
     "id": 623,
@@ -13445,7 +14235,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "No Guard",
     "evolution": "Golett, Golurk, Mega Golurk",
-    "img": "623"
+    "img": "623",
+    "canEvolve": false
   },
   "Mega Golurk": {
     "id": 623,
@@ -13462,7 +14253,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "",
     "evolution": "Golett, Golurk, Mega Golurk",
-    "img": "623-mega"
+    "img": "623-mega",
+    "canEvolve": false
   },
   "Pawniard": {
     "id": 624,
@@ -13479,7 +14271,8 @@ const POKEMON_DATA = {
     "passive": "Sword of Ruin",
     "hidden": "Pressure",
     "evolution": "Pawniard, Bisharp, Kingambit",
-    "img": "624"
+    "img": "624",
+    "canEvolve": true
   },
   "Bisharp": {
     "id": 625,
@@ -13496,7 +14289,8 @@ const POKEMON_DATA = {
     "passive": "Sword of Ruin",
     "hidden": "Pressure",
     "evolution": "Pawniard, Bisharp, Kingambit",
-    "img": "625"
+    "img": "625",
+    "canEvolve": true
   },
   "Bouffalant": {
     "id": 626,
@@ -13513,7 +14307,8 @@ const POKEMON_DATA = {
     "passive": "Rock Head",
     "hidden": "Soundproof",
     "evolution": "Bouffalant",
-    "img": "626"
+    "img": "626",
+    "canEvolve": false
   },
   "Rufflet": {
     "id": 627,
@@ -13530,7 +14325,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Hustle",
     "evolution": "Rufflet, Braviary, Hisui Braviary",
-    "img": "627"
+    "img": "627",
+    "canEvolve": true
   },
   "Braviary": {
     "id": 628,
@@ -13547,7 +14343,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Defiant",
     "evolution": "Rufflet, Braviary, Hisui Braviary",
-    "img": "628"
+    "img": "628",
+    "canEvolve": false
   },
   "Vullaby": {
     "id": 629,
@@ -13564,7 +14361,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "Weak Armor",
     "evolution": "Vullaby, Mandibuzz",
-    "img": "629"
+    "img": "629",
+    "canEvolve": true
   },
   "Mandibuzz": {
     "id": 630,
@@ -13581,7 +14379,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "Weak Armor",
     "evolution": "Vullaby, Mandibuzz",
-    "img": "630"
+    "img": "630",
+    "canEvolve": false
   },
   "Heatmor": {
     "id": 631,
@@ -13598,7 +14397,8 @@ const POKEMON_DATA = {
     "passive": "Spicy Spray",
     "hidden": "White Smoke",
     "evolution": "Heatmor",
-    "img": "631"
+    "img": "631",
+    "canEvolve": false
   },
   "Durant": {
     "id": 632,
@@ -13615,7 +14415,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Truant",
     "evolution": "Durant",
-    "img": "632"
+    "img": "632",
+    "canEvolve": false
   },
   "Deino": {
     "id": 633,
@@ -13632,7 +14433,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "",
     "evolution": "Deino, Zweilous, Hydreigon",
-    "img": "633"
+    "img": "633",
+    "canEvolve": true
   },
   "Zweilous": {
     "id": 634,
@@ -13649,7 +14451,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "",
     "evolution": "Deino, Zweilous, Hydreigon",
-    "img": "634"
+    "img": "634",
+    "canEvolve": true
   },
   "Hydreigon": {
     "id": 635,
@@ -13666,7 +14469,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "",
     "evolution": "Deino, Zweilous, Hydreigon",
-    "img": "635"
+    "img": "635",
+    "canEvolve": false
   },
   "Larvesta": {
     "id": 636,
@@ -13683,7 +14487,8 @@ const POKEMON_DATA = {
     "passive": "Flash Fire",
     "hidden": "Swarm",
     "evolution": "Larvesta, Volcarona",
-    "img": "636"
+    "img": "636",
+    "canEvolve": true
   },
   "Volcarona": {
     "id": 637,
@@ -13700,7 +14505,8 @@ const POKEMON_DATA = {
     "passive": "Flash Fire",
     "hidden": "Swarm",
     "evolution": "Larvesta, Volcarona",
-    "img": "637"
+    "img": "637",
+    "canEvolve": false
   },
   "Cobalion": {
     "id": 638,
@@ -13717,7 +14523,8 @@ const POKEMON_DATA = {
     "passive": "Intrepid Sword",
     "hidden": "",
     "evolution": "Cobalion",
-    "img": "638"
+    "img": "638",
+    "canEvolve": false
   },
   "Terrakion": {
     "id": 639,
@@ -13734,7 +14541,8 @@ const POKEMON_DATA = {
     "passive": "Rocky Payload",
     "hidden": "",
     "evolution": "Terrakion",
-    "img": "639"
+    "img": "639",
+    "canEvolve": false
   },
   "Virizion": {
     "id": 640,
@@ -13751,7 +14559,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "",
     "evolution": "Virizion",
-    "img": "640"
+    "img": "640",
+    "canEvolve": false
   },
   "Incarnate Tornadus": {
     "id": 641,
@@ -13768,7 +14577,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "Defiant",
     "evolution": "Incarnate Tornadus, Therian Tornadus",
-    "img": "641-incarnate"
+    "img": "641-incarnate",
+    "canEvolve": false
   },
   "Therian Tornadus": {
     "id": 641,
@@ -13785,7 +14595,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "",
     "evolution": "Incarnate Tornadus, Therian Tornadus",
-    "img": "641-therian"
+    "img": "641-therian",
+    "canEvolve": false
   },
   "Incarnate Thundurus": {
     "id": 642,
@@ -13802,7 +14613,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "Defiant",
     "evolution": "Incarnate Thundurus, Therian Thundurus",
-    "img": "642-incarnate"
+    "img": "642-incarnate",
+    "canEvolve": false
   },
   "Therian Thundurus": {
     "id": 642,
@@ -13819,7 +14631,8 @@ const POKEMON_DATA = {
     "passive": "Drizzle",
     "hidden": "",
     "evolution": "Incarnate Thundurus, Therian Thundurus",
-    "img": "642-therian"
+    "img": "642-therian",
+    "canEvolve": false
   },
   "Reshiram": {
     "id": 643,
@@ -13836,7 +14649,8 @@ const POKEMON_DATA = {
     "passive": "Orichalcum Pulse",
     "hidden": "",
     "evolution": "Reshiram",
-    "img": "643"
+    "img": "643",
+    "canEvolve": false
   },
   "Zekrom": {
     "id": 644,
@@ -13853,7 +14667,8 @@ const POKEMON_DATA = {
     "passive": "Hadron Engine",
     "hidden": "",
     "evolution": "Zekrom",
-    "img": "644"
+    "img": "644",
+    "canEvolve": false
   },
   "Incarnate Landorus": {
     "id": 645,
@@ -13870,7 +14685,8 @@ const POKEMON_DATA = {
     "passive": "Storm Drain",
     "hidden": "Sheer Force",
     "evolution": "Incarnate Landorus, Therian Landorus",
-    "img": "645-incarnate"
+    "img": "645-incarnate",
+    "canEvolve": false
   },
   "Therian Landorus": {
     "id": 645,
@@ -13887,7 +14703,8 @@ const POKEMON_DATA = {
     "passive": "Storm Drain",
     "hidden": "",
     "evolution": "Incarnate Landorus, Therian Landorus",
-    "img": "645-therian"
+    "img": "645-therian",
+    "canEvolve": false
   },
   "Kyurem": {
     "id": 646,
@@ -13904,7 +14721,8 @@ const POKEMON_DATA = {
     "passive": "Snow Warning",
     "hidden": "",
     "evolution": "Kyurem, Black Kyurem, White Kyurem",
-    "img": "646"
+    "img": "646",
+    "canEvolve": false
   },
   "Black Kyurem": {
     "id": 646,
@@ -13921,7 +14739,8 @@ const POKEMON_DATA = {
     "passive": "Snow Warning",
     "hidden": "",
     "evolution": "Kyurem, Black Kyurem, White Kyurem",
-    "img": "646-black"
+    "img": "646-black",
+    "canEvolve": false
   },
   "White Kyurem": {
     "id": 646,
@@ -13938,7 +14757,8 @@ const POKEMON_DATA = {
     "passive": "Snow Warning",
     "hidden": "",
     "evolution": "Kyurem, Black Kyurem, White Kyurem",
-    "img": "646-white"
+    "img": "646-white",
+    "canEvolve": false
   },
   "Ordinary Keldeo": {
     "id": 647,
@@ -13955,7 +14775,8 @@ const POKEMON_DATA = {
     "passive": "Grim Neigh",
     "hidden": "",
     "evolution": "Ordinary Keldeo, Resolute Keldeo",
-    "img": "647-ordinary"
+    "img": "647-ordinary",
+    "canEvolve": false
   },
   "Resolute Keldeo": {
     "id": 647,
@@ -13972,7 +14793,8 @@ const POKEMON_DATA = {
     "passive": "Grim Neigh",
     "hidden": "",
     "evolution": "Ordinary Keldeo, Resolute Keldeo",
-    "img": "647-resolute"
+    "img": "647-resolute",
+    "canEvolve": false
   },
   "Aria Meloetta": {
     "id": 648,
@@ -13989,7 +14811,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "",
     "evolution": "Aria Meloetta, Pirouette Meloetta",
-    "img": "648-aria"
+    "img": "648-aria",
+    "canEvolve": false
   },
   "Pirouette Meloetta": {
     "id": 648,
@@ -14006,7 +14829,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "",
     "evolution": "Aria Meloetta, Pirouette Meloetta",
-    "img": "648-pirouette"
+    "img": "648-pirouette",
+    "canEvolve": false
   },
   "Genesect": {
     "id": 649,
@@ -14023,7 +14847,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "",
     "evolution": "Genesect, Shock Genesect, Burn Genesect, Chill Genesect, Douse Genesect",
-    "img": "649"
+    "img": "649",
+    "canEvolve": false
   },
   "Shock Genesect": {
     "id": 649,
@@ -14040,7 +14865,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "",
     "evolution": "Genesect, Shock Genesect, Burn Genesect, Chill Genesect, Douse Genesect",
-    "img": "649-shock"
+    "img": "649-shock",
+    "canEvolve": false
   },
   "Burn Genesect": {
     "id": 649,
@@ -14057,7 +14883,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "",
     "evolution": "Genesect, Shock Genesect, Burn Genesect, Chill Genesect, Douse Genesect",
-    "img": "649-burn"
+    "img": "649-burn",
+    "canEvolve": false
   },
   "Chill Genesect": {
     "id": 649,
@@ -14074,7 +14901,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "",
     "evolution": "Genesect, Shock Genesect, Burn Genesect, Chill Genesect, Douse Genesect",
-    "img": "649-chill"
+    "img": "649-chill",
+    "canEvolve": false
   },
   "Douse Genesect": {
     "id": 649,
@@ -14091,7 +14919,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "",
     "evolution": "Genesect, Shock Genesect, Burn Genesect, Chill Genesect, Douse Genesect",
-    "img": "649-douse"
+    "img": "649-douse",
+    "canEvolve": false
   },
   "Chespin": {
     "id": 650,
@@ -14108,7 +14937,8 @@ const POKEMON_DATA = {
     "passive": "Rough Skin",
     "hidden": "Bulletproof",
     "evolution": "Chespin, Quilladin, Chesnaught, Mega Chesnaught",
-    "img": "650"
+    "img": "650",
+    "canEvolve": true
   },
   "Quilladin": {
     "id": 651,
@@ -14125,7 +14955,8 @@ const POKEMON_DATA = {
     "passive": "Rough Skin",
     "hidden": "Bulletproof",
     "evolution": "Chespin, Quilladin, Chesnaught, Mega Chesnaught",
-    "img": "651"
+    "img": "651",
+    "canEvolve": true
   },
   "Chesnaught": {
     "id": 652,
@@ -14142,7 +14973,8 @@ const POKEMON_DATA = {
     "passive": "Rough Skin",
     "hidden": "Bulletproof",
     "evolution": "Chespin, Quilladin, Chesnaught, Mega Chesnaught",
-    "img": "652"
+    "img": "652",
+    "canEvolve": false
   },
   "Mega Chesnaught": {
     "id": 652,
@@ -14159,7 +14991,8 @@ const POKEMON_DATA = {
     "passive": "Rough Skin",
     "hidden": "",
     "evolution": "Chespin, Quilladin, Chesnaught, Mega Chesnaught",
-    "img": "652-mega"
+    "img": "652-mega",
+    "canEvolve": false
   },
   "Fennekin": {
     "id": 653,
@@ -14176,7 +15009,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "Magician",
     "evolution": "Fennekin, Braixen, Delphox, Mega Delphox",
-    "img": "653"
+    "img": "653",
+    "canEvolve": true
   },
   "Braixen": {
     "id": 654,
@@ -14193,7 +15027,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "Magician",
     "evolution": "Fennekin, Braixen, Delphox, Mega Delphox",
-    "img": "654"
+    "img": "654",
+    "canEvolve": true
   },
   "Delphox": {
     "id": 655,
@@ -14210,7 +15045,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "Magician",
     "evolution": "Fennekin, Braixen, Delphox, Mega Delphox",
-    "img": "655"
+    "img": "655",
+    "canEvolve": false
   },
   "Mega Delphox": {
     "id": 655,
@@ -14227,7 +15063,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "",
     "evolution": "Fennekin, Braixen, Delphox, Mega Delphox",
-    "img": "655-mega"
+    "img": "655-mega",
+    "canEvolve": false
   },
   "Froakie": {
     "id": 656,
@@ -14244,7 +15081,8 @@ const POKEMON_DATA = {
     "passive": "Stakeout",
     "hidden": "Protean",
     "evolution": "Froakie, Frogadier, Greninja, Mega Greninja",
-    "img": "656"
+    "img": "656",
+    "canEvolve": true
   },
   "Frogadier": {
     "id": 657,
@@ -14261,7 +15099,8 @@ const POKEMON_DATA = {
     "passive": "Stakeout",
     "hidden": "Protean",
     "evolution": "Froakie, Frogadier, Greninja, Mega Greninja",
-    "img": "657"
+    "img": "657",
+    "canEvolve": true
   },
   "Greninja": {
     "id": 658,
@@ -14278,7 +15117,8 @@ const POKEMON_DATA = {
     "passive": "Stakeout",
     "hidden": "Protean",
     "evolution": "Froakie, Frogadier, Greninja, Mega Greninja",
-    "img": "658"
+    "img": "658",
+    "canEvolve": false
   },
   "Mega Greninja": {
     "id": 658,
@@ -14295,7 +15135,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "",
     "evolution": "Froakie, Frogadier, Greninja, Mega Greninja",
-    "img": "658-mega"
+    "img": "658-mega",
+    "canEvolve": false
   },
   "Bunnelby": {
     "id": 659,
@@ -14312,7 +15153,8 @@ const POKEMON_DATA = {
     "passive": "Inner Focus",
     "hidden": "Huge Power",
     "evolution": "Bunnelby, Diggersby",
-    "img": "659"
+    "img": "659",
+    "canEvolve": true
   },
   "Diggersby": {
     "id": 660,
@@ -14329,7 +15171,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "Huge Power",
     "evolution": "Bunnelby, Diggersby",
-    "img": "660"
+    "img": "660",
+    "canEvolve": false
   },
   "Fletchling": {
     "id": 661,
@@ -14346,7 +15189,8 @@ const POKEMON_DATA = {
     "passive": "Flame Body",
     "hidden": "Gale Wings",
     "evolution": "Fletchling, Fletchinder, Talonflame",
-    "img": "661"
+    "img": "661",
+    "canEvolve": true
   },
   "Fletchinder": {
     "id": 662,
@@ -14363,7 +15207,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "Gale Wings",
     "evolution": "Fletchling, Fletchinder, Talonflame",
-    "img": "662"
+    "img": "662",
+    "canEvolve": true
   },
   "Talonflame": {
     "id": 663,
@@ -14380,7 +15225,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "Gale Wings",
     "evolution": "Fletchling, Fletchinder, Talonflame",
-    "img": "663"
+    "img": "663",
+    "canEvolve": false
   },
   "Meadow Scatterbug": {
     "id": 664,
@@ -14397,7 +15243,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Icy Snow Scatterbug": {
     "id": 664,
@@ -14414,7 +15261,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Polar Scatterbug": {
     "id": 664,
@@ -14431,7 +15279,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Tundra Scatterbug": {
     "id": 664,
@@ -14448,7 +15297,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Continental Scatterbug": {
     "id": 664,
@@ -14465,7 +15315,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Garden Scatterbug": {
     "id": 664,
@@ -14482,7 +15333,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Elegant Scatterbug": {
     "id": 664,
@@ -14499,7 +15351,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Modern Scatterbug": {
     "id": 664,
@@ -14516,7 +15369,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Marine Scatterbug": {
     "id": 664,
@@ -14533,7 +15387,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Archipelago Scatterbug": {
     "id": 664,
@@ -14550,7 +15405,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "High Plains Scatterbug": {
     "id": 664,
@@ -14567,7 +15423,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Sandstorm Scatterbug": {
     "id": 664,
@@ -14584,7 +15441,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "River Scatterbug": {
     "id": 664,
@@ -14601,7 +15459,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Monsoon Scatterbug": {
     "id": 664,
@@ -14618,7 +15477,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Savanna Scatterbug": {
     "id": 664,
@@ -14635,7 +15495,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Sun Scatterbug": {
     "id": 664,
@@ -14652,7 +15513,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Ocean Scatterbug": {
     "id": 664,
@@ -14669,7 +15531,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Jungle Scatterbug": {
     "id": 664,
@@ -14686,7 +15549,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Fancy Scatterbug": {
     "id": 664,
@@ -14703,7 +15567,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Poke Ball Scatterbug": {
     "id": 664,
@@ -14720,7 +15585,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "664"
+    "img": "664",
+    "canEvolve": true
   },
   "Meadow Spewpa": {
     "id": 665,
@@ -14737,7 +15603,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Icy Snow Spewpa": {
     "id": 665,
@@ -14754,7 +15621,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Polar Spewpa": {
     "id": 665,
@@ -14771,7 +15639,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Tundra Spewpa": {
     "id": 665,
@@ -14788,7 +15657,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Continental Spewpa": {
     "id": 665,
@@ -14805,7 +15675,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Garden Spewpa": {
     "id": 665,
@@ -14822,7 +15693,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Elegant Spewpa": {
     "id": 665,
@@ -14839,7 +15711,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Modern Spewpa": {
     "id": 665,
@@ -14856,7 +15729,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Marine Spewpa": {
     "id": 665,
@@ -14873,7 +15747,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Archipelago Spewpa": {
     "id": 665,
@@ -14890,7 +15765,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "High Plains Spewpa": {
     "id": 665,
@@ -14907,7 +15783,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Sandstorm Spewpa": {
     "id": 665,
@@ -14924,7 +15801,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "River Spewpa": {
     "id": 665,
@@ -14941,7 +15819,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Monsoon Spewpa": {
     "id": 665,
@@ -14958,7 +15837,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Savanna Spewpa": {
     "id": 665,
@@ -14975,7 +15855,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Sun Spewpa": {
     "id": 665,
@@ -14992,7 +15873,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Ocean Spewpa": {
     "id": 665,
@@ -15009,7 +15891,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Jungle Spewpa": {
     "id": 665,
@@ -15026,7 +15909,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Fancy Spewpa": {
     "id": 665,
@@ -15043,7 +15927,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Poke Ball Spewpa": {
     "id": 665,
@@ -15060,7 +15945,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "665"
+    "img": "665",
+    "canEvolve": true
   },
   "Meadow Vivillon": {
     "id": 666,
@@ -15077,7 +15963,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-meadow"
+    "img": "666-meadow",
+    "canEvolve": false
   },
   "Icy Snow Vivillon": {
     "id": 666,
@@ -15094,7 +15981,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-icy-snow"
+    "img": "666-icy-snow",
+    "canEvolve": false
   },
   "Polar Vivillon": {
     "id": 666,
@@ -15111,7 +15999,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-polar"
+    "img": "666-polar",
+    "canEvolve": false
   },
   "Tundra Vivillon": {
     "id": 666,
@@ -15128,7 +16017,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-tundra"
+    "img": "666-tundra",
+    "canEvolve": false
   },
   "Continental Vivillon": {
     "id": 666,
@@ -15145,7 +16035,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-continental"
+    "img": "666-continental",
+    "canEvolve": false
   },
   "Garden Vivillon": {
     "id": 666,
@@ -15162,7 +16053,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-garden"
+    "img": "666-garden",
+    "canEvolve": false
   },
   "Elegant Vivillon": {
     "id": 666,
@@ -15179,7 +16071,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-elegant"
+    "img": "666-elegant",
+    "canEvolve": false
   },
   "Modern Vivillon": {
     "id": 666,
@@ -15196,7 +16089,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-modern"
+    "img": "666-modern",
+    "canEvolve": false
   },
   "Marine Vivillon": {
     "id": 666,
@@ -15213,7 +16107,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-marine"
+    "img": "666-marine",
+    "canEvolve": false
   },
   "Archipelago Vivillon": {
     "id": 666,
@@ -15230,7 +16125,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-archipelago"
+    "img": "666-archipelago",
+    "canEvolve": false
   },
   "High Plains Vivillon": {
     "id": 666,
@@ -15247,7 +16143,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-high-plains"
+    "img": "666-high-plains",
+    "canEvolve": false
   },
   "Sandstorm Vivillon": {
     "id": 666,
@@ -15264,7 +16161,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-sandstorm"
+    "img": "666-sandstorm",
+    "canEvolve": false
   },
   "River Vivillon": {
     "id": 666,
@@ -15281,7 +16179,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-river"
+    "img": "666-river",
+    "canEvolve": false
   },
   "Monsoon Vivillon": {
     "id": 666,
@@ -15298,7 +16197,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-monsoon"
+    "img": "666-monsoon",
+    "canEvolve": false
   },
   "Savanna Vivillon": {
     "id": 666,
@@ -15315,7 +16215,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-savanna"
+    "img": "666-savanna",
+    "canEvolve": false
   },
   "Sun Vivillon": {
     "id": 666,
@@ -15332,7 +16233,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-sun"
+    "img": "666-sun",
+    "canEvolve": false
   },
   "Ocean Vivillon": {
     "id": 666,
@@ -15349,7 +16251,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-ocean"
+    "img": "666-ocean",
+    "canEvolve": false
   },
   "Jungle Vivillon": {
     "id": 666,
@@ -15366,7 +16269,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-jungle"
+    "img": "666-jungle",
+    "canEvolve": false
   },
   "Fancy Vivillon": {
     "id": 666,
@@ -15383,7 +16287,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-fancy"
+    "img": "666-fancy",
+    "canEvolve": false
   },
   "Poke Ball Vivillon": {
     "id": 666,
@@ -15400,7 +16305,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Friend Guard",
     "evolution": "Meadow Scatterbug, Icy Snow Scatterbug, Polar Scatterbug, Tundra Scatterbug, Continental Scatterbug, Garden Scatterbug, Elegant Scatterbug, Modern Scatterbug, Marine Scatterbug, Archipelago Scatterbug, High Plains Scatterbug, Sandstorm Scatterbug, River Scatterbug, Monsoon Scatterbug, Savanna Scatterbug, Sun Scatterbug, Ocean Scatterbug, Jungle Scatterbug, Fancy Scatterbug, Poke Ball Scatterbug, Meadow Spewpa, Icy Snow Spewpa, Polar Spewpa, Tundra Spewpa, Continental Spewpa, Garden Spewpa, Elegant Spewpa, Modern Spewpa, Marine Spewpa, Archipelago Spewpa, High Plains Spewpa, Sandstorm Spewpa, River Spewpa, Monsoon Spewpa, Savanna Spewpa, Sun Spewpa, Ocean Spewpa, Jungle Spewpa, Fancy Spewpa, Poke Ball Spewpa, Meadow Vivillon, Icy Snow Vivillon, Polar Vivillon, Tundra Vivillon, Continental Vivillon, Garden Vivillon, Elegant Vivillon, Modern Vivillon, Marine Vivillon, Archipelago Vivillon, High Plains Vivillon, Sandstorm Vivillon, River Vivillon, Monsoon Vivillon, Savanna Vivillon, Sun Vivillon, Ocean Vivillon, Jungle Vivillon, Fancy Vivillon, Poke Ball Vivillon",
-    "img": "666-poke-ball"
+    "img": "666-poke-ball",
+    "canEvolve": false
   },
   "Litleo": {
     "id": 667,
@@ -15417,7 +16323,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Moxie",
     "evolution": "Litleo, Pyroar, Mega Pyroar",
-    "img": "667"
+    "img": "667",
+    "canEvolve": true
   },
   "Pyroar": {
     "id": 668,
@@ -15434,7 +16341,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Moxie",
     "evolution": "Litleo, Pyroar, Mega Pyroar",
-    "img": "668"
+    "img": "668",
+    "canEvolve": false
   },
   "Mega Pyroar": {
     "id": 668,
@@ -15451,7 +16359,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "",
     "evolution": "Litleo, Pyroar, Mega Pyroar",
-    "img": "668-mega"
+    "img": "668-mega",
+    "canEvolve": false
   },
   "Red Flabebe": {
     "id": 669,
@@ -15468,7 +16377,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "669-red"
+    "img": "669-red",
+    "canEvolve": true
   },
   "Yellow Flabebe": {
     "id": 669,
@@ -15485,7 +16395,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "669-yellow"
+    "img": "669-yellow",
+    "canEvolve": true
   },
   "Orange Flabebe": {
     "id": 669,
@@ -15502,7 +16413,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "669-orange"
+    "img": "669-orange",
+    "canEvolve": true
   },
   "Blue Flabebe": {
     "id": 669,
@@ -15519,7 +16431,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "669-blue"
+    "img": "669-blue",
+    "canEvolve": true
   },
   "White Flabebe": {
     "id": 669,
@@ -15536,7 +16449,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "669-white"
+    "img": "669-white",
+    "canEvolve": true
   },
   "Red Floette": {
     "id": 670,
@@ -15553,7 +16467,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "670-red"
+    "img": "670-red",
+    "canEvolve": true
   },
   "Yellow Floette": {
     "id": 670,
@@ -15570,7 +16485,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "670-yellow"
+    "img": "670-yellow",
+    "canEvolve": true
   },
   "Orange Floette": {
     "id": 670,
@@ -15587,7 +16503,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "670-orange"
+    "img": "670-orange",
+    "canEvolve": true
   },
   "Blue Floette": {
     "id": 670,
@@ -15604,7 +16521,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "670-blue"
+    "img": "670-blue",
+    "canEvolve": true
   },
   "White Floette": {
     "id": 670,
@@ -15621,7 +16539,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "670-white"
+    "img": "670-white",
+    "canEvolve": true
   },
   "Red Florges": {
     "id": 671,
@@ -15638,7 +16557,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "671-red"
+    "img": "671-red",
+    "canEvolve": false
   },
   "Yellow Florges": {
     "id": 671,
@@ -15655,7 +16575,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "671-yellow"
+    "img": "671-yellow",
+    "canEvolve": false
   },
   "Orange Florges": {
     "id": 671,
@@ -15672,7 +16593,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "671-orange"
+    "img": "671-orange",
+    "canEvolve": false
   },
   "Blue Florges": {
     "id": 671,
@@ -15689,7 +16611,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "671-blue"
+    "img": "671-blue",
+    "canEvolve": false
   },
   "White Florges": {
     "id": 671,
@@ -15706,7 +16629,8 @@ const POKEMON_DATA = {
     "passive": "Grassy Surge",
     "hidden": "Symbiosis",
     "evolution": "Red Flabebe, Yellow Flabebe, Orange Flabebe, Blue Flabebe, White Flabebe, Red Floette, Yellow Floette, Orange Floette, Blue Floette, White Floette, Red Florges, Yellow Florges, Orange Florges, Blue Florges, White Florges",
-    "img": "671-white"
+    "img": "671-white",
+    "canEvolve": false
   },
   "Skiddo": {
     "id": 672,
@@ -15723,7 +16647,8 @@ const POKEMON_DATA = {
     "passive": "Seed Sower",
     "hidden": "Grass Pelt",
     "evolution": "Skiddo, Gogoat",
-    "img": "672"
+    "img": "672",
+    "canEvolve": true
   },
   "Gogoat": {
     "id": 673,
@@ -15740,7 +16665,8 @@ const POKEMON_DATA = {
     "passive": "Seed Sower",
     "hidden": "Grass Pelt",
     "evolution": "Skiddo, Gogoat",
-    "img": "673"
+    "img": "673",
+    "canEvolve": false
   },
   "Pancham": {
     "id": 674,
@@ -15757,7 +16683,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "Scrappy",
     "evolution": "Pancham, Pangoro",
-    "img": "674"
+    "img": "674",
+    "canEvolve": true
   },
   "Pangoro": {
     "id": 675,
@@ -15774,7 +16701,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Scrappy",
     "evolution": "Pancham, Pangoro",
-    "img": "675"
+    "img": "675",
+    "canEvolve": false
   },
   "Furfrou": {
     "id": 676,
@@ -15791,7 +16719,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Furfrou, Heart Furfrou, Star Furfrou, Diamond Furfrou, Debutante Furfrou, Matron Furfrou, Dandy Furfrou, La Reine Furfrou, Kabuki Furfrou, Pharaoh Furfrou",
-    "img": "676"
+    "img": "676",
+    "canEvolve": false
   },
   "Heart Furfrou": {
     "id": 676,
@@ -15808,7 +16737,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Furfrou, Heart Furfrou, Star Furfrou, Diamond Furfrou, Debutante Furfrou, Matron Furfrou, Dandy Furfrou, La Reine Furfrou, Kabuki Furfrou, Pharaoh Furfrou",
-    "img": "676-heart"
+    "img": "676-heart",
+    "canEvolve": false
   },
   "Star Furfrou": {
     "id": 676,
@@ -15825,7 +16755,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Furfrou, Heart Furfrou, Star Furfrou, Diamond Furfrou, Debutante Furfrou, Matron Furfrou, Dandy Furfrou, La Reine Furfrou, Kabuki Furfrou, Pharaoh Furfrou",
-    "img": "676-star"
+    "img": "676-star",
+    "canEvolve": false
   },
   "Diamond Furfrou": {
     "id": 676,
@@ -15842,7 +16773,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Furfrou, Heart Furfrou, Star Furfrou, Diamond Furfrou, Debutante Furfrou, Matron Furfrou, Dandy Furfrou, La Reine Furfrou, Kabuki Furfrou, Pharaoh Furfrou",
-    "img": "676-diamond"
+    "img": "676-diamond",
+    "canEvolve": false
   },
   "Debutante Furfrou": {
     "id": 676,
@@ -15859,7 +16791,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Furfrou, Heart Furfrou, Star Furfrou, Diamond Furfrou, Debutante Furfrou, Matron Furfrou, Dandy Furfrou, La Reine Furfrou, Kabuki Furfrou, Pharaoh Furfrou",
-    "img": "676-debutante"
+    "img": "676-debutante",
+    "canEvolve": false
   },
   "Matron Furfrou": {
     "id": 676,
@@ -15876,7 +16809,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Furfrou, Heart Furfrou, Star Furfrou, Diamond Furfrou, Debutante Furfrou, Matron Furfrou, Dandy Furfrou, La Reine Furfrou, Kabuki Furfrou, Pharaoh Furfrou",
-    "img": "676-matron"
+    "img": "676-matron",
+    "canEvolve": false
   },
   "Dandy Furfrou": {
     "id": 676,
@@ -15893,7 +16827,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Furfrou, Heart Furfrou, Star Furfrou, Diamond Furfrou, Debutante Furfrou, Matron Furfrou, Dandy Furfrou, La Reine Furfrou, Kabuki Furfrou, Pharaoh Furfrou",
-    "img": "676-dandy"
+    "img": "676-dandy",
+    "canEvolve": false
   },
   "La Reine Furfrou": {
     "id": 676,
@@ -15910,7 +16845,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Furfrou, Heart Furfrou, Star Furfrou, Diamond Furfrou, Debutante Furfrou, Matron Furfrou, Dandy Furfrou, La Reine Furfrou, Kabuki Furfrou, Pharaoh Furfrou",
-    "img": "676-la-reine"
+    "img": "676-la-reine",
+    "canEvolve": false
   },
   "Kabuki Furfrou": {
     "id": 676,
@@ -15927,7 +16863,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Furfrou, Heart Furfrou, Star Furfrou, Diamond Furfrou, Debutante Furfrou, Matron Furfrou, Dandy Furfrou, La Reine Furfrou, Kabuki Furfrou, Pharaoh Furfrou",
-    "img": "676-kabuki"
+    "img": "676-kabuki",
+    "canEvolve": false
   },
   "Pharaoh Furfrou": {
     "id": 676,
@@ -15944,7 +16881,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "",
     "evolution": "Furfrou, Heart Furfrou, Star Furfrou, Diamond Furfrou, Debutante Furfrou, Matron Furfrou, Dandy Furfrou, La Reine Furfrou, Kabuki Furfrou, Pharaoh Furfrou",
-    "img": "676-pharaoh"
+    "img": "676-pharaoh",
+    "canEvolve": false
   },
   "Espurr": {
     "id": 677,
@@ -15961,7 +16899,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "Own Tempo",
     "evolution": "Espurr, Male Meowstic, Female Meowstic, Mega Meowstic",
-    "img": "677"
+    "img": "677",
+    "canEvolve": true
   },
   "Male Meowstic": {
     "id": 678,
@@ -15978,7 +16917,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Prankster",
     "evolution": "Espurr, Male Meowstic, Female Meowstic, Mega Meowstic",
-    "img": "678"
+    "img": "678",
+    "canEvolve": false
   },
   "Female Meowstic": {
     "id": 678,
@@ -15995,7 +16935,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "Competitive",
     "evolution": "Espurr, Male Meowstic, Female Meowstic, Mega Meowstic",
-    "img": "678-female"
+    "img": "678-female",
+    "canEvolve": false
   },
   "Mega Meowstic": {
     "id": 678,
@@ -16012,7 +16953,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "",
     "evolution": "Espurr, Male Meowstic, Female Meowstic, Mega Meowstic",
-    "img": "678-mega"
+    "img": "678-mega",
+    "canEvolve": false
   },
   "Honedge": {
     "id": 679,
@@ -16029,7 +16971,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "",
     "evolution": "Honedge, Doublade, Shield Aegislash, Blade Aegislash",
-    "img": "679"
+    "img": "679",
+    "canEvolve": true
   },
   "Doublade": {
     "id": 680,
@@ -16046,7 +16989,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "",
     "evolution": "Honedge, Doublade, Shield Aegislash, Blade Aegislash",
-    "img": "680"
+    "img": "680",
+    "canEvolve": true
   },
   "Shield Aegislash": {
     "id": 681,
@@ -16063,7 +17007,8 @@ const POKEMON_DATA = {
     "passive": "Battle Armor",
     "hidden": "",
     "evolution": "Honedge, Doublade, Shield Aegislash, Blade Aegislash",
-    "img": "681"
+    "img": "681",
+    "canEvolve": false
   },
   "Blade Aegislash": {
     "id": 681,
@@ -16080,7 +17025,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "",
     "evolution": "Honedge, Doublade, Shield Aegislash, Blade Aegislash",
-    "img": "681-blade"
+    "img": "681-blade",
+    "canEvolve": false
   },
   "Spritzee": {
     "id": 682,
@@ -16097,7 +17043,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Aroma Veil",
     "evolution": "Spritzee, Aromatisse",
-    "img": "682"
+    "img": "682",
+    "canEvolve": true
   },
   "Aromatisse": {
     "id": 683,
@@ -16114,7 +17061,8 @@ const POKEMON_DATA = {
     "passive": "Fur Coat",
     "hidden": "Aroma Veil",
     "evolution": "Spritzee, Aromatisse",
-    "img": "683"
+    "img": "683",
+    "canEvolve": false
   },
   "Swirlix": {
     "id": 684,
@@ -16131,7 +17079,8 @@ const POKEMON_DATA = {
     "passive": "Ripen",
     "hidden": "Unburden",
     "evolution": "Swirlix, Slurpuff",
-    "img": "684"
+    "img": "684",
+    "canEvolve": true
   },
   "Slurpuff": {
     "id": 685,
@@ -16148,7 +17097,8 @@ const POKEMON_DATA = {
     "passive": "Ripen",
     "hidden": "Unburden",
     "evolution": "Swirlix, Slurpuff",
-    "img": "685"
+    "img": "685",
+    "canEvolve": false
   },
   "Inkay": {
     "id": 686,
@@ -16165,7 +17115,8 @@ const POKEMON_DATA = {
     "passive": "Gooey",
     "hidden": "Infiltrator",
     "evolution": "Inkay, Malamar, Mega Malamar",
-    "img": "686"
+    "img": "686",
+    "canEvolve": true
   },
   "Malamar": {
     "id": 687,
@@ -16182,7 +17133,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "Infiltrator",
     "evolution": "Inkay, Malamar, Mega Malamar",
-    "img": "687"
+    "img": "687",
+    "canEvolve": false
   },
   "Mega Malamar": {
     "id": 687,
@@ -16199,7 +17151,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "",
     "evolution": "Inkay, Malamar, Mega Malamar",
-    "img": "687-mega"
+    "img": "687-mega",
+    "canEvolve": false
   },
   "Binacle": {
     "id": 688,
@@ -16216,7 +17169,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Pickpocket",
     "evolution": "Binacle, Barbaracle, Mega Barbaracle",
-    "img": "688"
+    "img": "688",
+    "canEvolve": true
   },
   "Barbaracle": {
     "id": 689,
@@ -16233,7 +17187,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "Pickpocket",
     "evolution": "Binacle, Barbaracle, Mega Barbaracle",
-    "img": "689"
+    "img": "689",
+    "canEvolve": false
   },
   "Mega Barbaracle": {
     "id": 689,
@@ -16250,7 +17205,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "",
     "evolution": "Binacle, Barbaracle, Mega Barbaracle",
-    "img": "689-mega"
+    "img": "689-mega",
+    "canEvolve": false
   },
   "Skrelp": {
     "id": 690,
@@ -16267,7 +17223,8 @@ const POKEMON_DATA = {
     "passive": "Water Bubble",
     "hidden": "Adaptability",
     "evolution": "Skrelp, Dragalge, Mega Dragalge",
-    "img": "690"
+    "img": "690",
+    "canEvolve": true
   },
   "Dragalge": {
     "id": 691,
@@ -16284,7 +17241,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Chain",
     "hidden": "Adaptability",
     "evolution": "Skrelp, Dragalge, Mega Dragalge",
-    "img": "691"
+    "img": "691",
+    "canEvolve": false
   },
   "Mega Dragalge": {
     "id": 691,
@@ -16301,7 +17259,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Skrelp, Dragalge, Mega Dragalge",
-    "img": "691-mega"
+    "img": "691-mega",
+    "canEvolve": false
   },
   "Clauncher": {
     "id": 692,
@@ -16318,7 +17277,8 @@ const POKEMON_DATA = {
     "passive": "Quick Draw",
     "hidden": "",
     "evolution": "Clauncher, Clawitzer",
-    "img": "692"
+    "img": "692",
+    "canEvolve": true
   },
   "Clawitzer": {
     "id": 693,
@@ -16335,7 +17295,8 @@ const POKEMON_DATA = {
     "passive": "Dragon’s Maw",
     "hidden": "",
     "evolution": "Clauncher, Clawitzer",
-    "img": "693"
+    "img": "693",
+    "canEvolve": false
   },
   "Helioptile": {
     "id": 694,
@@ -16352,7 +17313,8 @@ const POKEMON_DATA = {
     "passive": "Flare Boost",
     "hidden": "Solar Power",
     "evolution": "Helioptile, Heliolisk",
-    "img": "694"
+    "img": "694",
+    "canEvolve": true
   },
   "Heliolisk": {
     "id": 695,
@@ -16369,7 +17331,8 @@ const POKEMON_DATA = {
     "passive": "Flare Boost",
     "hidden": "Solar Power",
     "evolution": "Helioptile, Heliolisk",
-    "img": "695"
+    "img": "695",
+    "canEvolve": false
   },
   "Tyrunt": {
     "id": 696,
@@ -16386,7 +17349,8 @@ const POKEMON_DATA = {
     "passive": "Dragonize",
     "hidden": "Sturdy",
     "evolution": "Tyrunt, Tyrantrum",
-    "img": "696"
+    "img": "696",
+    "canEvolve": true
   },
   "Tyrantrum": {
     "id": 697,
@@ -16403,7 +17367,8 @@ const POKEMON_DATA = {
     "passive": "Dragonize",
     "hidden": "Rock Head",
     "evolution": "Tyrunt, Tyrantrum",
-    "img": "697"
+    "img": "697",
+    "canEvolve": false
   },
   "Amaura": {
     "id": 698,
@@ -16420,7 +17385,8 @@ const POKEMON_DATA = {
     "passive": "Ice Scales",
     "hidden": "Snow Warning",
     "evolution": "Amaura, Aurorus",
-    "img": "698"
+    "img": "698",
+    "canEvolve": true
   },
   "Aurorus": {
     "id": 699,
@@ -16437,7 +17403,8 @@ const POKEMON_DATA = {
     "passive": "Ice Scales",
     "hidden": "Snow Warning",
     "evolution": "Amaura, Aurorus",
-    "img": "699"
+    "img": "699",
+    "canEvolve": false
   },
   "Sylveon": {
     "id": 700,
@@ -16454,7 +17421,8 @@ const POKEMON_DATA = {
     "passive": "Competitive",
     "hidden": "Pixilate",
     "evolution": "Eevee, Partner Eevee, Gigantamax Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon",
-    "img": "700"
+    "img": "700",
+    "canEvolve": false
   },
   "Hawlucha": {
     "id": 701,
@@ -16471,7 +17439,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "Mold Breaker",
     "evolution": "Hawlucha, Mega Hawlucha",
-    "img": "701"
+    "img": "701",
+    "canEvolve": false
   },
   "Mega Hawlucha": {
     "id": 701,
@@ -16488,7 +17457,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "",
     "evolution": "Hawlucha, Mega Hawlucha",
-    "img": "701-mega"
+    "img": "701-mega",
+    "canEvolve": false
   },
   "Dedenne": {
     "id": 702,
@@ -16505,7 +17475,8 @@ const POKEMON_DATA = {
     "passive": "Pixilate",
     "hidden": "Plus",
     "evolution": "Dedenne",
-    "img": "702"
+    "img": "702",
+    "canEvolve": false
   },
   "Carbink": {
     "id": 703,
@@ -16522,7 +17493,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Sturdy",
     "evolution": "Carbink",
-    "img": "703"
+    "img": "703",
+    "canEvolve": false
   },
   "Goomy": {
     "id": 704,
@@ -16539,7 +17511,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Gooey",
     "evolution": "Goomy, Sliggoo, Goodra, Hisui Sliggoo, Hisui Goodra",
-    "img": "704"
+    "img": "704",
+    "canEvolve": true
   },
   "Sliggoo": {
     "id": 705,
@@ -16556,7 +17529,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Gooey",
     "evolution": "Goomy, Sliggoo, Goodra, Hisui Sliggoo, Hisui Goodra",
-    "img": "705"
+    "img": "705",
+    "canEvolve": true
   },
   "Goodra": {
     "id": 706,
@@ -16573,7 +17547,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Gooey",
     "evolution": "Goomy, Sliggoo, Goodra, Hisui Sliggoo, Hisui Goodra",
-    "img": "706"
+    "img": "706",
+    "canEvolve": false
   },
   "Klefki": {
     "id": 707,
@@ -16590,7 +17565,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "Magician",
     "evolution": "Klefki",
-    "img": "707"
+    "img": "707",
+    "canEvolve": false
   },
   "Phantump": {
     "id": 708,
@@ -16607,7 +17583,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Tag",
     "hidden": "Harvest",
     "evolution": "Phantump, Trevenant",
-    "img": "708"
+    "img": "708",
+    "canEvolve": true
   },
   "Trevenant": {
     "id": 709,
@@ -16624,7 +17601,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Tag",
     "hidden": "Harvest",
     "evolution": "Phantump, Trevenant",
-    "img": "709"
+    "img": "709",
+    "canEvolve": false
   },
   "Pumpkaboo": {
     "id": 710,
@@ -16641,7 +17619,8 @@ const POKEMON_DATA = {
     "passive": "Illuminate",
     "hidden": "Insomnia",
     "evolution": "Pumpkaboo, Small Pumpkaboo, Large Pumpkaboo, Jumbo Pumpkaboo, Gourgeist, Small Gourgeist, Large Gourgeist, Jumbo Gourgeist",
-    "img": "710"
+    "img": "710",
+    "canEvolve": true
   },
   "Small Pumpkaboo": {
     "id": 710,
@@ -16658,7 +17637,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Insomnia",
     "evolution": "Pumpkaboo, Small Pumpkaboo, Large Pumpkaboo, Jumbo Pumpkaboo, Gourgeist, Small Gourgeist, Large Gourgeist, Jumbo Gourgeist",
-    "img": "710-small"
+    "img": "710-small",
+    "canEvolve": true
   },
   "Large Pumpkaboo": {
     "id": 710,
@@ -16675,7 +17655,8 @@ const POKEMON_DATA = {
     "passive": "Well-Baked Body",
     "hidden": "Insomnia",
     "evolution": "Pumpkaboo, Small Pumpkaboo, Large Pumpkaboo, Jumbo Pumpkaboo, Gourgeist, Small Gourgeist, Large Gourgeist, Jumbo Gourgeist",
-    "img": "710-large"
+    "img": "710-large",
+    "canEvolve": true
   },
   "Jumbo Pumpkaboo": {
     "id": 710,
@@ -16692,7 +17673,8 @@ const POKEMON_DATA = {
     "passive": "Seed Sower",
     "hidden": "Insomnia",
     "evolution": "Pumpkaboo, Small Pumpkaboo, Large Pumpkaboo, Jumbo Pumpkaboo, Gourgeist, Small Gourgeist, Large Gourgeist, Jumbo Gourgeist",
-    "img": "710-jumbo"
+    "img": "710-jumbo",
+    "canEvolve": true
   },
   "Gourgeist": {
     "id": 711,
@@ -16709,7 +17691,8 @@ const POKEMON_DATA = {
     "passive": "Illuminate",
     "hidden": "Insomnia",
     "evolution": "Pumpkaboo, Small Pumpkaboo, Large Pumpkaboo, Jumbo Pumpkaboo, Gourgeist, Small Gourgeist, Large Gourgeist, Jumbo Gourgeist",
-    "img": "711"
+    "img": "711",
+    "canEvolve": false
   },
   "Small Gourgeist": {
     "id": 711,
@@ -16726,7 +17709,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Insomnia",
     "evolution": "Pumpkaboo, Small Pumpkaboo, Large Pumpkaboo, Jumbo Pumpkaboo, Gourgeist, Small Gourgeist, Large Gourgeist, Jumbo Gourgeist",
-    "img": "711-small"
+    "img": "711-small",
+    "canEvolve": false
   },
   "Large Gourgeist": {
     "id": 711,
@@ -16743,7 +17727,8 @@ const POKEMON_DATA = {
     "passive": "Well-Baked Body",
     "hidden": "Insomnia",
     "evolution": "Pumpkaboo, Small Pumpkaboo, Large Pumpkaboo, Jumbo Pumpkaboo, Gourgeist, Small Gourgeist, Large Gourgeist, Jumbo Gourgeist",
-    "img": "711-large"
+    "img": "711-large",
+    "canEvolve": false
   },
   "Jumbo Gourgeist": {
     "id": 711,
@@ -16760,7 +17745,8 @@ const POKEMON_DATA = {
     "passive": "Seed Sower",
     "hidden": "Insomnia",
     "evolution": "Pumpkaboo, Small Pumpkaboo, Large Pumpkaboo, Jumbo Pumpkaboo, Gourgeist, Small Gourgeist, Large Gourgeist, Jumbo Gourgeist",
-    "img": "711-jumbo"
+    "img": "711-jumbo",
+    "canEvolve": false
   },
   "Bergmite": {
     "id": 712,
@@ -16777,7 +17763,8 @@ const POKEMON_DATA = {
     "passive": "Ice Scales",
     "hidden": "Sturdy",
     "evolution": "Bergmite, Avalugg, Hisui Avalugg",
-    "img": "712"
+    "img": "712",
+    "canEvolve": true
   },
   "Avalugg": {
     "id": 713,
@@ -16794,7 +17781,8 @@ const POKEMON_DATA = {
     "passive": "Ice Scales",
     "hidden": "Sturdy",
     "evolution": "Bergmite, Avalugg, Hisui Avalugg",
-    "img": "713"
+    "img": "713",
+    "canEvolve": false
   },
   "Noibat": {
     "id": 714,
@@ -16811,7 +17799,8 @@ const POKEMON_DATA = {
     "passive": "Cheek Pouch",
     "hidden": "Telepathy",
     "evolution": "Noibat, Noivern",
-    "img": "714"
+    "img": "714",
+    "canEvolve": true
   },
   "Noivern": {
     "id": 715,
@@ -16828,7 +17817,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "Telepathy",
     "evolution": "Noibat, Noivern",
-    "img": "715"
+    "img": "715",
+    "canEvolve": false
   },
   "Neutral Xerneas": {
     "id": 716,
@@ -16845,7 +17835,8 @@ const POKEMON_DATA = {
     "passive": "Harvest",
     "hidden": "",
     "evolution": "Neutral Xerneas, Active Xerneas",
-    "img": "716-neutral"
+    "img": "716-neutral",
+    "canEvolve": false
   },
   "Active Xerneas": {
     "id": 716,
@@ -16862,7 +17853,8 @@ const POKEMON_DATA = {
     "passive": "Harvest",
     "hidden": "",
     "evolution": "Neutral Xerneas, Active Xerneas",
-    "img": "716-active"
+    "img": "716-active",
+    "canEvolve": false
   },
   "Yveltal": {
     "id": 717,
@@ -16879,7 +17871,8 @@ const POKEMON_DATA = {
     "passive": "Soul-Heart",
     "hidden": "",
     "evolution": "Yveltal",
-    "img": "717"
+    "img": "717",
+    "canEvolve": false
   },
   "50% Zygarde": {
     "id": 718,
@@ -16896,7 +17889,8 @@ const POKEMON_DATA = {
     "passive": "Teraform Zero",
     "hidden": "",
     "evolution": "50% Zygarde, 10% Zygarde, Power Construct 50% Zygarde, Power Construct 10% Zygarde, Complete Zygarde, Mega Zygarde",
-    "img": "718"
+    "img": "718",
+    "canEvolve": false
   },
   "10% Zygarde": {
     "id": 718,
@@ -16913,7 +17907,8 @@ const POKEMON_DATA = {
     "passive": "Teraform Zero",
     "hidden": "",
     "evolution": "50% Zygarde, 10% Zygarde, Power Construct 50% Zygarde, Power Construct 10% Zygarde, Complete Zygarde, Mega Zygarde",
-    "img": "718-10"
+    "img": "718-10",
+    "canEvolve": false
   },
   "Power Construct 50% Zygarde": {
     "id": 718,
@@ -16930,7 +17925,8 @@ const POKEMON_DATA = {
     "passive": "Teraform Zero",
     "hidden": "",
     "evolution": "50% Zygarde, 10% Zygarde, Power Construct 50% Zygarde, Power Construct 10% Zygarde, Complete Zygarde, Mega Zygarde",
-    "img": "718"
+    "img": "718",
+    "canEvolve": false
   },
   "Power Construct 10% Zygarde": {
     "id": 718,
@@ -16947,7 +17943,8 @@ const POKEMON_DATA = {
     "passive": "Teraform Zero",
     "hidden": "",
     "evolution": "50% Zygarde, 10% Zygarde, Power Construct 50% Zygarde, Power Construct 10% Zygarde, Complete Zygarde, Mega Zygarde",
-    "img": "718-10"
+    "img": "718-10",
+    "canEvolve": false
   },
   "Complete Zygarde": {
     "id": 718,
@@ -16964,7 +17961,8 @@ const POKEMON_DATA = {
     "passive": "Teraform Zero",
     "hidden": "",
     "evolution": "50% Zygarde, 10% Zygarde, Power Construct 50% Zygarde, Power Construct 10% Zygarde, Complete Zygarde, Mega Zygarde",
-    "img": "718-complete"
+    "img": "718-complete",
+    "canEvolve": false
   },
   "Mega Zygarde": {
     "id": 718,
@@ -16981,7 +17979,8 @@ const POKEMON_DATA = {
     "passive": "Mold Breaker",
     "hidden": "",
     "evolution": "50% Zygarde, 10% Zygarde, Power Construct 50% Zygarde, Power Construct 10% Zygarde, Complete Zygarde, Mega Zygarde",
-    "img": "718-mega"
+    "img": "718-mega",
+    "canEvolve": false
   },
   "Diancie": {
     "id": 719,
@@ -16998,7 +17997,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "",
     "evolution": "Diancie, Mega Diancie",
-    "img": "719"
+    "img": "719",
+    "canEvolve": false
   },
   "Mega Diancie": {
     "id": 719,
@@ -17015,7 +18015,8 @@ const POKEMON_DATA = {
     "passive": "Prism Armor",
     "hidden": "",
     "evolution": "Diancie, Mega Diancie",
-    "img": "719-mega"
+    "img": "719-mega",
+    "canEvolve": false
   },
   "Hoopa": {
     "id": 720,
@@ -17032,7 +18033,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "",
     "evolution": "Hoopa, Unbound Hoopa",
-    "img": "720"
+    "img": "720",
+    "canEvolve": false
   },
   "Unbound Hoopa": {
     "id": 720,
@@ -17049,7 +18051,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "",
     "evolution": "Hoopa, Unbound Hoopa",
-    "img": "720-unbound"
+    "img": "720-unbound",
+    "canEvolve": false
   },
   "Volcanion": {
     "id": 721,
@@ -17066,7 +18069,8 @@ const POKEMON_DATA = {
     "passive": "Neutralizing Gas",
     "hidden": "",
     "evolution": "Volcanion",
-    "img": "721"
+    "img": "721",
+    "canEvolve": false
   },
   "Rowlet": {
     "id": 722,
@@ -17083,7 +18087,8 @@ const POKEMON_DATA = {
     "passive": "Wind Rider",
     "hidden": "Long Reach",
     "evolution": "Rowlet, Dartrix, Decidueye, Hisui Decidueye",
-    "img": "722"
+    "img": "722",
+    "canEvolve": true
   },
   "Dartrix": {
     "id": 723,
@@ -17100,7 +18105,8 @@ const POKEMON_DATA = {
     "passive": "Wind Rider",
     "hidden": "Long Reach",
     "evolution": "Rowlet, Dartrix, Decidueye, Hisui Decidueye",
-    "img": "723"
+    "img": "723",
+    "canEvolve": true
   },
   "Decidueye": {
     "id": 724,
@@ -17117,7 +18123,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "Long Reach",
     "evolution": "Rowlet, Dartrix, Decidueye, Hisui Decidueye",
-    "img": "724"
+    "img": "724",
+    "canEvolve": false
   },
   "Litten": {
     "id": 725,
@@ -17134,7 +18141,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Intimidate",
     "evolution": "Litten, Torracat, Incineroar",
-    "img": "725"
+    "img": "725",
+    "canEvolve": true
   },
   "Torracat": {
     "id": 726,
@@ -17151,7 +18159,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Intimidate",
     "evolution": "Litten, Torracat, Incineroar",
-    "img": "726"
+    "img": "726",
+    "canEvolve": true
   },
   "Incineroar": {
     "id": 727,
@@ -17168,7 +18177,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Intimidate",
     "evolution": "Litten, Torracat, Incineroar",
-    "img": "727"
+    "img": "727",
+    "canEvolve": false
   },
   "Popplio": {
     "id": 728,
@@ -17185,7 +18195,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "Liquid Voice",
     "evolution": "Popplio, Brionne, Primarina",
-    "img": "728"
+    "img": "728",
+    "canEvolve": true
   },
   "Brionne": {
     "id": 729,
@@ -17202,7 +18213,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "Liquid Voice",
     "evolution": "Popplio, Brionne, Primarina",
-    "img": "729"
+    "img": "729",
+    "canEvolve": true
   },
   "Primarina": {
     "id": 730,
@@ -17219,7 +18231,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "Liquid Voice",
     "evolution": "Popplio, Brionne, Primarina",
-    "img": "730"
+    "img": "730",
+    "canEvolve": false
   },
   "Pikipek": {
     "id": 731,
@@ -17236,7 +18249,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "Pickup",
     "evolution": "Pikipek, Trumbeak, Toucannon",
-    "img": "731"
+    "img": "731",
+    "canEvolve": true
   },
   "Trumbeak": {
     "id": 732,
@@ -17253,7 +18267,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "Pickup",
     "evolution": "Pikipek, Trumbeak, Toucannon",
-    "img": "732"
+    "img": "732",
+    "canEvolve": true
   },
   "Toucannon": {
     "id": 733,
@@ -17270,7 +18285,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "Sheer Force",
     "evolution": "Pikipek, Trumbeak, Toucannon",
-    "img": "733"
+    "img": "733",
+    "canEvolve": false
   },
   "Yungoos": {
     "id": 734,
@@ -17287,7 +18303,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Adaptability",
     "evolution": "Yungoos, Gumshoos",
-    "img": "734"
+    "img": "734",
+    "canEvolve": true
   },
   "Gumshoos": {
     "id": 735,
@@ -17304,7 +18321,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Adaptability",
     "evolution": "Yungoos, Gumshoos",
-    "img": "735"
+    "img": "735",
+    "canEvolve": false
   },
   "Grubbin": {
     "id": 736,
@@ -17321,7 +18339,8 @@ const POKEMON_DATA = {
     "passive": "Shield Dust",
     "hidden": "",
     "evolution": "Grubbin, Charjabug, Vikavolt",
-    "img": "736"
+    "img": "736",
+    "canEvolve": true
   },
   "Charjabug": {
     "id": 737,
@@ -17338,7 +18357,8 @@ const POKEMON_DATA = {
     "passive": "Power Spot",
     "hidden": "",
     "evolution": "Grubbin, Charjabug, Vikavolt",
-    "img": "737"
+    "img": "737",
+    "canEvolve": true
   },
   "Vikavolt": {
     "id": 738,
@@ -17355,7 +18375,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "",
     "evolution": "Grubbin, Charjabug, Vikavolt",
-    "img": "738"
+    "img": "738",
+    "canEvolve": false
   },
   "Crabrawler": {
     "id": 739,
@@ -17372,7 +18393,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "Anger Point",
     "evolution": "Crabrawler, Crabominable, Mega Crabominable",
-    "img": "739"
+    "img": "739",
+    "canEvolve": true
   },
   "Crabominable": {
     "id": 740,
@@ -17389,7 +18411,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "Anger Point",
     "evolution": "Crabrawler, Crabominable, Mega Crabominable",
-    "img": "740"
+    "img": "740",
+    "canEvolve": false
   },
   "Mega Crabominable": {
     "id": 740,
@@ -17406,7 +18429,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "",
     "evolution": "Crabrawler, Crabominable, Mega Crabominable",
-    "img": "740-mega"
+    "img": "740-mega",
+    "canEvolve": false
   },
   "Baile Oricorio": {
     "id": 741,
@@ -17423,7 +18447,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Baile Oricorio, Pom-Pom Oricorio, Pau Oricorio, Sensu Oricorio",
-    "img": "741"
+    "img": "741",
+    "canEvolve": false
   },
   "Pom-Pom Oricorio": {
     "id": 741,
@@ -17440,7 +18465,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Baile Oricorio, Pom-Pom Oricorio, Pau Oricorio, Sensu Oricorio",
-    "img": "741-pompom"
+    "img": "741-pompom",
+    "canEvolve": false
   },
   "Pau Oricorio": {
     "id": 741,
@@ -17457,7 +18483,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Baile Oricorio, Pom-Pom Oricorio, Pau Oricorio, Sensu Oricorio",
-    "img": "741-pau"
+    "img": "741-pau",
+    "canEvolve": false
   },
   "Sensu Oricorio": {
     "id": 741,
@@ -17474,7 +18501,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Baile Oricorio, Pom-Pom Oricorio, Pau Oricorio, Sensu Oricorio",
-    "img": "741-sensu"
+    "img": "741-sensu",
+    "canEvolve": false
   },
   "Cutiefly": {
     "id": 742,
@@ -17491,7 +18519,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Sweet Veil",
     "evolution": "Cutiefly, Ribombee",
-    "img": "742"
+    "img": "742",
+    "canEvolve": true
   },
   "Ribombee": {
     "id": 743,
@@ -17508,7 +18537,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Sweet Veil",
     "evolution": "Cutiefly, Ribombee",
-    "img": "743"
+    "img": "743",
+    "canEvolve": false
   },
   "Rockruff": {
     "id": 744,
@@ -17525,7 +18555,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Steadfast",
     "evolution": "Rockruff, Own Tempo Rockruff, Midday Lycanroc, Midnight Lycanroc, Dusk Lycanroc",
-    "img": "744"
+    "img": "744",
+    "canEvolve": true
   },
   "Own Tempo Rockruff": {
     "id": 744,
@@ -17542,7 +18573,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "",
     "evolution": "Rockruff, Own Tempo Rockruff, Midday Lycanroc, Midnight Lycanroc, Dusk Lycanroc",
-    "img": "744"
+    "img": "744",
+    "canEvolve": true
   },
   "Midday Lycanroc": {
     "id": 745,
@@ -17559,7 +18591,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Steadfast",
     "evolution": "Rockruff, Own Tempo Rockruff, Midday Lycanroc, Midnight Lycanroc, Dusk Lycanroc",
-    "img": "745"
+    "img": "745",
+    "canEvolve": false
   },
   "Midnight Lycanroc": {
     "id": 745,
@@ -17576,7 +18609,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "No Guard",
     "evolution": "Rockruff, Own Tempo Rockruff, Midday Lycanroc, Midnight Lycanroc, Dusk Lycanroc",
-    "img": "745-midnight"
+    "img": "745-midnight",
+    "canEvolve": false
   },
   "Dusk Lycanroc": {
     "id": 745,
@@ -17593,7 +18627,8 @@ const POKEMON_DATA = {
     "passive": "Defiant",
     "hidden": "",
     "evolution": "Rockruff, Own Tempo Rockruff, Midday Lycanroc, Midnight Lycanroc, Dusk Lycanroc",
-    "img": "745-dusk"
+    "img": "745-dusk",
+    "canEvolve": false
   },
   "Wishiwashi": {
     "id": 746,
@@ -17610,7 +18645,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "",
     "evolution": "Wishiwashi, School Wishiwashi",
-    "img": "746"
+    "img": "746",
+    "canEvolve": false
   },
   "School Wishiwashi": {
     "id": 746,
@@ -17627,7 +18663,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "",
     "evolution": "Wishiwashi, School Wishiwashi",
-    "img": "746-school"
+    "img": "746-school",
+    "canEvolve": false
   },
   "Mareanie": {
     "id": 747,
@@ -17644,7 +18681,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Debris",
     "hidden": "Regenerator",
     "evolution": "Mareanie, Toxapex",
-    "img": "747"
+    "img": "747",
+    "canEvolve": true
   },
   "Toxapex": {
     "id": 748,
@@ -17661,7 +18699,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Debris",
     "hidden": "Regenerator",
     "evolution": "Mareanie, Toxapex",
-    "img": "748"
+    "img": "748",
+    "canEvolve": false
   },
   "Mudbray": {
     "id": 749,
@@ -17678,7 +18717,8 @@ const POKEMON_DATA = {
     "passive": "Sap Sipper",
     "hidden": "Inner Focus",
     "evolution": "Mudbray, Mudsdale",
-    "img": "749"
+    "img": "749",
+    "canEvolve": true
   },
   "Mudsdale": {
     "id": 750,
@@ -17695,7 +18735,8 @@ const POKEMON_DATA = {
     "passive": "Sap Sipper",
     "hidden": "Inner Focus",
     "evolution": "Mudbray, Mudsdale",
-    "img": "750"
+    "img": "750",
+    "canEvolve": false
   },
   "Dewpider": {
     "id": 751,
@@ -17712,7 +18753,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "Water Absorb",
     "evolution": "Dewpider, Araquanid",
-    "img": "751"
+    "img": "751",
+    "canEvolve": true
   },
   "Araquanid": {
     "id": 752,
@@ -17729,7 +18771,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "Water Absorb",
     "evolution": "Dewpider, Araquanid",
-    "img": "752"
+    "img": "752",
+    "canEvolve": false
   },
   "Fomantis": {
     "id": 753,
@@ -17746,7 +18789,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "Contrary",
     "evolution": "Fomantis, Lurantis",
-    "img": "753"
+    "img": "753",
+    "canEvolve": true
   },
   "Lurantis": {
     "id": 754,
@@ -17763,7 +18807,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "Contrary",
     "evolution": "Fomantis, Lurantis",
-    "img": "754"
+    "img": "754",
+    "canEvolve": false
   },
   "Morelull": {
     "id": 755,
@@ -17780,7 +18825,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Rain Dish",
     "evolution": "Morelull, Shiinotic",
-    "img": "755"
+    "img": "755",
+    "canEvolve": true
   },
   "Shiinotic": {
     "id": 756,
@@ -17797,7 +18843,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Rain Dish",
     "evolution": "Morelull, Shiinotic",
-    "img": "756"
+    "img": "756",
+    "canEvolve": false
   },
   "Salandit": {
     "id": 757,
@@ -17814,7 +18861,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Oblivious",
     "evolution": "Salandit, Salazzle",
-    "img": "757"
+    "img": "757",
+    "canEvolve": true
   },
   "Salazzle": {
     "id": 758,
@@ -17831,7 +18879,8 @@ const POKEMON_DATA = {
     "passive": "Dragon’s Maw",
     "hidden": "Oblivious",
     "evolution": "Salandit, Salazzle",
-    "img": "758"
+    "img": "758",
+    "canEvolve": false
   },
   "Stufful": {
     "id": 759,
@@ -17848,7 +18897,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Cute Charm",
     "evolution": "Stufful, Bewear",
-    "img": "759"
+    "img": "759",
+    "canEvolve": true
   },
   "Bewear": {
     "id": 760,
@@ -17865,7 +18915,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Unnerve",
     "evolution": "Stufful, Bewear",
-    "img": "760"
+    "img": "760",
+    "canEvolve": false
   },
   "Bounsweet": {
     "id": 761,
@@ -17882,7 +18933,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Sweet Veil",
     "evolution": "Bounsweet, Steenee, Tsareena",
-    "img": "761"
+    "img": "761",
+    "canEvolve": true
   },
   "Steenee": {
     "id": 762,
@@ -17899,7 +18951,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Sweet Veil",
     "evolution": "Bounsweet, Steenee, Tsareena",
-    "img": "762"
+    "img": "762",
+    "canEvolve": true
   },
   "Tsareena": {
     "id": 763,
@@ -17916,7 +18969,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Sweet Veil",
     "evolution": "Bounsweet, Steenee, Tsareena",
-    "img": "763"
+    "img": "763",
+    "canEvolve": false
   },
   "Comfey": {
     "id": 764,
@@ -17933,7 +18987,8 @@ const POKEMON_DATA = {
     "passive": "Friend Guard",
     "hidden": "Natural Cure",
     "evolution": "Comfey",
-    "img": "764"
+    "img": "764",
+    "canEvolve": false
   },
   "Oranguru": {
     "id": 765,
@@ -17950,7 +19005,8 @@ const POKEMON_DATA = {
     "passive": "Power Spot",
     "hidden": "Symbiosis",
     "evolution": "Oranguru",
-    "img": "765"
+    "img": "765",
+    "canEvolve": false
   },
   "Passimian": {
     "id": 766,
@@ -17967,7 +19023,8 @@ const POKEMON_DATA = {
     "passive": "Libero",
     "hidden": "Defiant",
     "evolution": "Passimian",
-    "img": "766"
+    "img": "766",
+    "canEvolve": false
   },
   "Wimpod": {
     "id": 767,
@@ -17984,7 +19041,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Run Away",
     "evolution": "Wimpod, Golisopod, Mega Golisopod",
-    "img": "767"
+    "img": "767",
+    "canEvolve": true
   },
   "Golisopod": {
     "id": 768,
@@ -18001,7 +19059,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Anticipation",
     "evolution": "Wimpod, Golisopod, Mega Golisopod",
-    "img": "768"
+    "img": "768",
+    "canEvolve": false
   },
   "Mega Golisopod": {
     "id": 768,
@@ -18018,7 +19077,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "",
     "evolution": "Wimpod, Golisopod, Mega Golisopod",
-    "img": "768-mega"
+    "img": "768-mega",
+    "canEvolve": false
   },
   "Sandygast": {
     "id": 769,
@@ -18035,7 +19095,8 @@ const POKEMON_DATA = {
     "passive": "Sand Spit",
     "hidden": "Sand Veil",
     "evolution": "Sandygast, Palossand",
-    "img": "769"
+    "img": "769",
+    "canEvolve": true
   },
   "Palossand": {
     "id": 770,
@@ -18052,7 +19113,8 @@ const POKEMON_DATA = {
     "passive": "Sand Spit",
     "hidden": "Sand Veil",
     "evolution": "Sandygast, Palossand",
-    "img": "770"
+    "img": "770",
+    "canEvolve": false
   },
   "Pyukumuku": {
     "id": 771,
@@ -18069,7 +19131,8 @@ const POKEMON_DATA = {
     "passive": "Purifying Salt",
     "hidden": "Unaware",
     "evolution": "Pyukumuku",
-    "img": "771"
+    "img": "771",
+    "canEvolve": false
   },
   "Type: Null": {
     "id": 772,
@@ -18086,7 +19149,8 @@ const POKEMON_DATA = {
     "passive": "Clear Body",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "772"
+    "img": "772",
+    "canEvolve": true
   },
   "Normal Silvally": {
     "id": 773,
@@ -18103,7 +19167,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773"
+    "img": "773",
+    "canEvolve": false
   },
   "Fighting Silvally": {
     "id": 773,
@@ -18120,7 +19185,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-fighting"
+    "img": "773-fighting",
+    "canEvolve": false
   },
   "Flying Silvally": {
     "id": 773,
@@ -18137,7 +19203,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-flying"
+    "img": "773-flying",
+    "canEvolve": false
   },
   "Poison Silvally": {
     "id": 773,
@@ -18154,7 +19221,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-poison"
+    "img": "773-poison",
+    "canEvolve": false
   },
   "Ground Silvally": {
     "id": 773,
@@ -18171,7 +19239,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-ground"
+    "img": "773-ground",
+    "canEvolve": false
   },
   "Rock Silvally": {
     "id": 773,
@@ -18188,7 +19257,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-rock"
+    "img": "773-rock",
+    "canEvolve": false
   },
   "Bug Silvally": {
     "id": 773,
@@ -18205,7 +19275,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-bug"
+    "img": "773-bug",
+    "canEvolve": false
   },
   "Ghost Silvally": {
     "id": 773,
@@ -18222,7 +19293,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-ghost"
+    "img": "773-ghost",
+    "canEvolve": false
   },
   "Steel Silvally": {
     "id": 773,
@@ -18239,7 +19311,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-steel"
+    "img": "773-steel",
+    "canEvolve": false
   },
   "Fire Silvally": {
     "id": 773,
@@ -18256,7 +19329,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-fire"
+    "img": "773-fire",
+    "canEvolve": false
   },
   "Water Silvally": {
     "id": 773,
@@ -18273,7 +19347,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-water"
+    "img": "773-water",
+    "canEvolve": false
   },
   "Grass Silvally": {
     "id": 773,
@@ -18290,7 +19365,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-grass"
+    "img": "773-grass",
+    "canEvolve": false
   },
   "Electric Silvally": {
     "id": 773,
@@ -18307,7 +19383,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-electric"
+    "img": "773-electric",
+    "canEvolve": false
   },
   "Psychic Silvally": {
     "id": 773,
@@ -18324,7 +19401,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-psychic"
+    "img": "773-psychic",
+    "canEvolve": false
   },
   "Ice Silvally": {
     "id": 773,
@@ -18341,7 +19419,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-ice"
+    "img": "773-ice",
+    "canEvolve": false
   },
   "Dragon Silvally": {
     "id": 773,
@@ -18358,7 +19437,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-dragon"
+    "img": "773-dragon",
+    "canEvolve": false
   },
   "Dark Silvally": {
     "id": 773,
@@ -18375,7 +19455,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-dark"
+    "img": "773-dark",
+    "canEvolve": false
   },
   "Fairy Silvally": {
     "id": 773,
@@ -18392,7 +19473,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Type: Null, Normal Silvally, Fighting Silvally, Flying Silvally, Poison Silvally, Ground Silvally, Rock Silvally, Bug Silvally, Ghost Silvally, Steel Silvally, Fire Silvally, Water Silvally, Grass Silvally, Electric Silvally, Psychic Silvally, Ice Silvally, Dragon Silvally, Dark Silvally, Fairy Silvally",
-    "img": "773-fairy"
+    "img": "773-fairy",
+    "canEvolve": false
   },
   "Red Meteor Minior": {
     "id": 774,
@@ -18409,7 +19491,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-red-meteor"
+    "img": "774-red-meteor",
+    "canEvolve": false
   },
   "Orange Meteor Minior": {
     "id": 774,
@@ -18426,7 +19509,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-orange-meteor"
+    "img": "774-orange-meteor",
+    "canEvolve": false
   },
   "Yellow Meteor Minior": {
     "id": 774,
@@ -18443,7 +19527,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-yellow-meteor"
+    "img": "774-yellow-meteor",
+    "canEvolve": false
   },
   "Green Meteor Minior": {
     "id": 774,
@@ -18460,7 +19545,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-green-meteor"
+    "img": "774-green-meteor",
+    "canEvolve": false
   },
   "Blue Meteor Minior": {
     "id": 774,
@@ -18477,7 +19563,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-blue-meteor"
+    "img": "774-blue-meteor",
+    "canEvolve": false
   },
   "Indigo Meteor Minior": {
     "id": 774,
@@ -18494,7 +19581,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-indigo-meteor"
+    "img": "774-indigo-meteor",
+    "canEvolve": false
   },
   "Violet Meteor Minior": {
     "id": 774,
@@ -18511,7 +19599,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-violet-meteor"
+    "img": "774-violet-meteor",
+    "canEvolve": false
   },
   "Red Minior": {
     "id": 774,
@@ -18528,7 +19617,8 @@ const POKEMON_DATA = {
     "passive": "Aerilate",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-red"
+    "img": "774-red",
+    "canEvolve": false
   },
   "Orange Minior": {
     "id": 774,
@@ -18545,7 +19635,8 @@ const POKEMON_DATA = {
     "passive": "Aerilate",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-orange"
+    "img": "774-orange",
+    "canEvolve": false
   },
   "Yellow Minior": {
     "id": 774,
@@ -18562,7 +19653,8 @@ const POKEMON_DATA = {
     "passive": "Aerilate",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-yellow"
+    "img": "774-yellow",
+    "canEvolve": false
   },
   "Green Minior": {
     "id": 774,
@@ -18579,7 +19671,8 @@ const POKEMON_DATA = {
     "passive": "Aerilate",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-green"
+    "img": "774-green",
+    "canEvolve": false
   },
   "Blue Minior": {
     "id": 774,
@@ -18596,7 +19689,8 @@ const POKEMON_DATA = {
     "passive": "Aerilate",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-blue"
+    "img": "774-blue",
+    "canEvolve": false
   },
   "Indigo Minior": {
     "id": 774,
@@ -18613,7 +19707,8 @@ const POKEMON_DATA = {
     "passive": "Aerilate",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-indigo"
+    "img": "774-indigo",
+    "canEvolve": false
   },
   "Violet Minior": {
     "id": 774,
@@ -18630,7 +19725,8 @@ const POKEMON_DATA = {
     "passive": "Aerilate",
     "hidden": "",
     "evolution": "Red Meteor Minior, Orange Meteor Minior, Yellow Meteor Minior, Green Meteor Minior, Blue Meteor Minior, Indigo Meteor Minior, Violet Meteor Minior, Red Minior, Orange Minior, Yellow Minior, Green Minior, Blue Minior, Indigo Minior, Violet Minior",
-    "img": "774-violet"
+    "img": "774-violet",
+    "canEvolve": false
   },
   "Komala": {
     "id": 775,
@@ -18647,7 +19743,8 @@ const POKEMON_DATA = {
     "passive": "Guts",
     "hidden": "",
     "evolution": "Komala",
-    "img": "775"
+    "img": "775",
+    "canEvolve": false
   },
   "Turtonator": {
     "id": 776,
@@ -18664,7 +19761,8 @@ const POKEMON_DATA = {
     "passive": "Dauntless Shield",
     "hidden": "",
     "evolution": "Turtonator",
-    "img": "776"
+    "img": "776",
+    "canEvolve": false
   },
   "Togedemaru": {
     "id": 777,
@@ -18681,7 +19779,8 @@ const POKEMON_DATA = {
     "passive": "Cheek Pouch",
     "hidden": "Sturdy",
     "evolution": "Togedemaru",
-    "img": "777"
+    "img": "777",
+    "canEvolve": false
   },
   "Disguised Mimikyu": {
     "id": 778,
@@ -18698,7 +19797,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "",
     "evolution": "Disguised Mimikyu, Busted Mimikyu",
-    "img": "778-disguised"
+    "img": "778-disguised",
+    "canEvolve": false
   },
   "Busted Mimikyu": {
     "id": 778,
@@ -18715,7 +19815,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "",
     "evolution": "Disguised Mimikyu, Busted Mimikyu",
-    "img": "778-busted"
+    "img": "778-busted",
+    "canEvolve": false
   },
   "Bruxish": {
     "id": 779,
@@ -18732,7 +19833,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "Wonder Skin",
     "evolution": "Bruxish",
-    "img": "779"
+    "img": "779",
+    "canEvolve": false
   },
   "Drampa": {
     "id": 780,
@@ -18749,7 +19851,8 @@ const POKEMON_DATA = {
     "passive": "Fluffy",
     "hidden": "Cloud Nine",
     "evolution": "Drampa, Mega Drampa",
-    "img": "780"
+    "img": "780",
+    "canEvolve": false
   },
   "Mega Drampa": {
     "id": 780,
@@ -18766,7 +19869,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "",
     "evolution": "Drampa, Mega Drampa",
-    "img": "780-mega"
+    "img": "780-mega",
+    "canEvolve": false
   },
   "Dhelmise": {
     "id": 781,
@@ -18783,7 +19887,8 @@ const POKEMON_DATA = {
     "passive": "Water Bubble",
     "hidden": "",
     "evolution": "Dhelmise",
-    "img": "781"
+    "img": "781",
+    "canEvolve": false
   },
   "Jangmo-o": {
     "id": 782,
@@ -18800,7 +19905,8 @@ const POKEMON_DATA = {
     "passive": "Dauntless Shield",
     "hidden": "Overcoat",
     "evolution": "Jangmo-o, Hakamo-o, Kommo-o",
-    "img": "782"
+    "img": "782",
+    "canEvolve": true
   },
   "Hakamo-o": {
     "id": 783,
@@ -18817,7 +19923,8 @@ const POKEMON_DATA = {
     "passive": "Dauntless Shield",
     "hidden": "Overcoat",
     "evolution": "Jangmo-o, Hakamo-o, Kommo-o",
-    "img": "783"
+    "img": "783",
+    "canEvolve": true
   },
   "Kommo-o": {
     "id": 784,
@@ -18834,7 +19941,8 @@ const POKEMON_DATA = {
     "passive": "Dauntless Shield",
     "hidden": "Overcoat",
     "evolution": "Jangmo-o, Hakamo-o, Kommo-o",
-    "img": "784"
+    "img": "784",
+    "canEvolve": false
   },
   "Tapu Koko": {
     "id": 785,
@@ -18851,7 +19959,8 @@ const POKEMON_DATA = {
     "passive": "Dauntless Shield",
     "hidden": "Telepathy",
     "evolution": "Tapu Koko",
-    "img": "785"
+    "img": "785",
+    "canEvolve": false
   },
   "Tapu Lele": {
     "id": 786,
@@ -18868,7 +19977,8 @@ const POKEMON_DATA = {
     "passive": "Berserk",
     "hidden": "Telepathy",
     "evolution": "Tapu Lele",
-    "img": "786"
+    "img": "786",
+    "canEvolve": false
   },
   "Tapu Bulu": {
     "id": 787,
@@ -18885,7 +19995,8 @@ const POKEMON_DATA = {
     "passive": "Flower Veil",
     "hidden": "Telepathy",
     "evolution": "Tapu Bulu",
-    "img": "787"
+    "img": "787",
+    "canEvolve": false
   },
   "Tapu Fini": {
     "id": 788,
@@ -18902,7 +20013,8 @@ const POKEMON_DATA = {
     "passive": "Fairy Aura",
     "hidden": "Telepathy",
     "evolution": "Tapu Fini",
-    "img": "788"
+    "img": "788",
+    "canEvolve": false
   },
   "Cosmog": {
     "id": 789,
@@ -18919,7 +20031,8 @@ const POKEMON_DATA = {
     "passive": "Power Spot",
     "hidden": "",
     "evolution": "Cosmog, Cosmoem, Solgaleo, Lunala",
-    "img": "789"
+    "img": "789",
+    "canEvolve": true
   },
   "Cosmoem": {
     "id": 790,
@@ -18936,7 +20049,8 @@ const POKEMON_DATA = {
     "passive": "Power Spot",
     "hidden": "",
     "evolution": "Cosmog, Cosmoem, Solgaleo, Lunala",
-    "img": "790"
+    "img": "790",
+    "canEvolve": true
   },
   "Solgaleo": {
     "id": 791,
@@ -18953,7 +20067,8 @@ const POKEMON_DATA = {
     "passive": "Beast Boost",
     "hidden": "",
     "evolution": "Cosmog, Cosmoem, Solgaleo, Lunala",
-    "img": "791"
+    "img": "791",
+    "canEvolve": false
   },
   "Lunala": {
     "id": 792,
@@ -18970,7 +20085,8 @@ const POKEMON_DATA = {
     "passive": "Beast Boost",
     "hidden": "",
     "evolution": "Cosmog, Cosmoem, Solgaleo, Lunala",
-    "img": "792"
+    "img": "792",
+    "canEvolve": false
   },
   "Nihilego": {
     "id": 793,
@@ -18987,7 +20103,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "",
     "evolution": "Nihilego",
-    "img": "793"
+    "img": "793",
+    "canEvolve": false
   },
   "Buzzwole": {
     "id": 794,
@@ -19004,7 +20121,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "",
     "evolution": "Buzzwole",
-    "img": "794"
+    "img": "794",
+    "canEvolve": false
   },
   "Pheromosa": {
     "id": 795,
@@ -19021,7 +20139,8 @@ const POKEMON_DATA = {
     "passive": "Tinted Lens",
     "hidden": "",
     "evolution": "Pheromosa",
-    "img": "795"
+    "img": "795",
+    "canEvolve": false
   },
   "Xurkitree": {
     "id": 796,
@@ -19038,7 +20157,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "",
     "evolution": "Xurkitree",
-    "img": "796"
+    "img": "796",
+    "canEvolve": false
   },
   "Celesteela": {
     "id": 797,
@@ -19055,7 +20175,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "",
     "evolution": "Celesteela",
-    "img": "797"
+    "img": "797",
+    "canEvolve": false
   },
   "Kartana": {
     "id": 798,
@@ -19072,7 +20193,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "",
     "evolution": "Kartana",
-    "img": "798"
+    "img": "798",
+    "canEvolve": false
   },
   "Guzzlord": {
     "id": 799,
@@ -19089,7 +20211,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "",
     "evolution": "Guzzlord",
-    "img": "799"
+    "img": "799",
+    "canEvolve": false
   },
   "Necrozma": {
     "id": 800,
@@ -19106,7 +20229,8 @@ const POKEMON_DATA = {
     "passive": "Beast Boost",
     "hidden": "",
     "evolution": "Necrozma, Dusk Mane Necrozma, Dawn Wings Necrozma, Ultra Necrozma",
-    "img": "800"
+    "img": "800",
+    "canEvolve": false
   },
   "Dusk Mane Necrozma": {
     "id": 800,
@@ -19123,7 +20247,8 @@ const POKEMON_DATA = {
     "passive": "Full Metal Body",
     "hidden": "",
     "evolution": "Necrozma, Dusk Mane Necrozma, Dawn Wings Necrozma, Ultra Necrozma",
-    "img": "800-dusk-mane"
+    "img": "800-dusk-mane",
+    "canEvolve": false
   },
   "Dawn Wings Necrozma": {
     "id": 800,
@@ -19140,7 +20265,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "",
     "evolution": "Necrozma, Dusk Mane Necrozma, Dawn Wings Necrozma, Ultra Necrozma",
-    "img": "800-dawn-wings"
+    "img": "800-dawn-wings",
+    "canEvolve": false
   },
   "Ultra Necrozma": {
     "id": 800,
@@ -19157,7 +20283,8 @@ const POKEMON_DATA = {
     "passive": "Dazzling",
     "hidden": "",
     "evolution": "Necrozma, Dusk Mane Necrozma, Dawn Wings Necrozma, Ultra Necrozma",
-    "img": "800-ultra"
+    "img": "800-ultra",
+    "canEvolve": false
   },
   "Magearna": {
     "id": 801,
@@ -19174,7 +20301,8 @@ const POKEMON_DATA = {
     "passive": "Mirror Armor",
     "hidden": "",
     "evolution": "Magearna, Original Magearna, Mega Magearna, Mega Original Magearna",
-    "img": "801"
+    "img": "801",
+    "canEvolve": false
   },
   "Original Magearna": {
     "id": 801,
@@ -19191,7 +20319,8 @@ const POKEMON_DATA = {
     "passive": "Mirror Armor",
     "hidden": "",
     "evolution": "Magearna, Original Magearna, Mega Magearna, Mega Original Magearna",
-    "img": "801-original"
+    "img": "801-original",
+    "canEvolve": false
   },
   "Mega Magearna": {
     "id": 801,
@@ -19208,7 +20337,8 @@ const POKEMON_DATA = {
     "passive": "Mirror Armor",
     "hidden": "",
     "evolution": "Magearna, Original Magearna, Mega Magearna, Mega Original Magearna",
-    "img": "801-mega"
+    "img": "801-mega",
+    "canEvolve": false
   },
   "Mega Original Magearna": {
     "id": 801,
@@ -19225,7 +20355,8 @@ const POKEMON_DATA = {
     "passive": "Mirror Armor",
     "hidden": "",
     "evolution": "Magearna, Original Magearna, Mega Magearna, Mega Original Magearna",
-    "img": "801-mega-original"
+    "img": "801-mega-original",
+    "canEvolve": false
   },
   "Marshadow": {
     "id": 802,
@@ -19242,7 +20373,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "",
     "evolution": "Marshadow",
-    "img": "802"
+    "img": "802",
+    "canEvolve": false
   },
   "Poipole": {
     "id": 803,
@@ -19259,7 +20391,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "",
     "evolution": "Poipole, Naganadel",
-    "img": "803"
+    "img": "803",
+    "canEvolve": true
   },
   "Naganadel": {
     "id": 804,
@@ -19276,7 +20409,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "",
     "evolution": "Poipole, Naganadel",
-    "img": "804"
+    "img": "804",
+    "canEvolve": false
   },
   "Stakataka": {
     "id": 805,
@@ -19293,7 +20427,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "",
     "evolution": "Stakataka",
-    "img": "805"
+    "img": "805",
+    "canEvolve": false
   },
   "Blacephalon": {
     "id": 806,
@@ -19310,7 +20445,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "",
     "evolution": "Blacephalon",
-    "img": "806"
+    "img": "806",
+    "canEvolve": false
   },
   "Zeraora": {
     "id": 807,
@@ -19327,7 +20463,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "",
     "evolution": "Zeraora, Mega Zeraora",
-    "img": "807"
+    "img": "807",
+    "canEvolve": false
   },
   "Mega Zeraora": {
     "id": 807,
@@ -19344,7 +20481,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "",
     "evolution": "Zeraora, Mega Zeraora",
-    "img": "807-mega"
+    "img": "807-mega",
+    "canEvolve": false
   },
   "Meltan": {
     "id": 808,
@@ -19361,7 +20499,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "",
     "evolution": "Meltan, Melmetal, Gigantamax Melmetal",
-    "img": "808"
+    "img": "808",
+    "canEvolve": true
   },
   "Melmetal": {
     "id": 809,
@@ -19378,7 +20517,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "",
     "evolution": "Meltan, Melmetal, Gigantamax Melmetal",
-    "img": "809"
+    "img": "809",
+    "canEvolve": false
   },
   "Gigantamax Melmetal": {
     "id": 809,
@@ -19395,7 +20535,8 @@ const POKEMON_DATA = {
     "passive": "Full Metal Body",
     "hidden": "",
     "evolution": "Meltan, Melmetal, Gigantamax Melmetal",
-    "img": "809-gigantamax"
+    "img": "809-gigantamax",
+    "canEvolve": false
   },
   "Grookey": {
     "id": 810,
@@ -19412,7 +20553,8 @@ const POKEMON_DATA = {
     "passive": "Pickpocket",
     "hidden": "Grassy Surge",
     "evolution": "Grookey, Thwackey, Rillaboom, Gigantamax Rillaboom",
-    "img": "810"
+    "img": "810",
+    "canEvolve": true
   },
   "Thwackey": {
     "id": 811,
@@ -19429,7 +20571,8 @@ const POKEMON_DATA = {
     "passive": "Pickpocket",
     "hidden": "Grassy Surge",
     "evolution": "Grookey, Thwackey, Rillaboom, Gigantamax Rillaboom",
-    "img": "811"
+    "img": "811",
+    "canEvolve": true
   },
   "Rillaboom": {
     "id": 812,
@@ -19446,7 +20589,8 @@ const POKEMON_DATA = {
     "passive": "Grass Pelt",
     "hidden": "Grassy Surge",
     "evolution": "Grookey, Thwackey, Rillaboom, Gigantamax Rillaboom",
-    "img": "812"
+    "img": "812",
+    "canEvolve": false
   },
   "Gigantamax Rillaboom": {
     "id": 812,
@@ -19463,7 +20607,8 @@ const POKEMON_DATA = {
     "passive": "Grass Pelt",
     "hidden": "",
     "evolution": "Grookey, Thwackey, Rillaboom, Gigantamax Rillaboom",
-    "img": "812-gigantamax"
+    "img": "812-gigantamax",
+    "canEvolve": false
   },
   "Scorbunny": {
     "id": 813,
@@ -19480,7 +20625,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "Libero",
     "evolution": "Scorbunny, Raboot, Cinderace, Gigantamax Cinderace",
-    "img": "813"
+    "img": "813",
+    "canEvolve": true
   },
   "Raboot": {
     "id": 814,
@@ -19497,7 +20643,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "Libero",
     "evolution": "Scorbunny, Raboot, Cinderace, Gigantamax Cinderace",
-    "img": "814"
+    "img": "814",
+    "canEvolve": true
   },
   "Cinderace": {
     "id": 815,
@@ -19514,7 +20661,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "Libero",
     "evolution": "Scorbunny, Raboot, Cinderace, Gigantamax Cinderace",
-    "img": "815"
+    "img": "815",
+    "canEvolve": false
   },
   "Gigantamax Cinderace": {
     "id": 815,
@@ -19531,7 +20679,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "",
     "evolution": "Scorbunny, Raboot, Cinderace, Gigantamax Cinderace",
-    "img": "815-gigantamax"
+    "img": "815-gigantamax",
+    "canEvolve": false
   },
   "Sobble": {
     "id": 816,
@@ -19548,7 +20697,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "Sniper",
     "evolution": "Sobble, Drizzile, Inteleon, Gigantamax Inteleon",
-    "img": "816"
+    "img": "816",
+    "canEvolve": true
   },
   "Drizzile": {
     "id": 817,
@@ -19565,7 +20715,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "Sniper",
     "evolution": "Sobble, Drizzile, Inteleon, Gigantamax Inteleon",
-    "img": "817"
+    "img": "817",
+    "canEvolve": true
   },
   "Inteleon": {
     "id": 818,
@@ -19582,7 +20733,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "Sniper",
     "evolution": "Sobble, Drizzile, Inteleon, Gigantamax Inteleon",
-    "img": "818"
+    "img": "818",
+    "canEvolve": false
   },
   "Gigantamax Inteleon": {
     "id": 818,
@@ -19599,7 +20751,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "",
     "evolution": "Sobble, Drizzile, Inteleon, Gigantamax Inteleon",
-    "img": "818-gigantamax"
+    "img": "818-gigantamax",
+    "canEvolve": false
   },
   "Skwovet": {
     "id": 819,
@@ -19616,7 +20769,8 @@ const POKEMON_DATA = {
     "passive": "Harvest",
     "hidden": "Gluttony",
     "evolution": "Skwovet, Greedent",
-    "img": "819"
+    "img": "819",
+    "canEvolve": true
   },
   "Greedent": {
     "id": 820,
@@ -19633,7 +20787,8 @@ const POKEMON_DATA = {
     "passive": "Harvest",
     "hidden": "Gluttony",
     "evolution": "Skwovet, Greedent",
-    "img": "820"
+    "img": "820",
+    "canEvolve": false
   },
   "Rookidee": {
     "id": 821,
@@ -19650,7 +20805,8 @@ const POKEMON_DATA = {
     "passive": "Gale Wings",
     "hidden": "Big Pecks",
     "evolution": "Rookidee, Corvisquire, Corviknight, Gigantamax Corviknight",
-    "img": "821"
+    "img": "821",
+    "canEvolve": true
   },
   "Corvisquire": {
     "id": 822,
@@ -19667,7 +20823,8 @@ const POKEMON_DATA = {
     "passive": "Gale Wings",
     "hidden": "Big Pecks",
     "evolution": "Rookidee, Corvisquire, Corviknight, Gigantamax Corviknight",
-    "img": "822"
+    "img": "822",
+    "canEvolve": true
   },
   "Corviknight": {
     "id": 823,
@@ -19684,7 +20841,8 @@ const POKEMON_DATA = {
     "passive": "Iron Barbs",
     "hidden": "Mirror Armor",
     "evolution": "Rookidee, Corvisquire, Corviknight, Gigantamax Corviknight",
-    "img": "823"
+    "img": "823",
+    "canEvolve": false
   },
   "Gigantamax Corviknight": {
     "id": 823,
@@ -19701,7 +20859,8 @@ const POKEMON_DATA = {
     "passive": "Iron Barbs",
     "hidden": "",
     "evolution": "Rookidee, Corvisquire, Corviknight, Gigantamax Corviknight",
-    "img": "823-gigantamax"
+    "img": "823-gigantamax",
+    "canEvolve": false
   },
   "Blipbug": {
     "id": 824,
@@ -19718,7 +20877,8 @@ const POKEMON_DATA = {
     "passive": "Run Away",
     "hidden": "Telepathy",
     "evolution": "Blipbug, Dottler, Orbeetle, Gigantamax Orbeetle",
-    "img": "824"
+    "img": "824",
+    "canEvolve": true
   },
   "Dottler": {
     "id": 825,
@@ -19735,7 +20895,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "Telepathy",
     "evolution": "Blipbug, Dottler, Orbeetle, Gigantamax Orbeetle",
-    "img": "825"
+    "img": "825",
+    "canEvolve": true
   },
   "Orbeetle": {
     "id": 826,
@@ -19752,7 +20913,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "Telepathy",
     "evolution": "Blipbug, Dottler, Orbeetle, Gigantamax Orbeetle",
-    "img": "826"
+    "img": "826",
+    "canEvolve": false
   },
   "Gigantamax Orbeetle": {
     "id": 826,
@@ -19769,7 +20931,8 @@ const POKEMON_DATA = {
     "passive": "Psychic Surge",
     "hidden": "",
     "evolution": "Blipbug, Dottler, Orbeetle, Gigantamax Orbeetle",
-    "img": "826-gigantamax"
+    "img": "826-gigantamax",
+    "canEvolve": false
   },
   "Nickit": {
     "id": 827,
@@ -19786,7 +20949,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "Stakeout",
     "evolution": "Nickit, Thievul",
-    "img": "827"
+    "img": "827",
+    "canEvolve": true
   },
   "Thievul": {
     "id": 828,
@@ -19803,7 +20967,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "Stakeout",
     "evolution": "Nickit, Thievul",
-    "img": "828"
+    "img": "828",
+    "canEvolve": false
   },
   "Gossifleur": {
     "id": 829,
@@ -19820,7 +20985,8 @@ const POKEMON_DATA = {
     "passive": "Seed Sower",
     "hidden": "Effect Spore",
     "evolution": "Gossifleur, Eldegoss",
-    "img": "829"
+    "img": "829",
+    "canEvolve": true
   },
   "Eldegoss": {
     "id": 830,
@@ -19837,7 +21003,8 @@ const POKEMON_DATA = {
     "passive": "Seed Sower",
     "hidden": "Effect Spore",
     "evolution": "Gossifleur, Eldegoss",
-    "img": "830"
+    "img": "830",
+    "canEvolve": false
   },
   "Wooloo": {
     "id": 831,
@@ -19854,7 +21021,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Bulletproof",
     "evolution": "Wooloo, Dubwool",
-    "img": "831"
+    "img": "831",
+    "canEvolve": true
   },
   "Dubwool": {
     "id": 832,
@@ -19871,7 +21039,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Bulletproof",
     "evolution": "Wooloo, Dubwool",
-    "img": "832"
+    "img": "832",
+    "canEvolve": false
   },
   "Chewtle": {
     "id": 833,
@@ -19888,7 +21057,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Swift Swim",
     "evolution": "Chewtle, Drednaw, Gigantamax Drednaw",
-    "img": "833"
+    "img": "833",
+    "canEvolve": true
   },
   "Drednaw": {
     "id": 834,
@@ -19905,7 +21075,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Swift Swim",
     "evolution": "Chewtle, Drednaw, Gigantamax Drednaw",
-    "img": "834"
+    "img": "834",
+    "canEvolve": false
   },
   "Gigantamax Drednaw": {
     "id": 834,
@@ -19922,7 +21093,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "",
     "evolution": "Chewtle, Drednaw, Gigantamax Drednaw",
-    "img": "834-gigantamax"
+    "img": "834-gigantamax",
+    "canEvolve": false
   },
   "Yamper": {
     "id": 835,
@@ -19939,7 +21111,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Rattled",
     "evolution": "Yamper, Boltund",
-    "img": "835"
+    "img": "835",
+    "canEvolve": true
   },
   "Boltund": {
     "id": 836,
@@ -19956,7 +21129,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Competitive",
     "evolution": "Yamper, Boltund",
-    "img": "836"
+    "img": "836",
+    "canEvolve": false
   },
   "Rolycoly": {
     "id": 837,
@@ -19973,7 +21147,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Flash Fire",
     "evolution": "Rolycoly, Carkol, Coalossal, Gigantamax Coalossal",
-    "img": "837"
+    "img": "837",
+    "canEvolve": true
   },
   "Carkol": {
     "id": 838,
@@ -19990,7 +21165,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Flash Fire",
     "evolution": "Rolycoly, Carkol, Coalossal, Gigantamax Coalossal",
-    "img": "838"
+    "img": "838",
+    "canEvolve": true
   },
   "Coalossal": {
     "id": 839,
@@ -20007,7 +21183,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Flash Fire",
     "evolution": "Rolycoly, Carkol, Coalossal, Gigantamax Coalossal",
-    "img": "839"
+    "img": "839",
+    "canEvolve": false
   },
   "Gigantamax Coalossal": {
     "id": 839,
@@ -20024,7 +21201,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "",
     "evolution": "Rolycoly, Carkol, Coalossal, Gigantamax Coalossal",
-    "img": "839-gigantamax"
+    "img": "839-gigantamax",
+    "canEvolve": false
   },
   "Applin": {
     "id": 840,
@@ -20041,7 +21219,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Bulletproof",
     "evolution": "Applin, Flapple, Gigantamax Flapple, Appletun, Gigantamax Appletun, Dipplin, Hydrapple",
-    "img": "840"
+    "img": "840",
+    "canEvolve": true
   },
   "Flapple": {
     "id": 841,
@@ -20058,7 +21237,8 @@ const POKEMON_DATA = {
     "passive": "No Guard",
     "hidden": "Hustle",
     "evolution": "Applin, Flapple, Gigantamax Flapple, Appletun, Gigantamax Appletun, Dipplin, Hydrapple",
-    "img": "841"
+    "img": "841",
+    "canEvolve": false
   },
   "Gigantamax Flapple": {
     "id": 841,
@@ -20075,7 +21255,8 @@ const POKEMON_DATA = {
     "passive": "No Guard",
     "hidden": "",
     "evolution": "Applin, Flapple, Gigantamax Flapple, Appletun, Gigantamax Appletun, Dipplin, Hydrapple",
-    "img": "841-gigantamax"
+    "img": "841-gigantamax",
+    "canEvolve": false
   },
   "Appletun": {
     "id": 842,
@@ -20092,7 +21273,8 @@ const POKEMON_DATA = {
     "passive": "Harvest",
     "hidden": "Thick Fat",
     "evolution": "Applin, Flapple, Gigantamax Flapple, Appletun, Gigantamax Appletun, Dipplin, Hydrapple",
-    "img": "842"
+    "img": "842",
+    "canEvolve": false
   },
   "Gigantamax Appletun": {
     "id": 842,
@@ -20109,7 +21291,8 @@ const POKEMON_DATA = {
     "passive": "Harvest",
     "hidden": "",
     "evolution": "Applin, Flapple, Gigantamax Flapple, Appletun, Gigantamax Appletun, Dipplin, Hydrapple",
-    "img": "842-gigantamax"
+    "img": "842-gigantamax",
+    "canEvolve": false
   },
   "Silicobra": {
     "id": 843,
@@ -20126,7 +21309,8 @@ const POKEMON_DATA = {
     "passive": "Sand Rush",
     "hidden": "Sand Veil",
     "evolution": "Silicobra, Sandaconda, Gigantamax Sandaconda",
-    "img": "843"
+    "img": "843",
+    "canEvolve": true
   },
   "Sandaconda": {
     "id": 844,
@@ -20143,7 +21327,8 @@ const POKEMON_DATA = {
     "passive": "Sand Rush",
     "hidden": "Sand Veil",
     "evolution": "Silicobra, Sandaconda, Gigantamax Sandaconda",
-    "img": "844"
+    "img": "844",
+    "canEvolve": false
   },
   "Gigantamax Sandaconda": {
     "id": 844,
@@ -20160,7 +21345,8 @@ const POKEMON_DATA = {
     "passive": "Sand Rush",
     "hidden": "",
     "evolution": "Silicobra, Sandaconda, Gigantamax Sandaconda",
-    "img": "844-gigantamax"
+    "img": "844-gigantamax",
+    "canEvolve": false
   },
   "Cramorant": {
     "id": 845,
@@ -20177,7 +21363,8 @@ const POKEMON_DATA = {
     "passive": "Lightning Rod",
     "hidden": "",
     "evolution": "Cramorant, Gulping Cramorant, Gorging Cramorant",
-    "img": "845"
+    "img": "845",
+    "canEvolve": false
   },
   "Gulping Cramorant": {
     "id": 845,
@@ -20194,7 +21381,8 @@ const POKEMON_DATA = {
     "passive": "Lightning Rod",
     "hidden": "",
     "evolution": "Cramorant, Gulping Cramorant, Gorging Cramorant",
-    "img": "845-gulping"
+    "img": "845-gulping",
+    "canEvolve": false
   },
   "Gorging Cramorant": {
     "id": 845,
@@ -20211,7 +21399,8 @@ const POKEMON_DATA = {
     "passive": "Lightning Rod",
     "hidden": "",
     "evolution": "Cramorant, Gulping Cramorant, Gorging Cramorant",
-    "img": "845-gorging"
+    "img": "845-gorging",
+    "canEvolve": false
   },
   "Arrokuda": {
     "id": 846,
@@ -20228,7 +21417,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Propeller Tail",
     "evolution": "Arrokuda, Barraskewda",
-    "img": "846"
+    "img": "846",
+    "canEvolve": true
   },
   "Barraskewda": {
     "id": 847,
@@ -20245,7 +21435,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Propeller Tail",
     "evolution": "Arrokuda, Barraskewda",
-    "img": "847"
+    "img": "847",
+    "canEvolve": false
   },
   "Toxel": {
     "id": 848,
@@ -20262,7 +21453,8 @@ const POKEMON_DATA = {
     "passive": "Electric Surge",
     "hidden": "Klutz",
     "evolution": "Toxel, Amped Toxtricity, Low-Key Toxtricity, Gigantamax Toxtricity",
-    "img": "848"
+    "img": "848",
+    "canEvolve": true
   },
   "Amped Toxtricity": {
     "id": 849,
@@ -20279,7 +21471,8 @@ const POKEMON_DATA = {
     "passive": "Electric Surge",
     "hidden": "Technician",
     "evolution": "Toxel, Amped Toxtricity, Low-Key Toxtricity, Gigantamax Toxtricity",
-    "img": "849"
+    "img": "849",
+    "canEvolve": false
   },
   "Low-Key Toxtricity": {
     "id": 849,
@@ -20296,7 +21489,8 @@ const POKEMON_DATA = {
     "passive": "Electric Surge",
     "hidden": "Technician",
     "evolution": "Toxel, Amped Toxtricity, Low-Key Toxtricity, Gigantamax Toxtricity",
-    "img": "849-lowkey"
+    "img": "849-lowkey",
+    "canEvolve": false
   },
   "Gigantamax Toxtricity": {
     "id": 849,
@@ -20313,7 +21507,8 @@ const POKEMON_DATA = {
     "passive": "Electric Surge",
     "hidden": "",
     "evolution": "Toxel, Amped Toxtricity, Low-Key Toxtricity, Gigantamax Toxtricity",
-    "img": "849-gigantamax"
+    "img": "849-gigantamax",
+    "canEvolve": false
   },
   "Sizzlipede": {
     "id": 850,
@@ -20330,7 +21525,8 @@ const POKEMON_DATA = {
     "passive": "Hustle",
     "hidden": "Flame Body",
     "evolution": "Sizzlipede, Centiskorch, Gigantamax Centiskorch",
-    "img": "850"
+    "img": "850",
+    "canEvolve": true
   },
   "Centiskorch": {
     "id": 851,
@@ -20347,7 +21543,8 @@ const POKEMON_DATA = {
     "passive": "Hustle",
     "hidden": "Flame Body",
     "evolution": "Sizzlipede, Centiskorch, Gigantamax Centiskorch",
-    "img": "851"
+    "img": "851",
+    "canEvolve": false
   },
   "Gigantamax Centiskorch": {
     "id": 851,
@@ -20364,7 +21561,8 @@ const POKEMON_DATA = {
     "passive": "Hustle",
     "hidden": "",
     "evolution": "Sizzlipede, Centiskorch, Gigantamax Centiskorch",
-    "img": "851-gigantamax"
+    "img": "851-gigantamax",
+    "canEvolve": false
   },
   "Clobbopus": {
     "id": 852,
@@ -20381,7 +21579,8 @@ const POKEMON_DATA = {
     "passive": "Water Bubble",
     "hidden": "Technician",
     "evolution": "Clobbopus, Grapploct",
-    "img": "852"
+    "img": "852",
+    "canEvolve": true
   },
   "Grapploct": {
     "id": 853,
@@ -20398,7 +21597,8 @@ const POKEMON_DATA = {
     "passive": "Water Bubble",
     "hidden": "Technician",
     "evolution": "Clobbopus, Grapploct",
-    "img": "853"
+    "img": "853",
+    "canEvolve": false
   },
   "Phony Sinistea": {
     "id": 854,
@@ -20415,7 +21615,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Cursed Body",
     "evolution": "Phony Sinistea, Antique Sinistea, Phony Polteageist, Antique Polteageist",
-    "img": "854"
+    "img": "854",
+    "canEvolve": true
   },
   "Antique Sinistea": {
     "id": 854,
@@ -20432,7 +21633,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Cursed Body",
     "evolution": "Phony Sinistea, Antique Sinistea, Phony Polteageist, Antique Polteageist",
-    "img": "854"
+    "img": "854",
+    "canEvolve": true
   },
   "Phony Polteageist": {
     "id": 855,
@@ -20449,7 +21651,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Cursed Body",
     "evolution": "Phony Sinistea, Antique Sinistea, Phony Polteageist, Antique Polteageist",
-    "img": "855"
+    "img": "855",
+    "canEvolve": false
   },
   "Antique Polteageist": {
     "id": 855,
@@ -20466,7 +21669,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Cursed Body",
     "evolution": "Phony Sinistea, Antique Sinistea, Phony Polteageist, Antique Polteageist",
-    "img": "855"
+    "img": "855",
+    "canEvolve": false
   },
   "Hatenna": {
     "id": 856,
@@ -20483,7 +21687,8 @@ const POKEMON_DATA = {
     "passive": "Fairy Aura",
     "hidden": "Magic Bounce",
     "evolution": "Hatenna, Hattrem, Hatterene, Gigantamax Hatterene",
-    "img": "856"
+    "img": "856",
+    "canEvolve": true
   },
   "Hattrem": {
     "id": 857,
@@ -20500,7 +21705,8 @@ const POKEMON_DATA = {
     "passive": "Fairy Aura",
     "hidden": "Magic Bounce",
     "evolution": "Hatenna, Hattrem, Hatterene, Gigantamax Hatterene",
-    "img": "857"
+    "img": "857",
+    "canEvolve": true
   },
   "Hatterene": {
     "id": 858,
@@ -20517,7 +21723,8 @@ const POKEMON_DATA = {
     "passive": "Fairy Aura",
     "hidden": "Magic Bounce",
     "evolution": "Hatenna, Hattrem, Hatterene, Gigantamax Hatterene",
-    "img": "858"
+    "img": "858",
+    "canEvolve": false
   },
   "Gigantamax Hatterene": {
     "id": 858,
@@ -20534,7 +21741,8 @@ const POKEMON_DATA = {
     "passive": "Fairy Aura",
     "hidden": "",
     "evolution": "Hatenna, Hattrem, Hatterene, Gigantamax Hatterene",
-    "img": "858-gigantamax"
+    "img": "858-gigantamax",
+    "canEvolve": false
   },
   "Impidimp": {
     "id": 859,
@@ -20551,7 +21759,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Pickpocket",
     "evolution": "Impidimp, Morgrem, Grimmsnarl, Gigantamax Grimmsnarl",
-    "img": "859"
+    "img": "859",
+    "canEvolve": true
   },
   "Morgrem": {
     "id": 860,
@@ -20568,7 +21777,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Pickpocket",
     "evolution": "Impidimp, Morgrem, Grimmsnarl, Gigantamax Grimmsnarl",
-    "img": "860"
+    "img": "860",
+    "canEvolve": true
   },
   "Grimmsnarl": {
     "id": 861,
@@ -20585,7 +21795,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Pickpocket",
     "evolution": "Impidimp, Morgrem, Grimmsnarl, Gigantamax Grimmsnarl",
-    "img": "861"
+    "img": "861",
+    "canEvolve": false
   },
   "Gigantamax Grimmsnarl": {
     "id": 861,
@@ -20602,7 +21813,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "",
     "evolution": "Impidimp, Morgrem, Grimmsnarl, Gigantamax Grimmsnarl",
-    "img": "861-gigantamax"
+    "img": "861-gigantamax",
+    "canEvolve": false
   },
   "Obstagoon": {
     "id": 862,
@@ -20619,7 +21831,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Defiant",
     "evolution": "Obstagoon, Galar Zigzagoon, Galar Linoone",
-    "img": "862"
+    "img": "862",
+    "canEvolve": false
   },
   "Perrserker": {
     "id": 863,
@@ -20636,7 +21849,8 @@ const POKEMON_DATA = {
     "passive": "Unburden",
     "hidden": "Steely Spirit",
     "evolution": "Perrserker, Galar Meowth",
-    "img": "863"
+    "img": "863",
+    "canEvolve": false
   },
   "Cursola": {
     "id": 864,
@@ -20653,7 +21867,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "Perish Body",
     "evolution": "Cursola, Galar Corsola",
-    "img": "864"
+    "img": "864",
+    "canEvolve": false
   },
   "Sirfetch’d": {
     "id": 865,
@@ -20670,7 +21885,8 @@ const POKEMON_DATA = {
     "passive": "Intrepid Sword",
     "hidden": "Scrappy",
     "evolution": "Sirfetch’d, Galar Farfetch’d",
-    "img": "865"
+    "img": "865",
+    "canEvolve": false
   },
   "Mr. Rime": {
     "id": 866,
@@ -20687,7 +21903,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Ice Body",
     "evolution": "Mr. Mime, Mime Jr., Mr. Rime, Galar Mr. Mime",
-    "img": "866"
+    "img": "866",
+    "canEvolve": false
   },
   "Runerigus": {
     "id": 867,
@@ -20704,7 +21921,8 @@ const POKEMON_DATA = {
     "passive": "Tablets of Ruin",
     "hidden": "",
     "evolution": "Runerigus, Galar Yamask",
-    "img": "867"
+    "img": "867",
+    "canEvolve": false
   },
   "Milcery": {
     "id": 868,
@@ -20721,7 +21939,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Aroma Veil",
     "evolution": "Milcery, Vanilla Cream Alcremie, Ruby Cream Alcremie, Matcha Cream Alcremie, Mint Cream Alcremie, Lemon Cream Alcremie, Salted Cream Alcremie, Ruby Swirl Alcremie, Caramel Swirl Alcremie, Rainbow Swirl Alcremie, Gigantamax Alcremie",
-    "img": "868"
+    "img": "868",
+    "canEvolve": true
   },
   "Vanilla Cream Alcremie": {
     "id": 869,
@@ -20738,7 +21957,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Aroma Veil",
     "evolution": "Milcery, Vanilla Cream Alcremie, Ruby Cream Alcremie, Matcha Cream Alcremie, Mint Cream Alcremie, Lemon Cream Alcremie, Salted Cream Alcremie, Ruby Swirl Alcremie, Caramel Swirl Alcremie, Rainbow Swirl Alcremie, Gigantamax Alcremie",
-    "img": "869"
+    "img": "869",
+    "canEvolve": false
   },
   "Ruby Cream Alcremie": {
     "id": 869,
@@ -20755,7 +21975,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Aroma Veil",
     "evolution": "Milcery, Vanilla Cream Alcremie, Ruby Cream Alcremie, Matcha Cream Alcremie, Mint Cream Alcremie, Lemon Cream Alcremie, Salted Cream Alcremie, Ruby Swirl Alcremie, Caramel Swirl Alcremie, Rainbow Swirl Alcremie, Gigantamax Alcremie",
-    "img": "869-ruby-cream"
+    "img": "869-ruby-cream",
+    "canEvolve": false
   },
   "Matcha Cream Alcremie": {
     "id": 869,
@@ -20772,7 +21993,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Aroma Veil",
     "evolution": "Milcery, Vanilla Cream Alcremie, Ruby Cream Alcremie, Matcha Cream Alcremie, Mint Cream Alcremie, Lemon Cream Alcremie, Salted Cream Alcremie, Ruby Swirl Alcremie, Caramel Swirl Alcremie, Rainbow Swirl Alcremie, Gigantamax Alcremie",
-    "img": "869-matcha-cream"
+    "img": "869-matcha-cream",
+    "canEvolve": false
   },
   "Mint Cream Alcremie": {
     "id": 869,
@@ -20789,7 +22011,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Aroma Veil",
     "evolution": "Milcery, Vanilla Cream Alcremie, Ruby Cream Alcremie, Matcha Cream Alcremie, Mint Cream Alcremie, Lemon Cream Alcremie, Salted Cream Alcremie, Ruby Swirl Alcremie, Caramel Swirl Alcremie, Rainbow Swirl Alcremie, Gigantamax Alcremie",
-    "img": "869-mint-cream"
+    "img": "869-mint-cream",
+    "canEvolve": false
   },
   "Lemon Cream Alcremie": {
     "id": 869,
@@ -20806,7 +22029,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Aroma Veil",
     "evolution": "Milcery, Vanilla Cream Alcremie, Ruby Cream Alcremie, Matcha Cream Alcremie, Mint Cream Alcremie, Lemon Cream Alcremie, Salted Cream Alcremie, Ruby Swirl Alcremie, Caramel Swirl Alcremie, Rainbow Swirl Alcremie, Gigantamax Alcremie",
-    "img": "869-lemon-cream"
+    "img": "869-lemon-cream",
+    "canEvolve": false
   },
   "Salted Cream Alcremie": {
     "id": 869,
@@ -20823,7 +22047,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Aroma Veil",
     "evolution": "Milcery, Vanilla Cream Alcremie, Ruby Cream Alcremie, Matcha Cream Alcremie, Mint Cream Alcremie, Lemon Cream Alcremie, Salted Cream Alcremie, Ruby Swirl Alcremie, Caramel Swirl Alcremie, Rainbow Swirl Alcremie, Gigantamax Alcremie",
-    "img": "869-salted-cream"
+    "img": "869-salted-cream",
+    "canEvolve": false
   },
   "Ruby Swirl Alcremie": {
     "id": 869,
@@ -20840,7 +22065,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Aroma Veil",
     "evolution": "Milcery, Vanilla Cream Alcremie, Ruby Cream Alcremie, Matcha Cream Alcremie, Mint Cream Alcremie, Lemon Cream Alcremie, Salted Cream Alcremie, Ruby Swirl Alcremie, Caramel Swirl Alcremie, Rainbow Swirl Alcremie, Gigantamax Alcremie",
-    "img": "869-ruby-swirl"
+    "img": "869-ruby-swirl",
+    "canEvolve": false
   },
   "Caramel Swirl Alcremie": {
     "id": 869,
@@ -20857,7 +22083,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Aroma Veil",
     "evolution": "Milcery, Vanilla Cream Alcremie, Ruby Cream Alcremie, Matcha Cream Alcremie, Mint Cream Alcremie, Lemon Cream Alcremie, Salted Cream Alcremie, Ruby Swirl Alcremie, Caramel Swirl Alcremie, Rainbow Swirl Alcremie, Gigantamax Alcremie",
-    "img": "869-caramel-swirl"
+    "img": "869-caramel-swirl",
+    "canEvolve": false
   },
   "Rainbow Swirl Alcremie": {
     "id": 869,
@@ -20874,7 +22101,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Aroma Veil",
     "evolution": "Milcery, Vanilla Cream Alcremie, Ruby Cream Alcremie, Matcha Cream Alcremie, Mint Cream Alcremie, Lemon Cream Alcremie, Salted Cream Alcremie, Ruby Swirl Alcremie, Caramel Swirl Alcremie, Rainbow Swirl Alcremie, Gigantamax Alcremie",
-    "img": "869-rainbow-swirl"
+    "img": "869-rainbow-swirl",
+    "canEvolve": false
   },
   "Gigantamax Alcremie": {
     "id": 869,
@@ -20891,7 +22119,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "",
     "evolution": "Milcery, Vanilla Cream Alcremie, Ruby Cream Alcremie, Matcha Cream Alcremie, Mint Cream Alcremie, Lemon Cream Alcremie, Salted Cream Alcremie, Ruby Swirl Alcremie, Caramel Swirl Alcremie, Rainbow Swirl Alcremie, Gigantamax Alcremie",
-    "img": "869-gigantamax"
+    "img": "869-gigantamax",
+    "canEvolve": false
   },
   "Falinks": {
     "id": 870,
@@ -20908,7 +22137,8 @@ const POKEMON_DATA = {
     "passive": "Dauntless Shield",
     "hidden": "Defiant",
     "evolution": "Falinks, Mega Falinks",
-    "img": "870"
+    "img": "870",
+    "canEvolve": false
   },
   "Mega Falinks": {
     "id": 870,
@@ -20925,7 +22155,8 @@ const POKEMON_DATA = {
     "passive": "Dauntless Shield",
     "hidden": "",
     "evolution": "Falinks, Mega Falinks",
-    "img": "870-mega"
+    "img": "870-mega",
+    "canEvolve": false
   },
   "Pincurchin": {
     "id": 871,
@@ -20942,7 +22173,8 @@ const POKEMON_DATA = {
     "passive": "Electromorphosis",
     "hidden": "Electric Surge",
     "evolution": "Pincurchin",
-    "img": "871"
+    "img": "871",
+    "canEvolve": false
   },
   "Snom": {
     "id": 872,
@@ -20959,7 +22191,8 @@ const POKEMON_DATA = {
     "passive": "Snow Warning",
     "hidden": "Ice Scales",
     "evolution": "Snom, Frosmoth",
-    "img": "872"
+    "img": "872",
+    "canEvolve": true
   },
   "Frosmoth": {
     "id": 873,
@@ -20976,7 +22209,8 @@ const POKEMON_DATA = {
     "passive": "Snow Warning",
     "hidden": "Ice Scales",
     "evolution": "Snom, Frosmoth",
-    "img": "873"
+    "img": "873",
+    "canEvolve": false
   },
   "Stonjourner": {
     "id": 874,
@@ -20993,7 +22227,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "",
     "evolution": "Stonjourner",
-    "img": "874"
+    "img": "874",
+    "canEvolve": false
   },
   "Eiscue": {
     "id": 875,
@@ -21010,7 +22245,8 @@ const POKEMON_DATA = {
     "passive": "Ice Scales",
     "hidden": "",
     "evolution": "Eiscue, No Ice Eiscue",
-    "img": "875"
+    "img": "875",
+    "canEvolve": false
   },
   "No Ice Eiscue": {
     "id": 875,
@@ -21027,7 +22263,8 @@ const POKEMON_DATA = {
     "passive": "Ice Scales",
     "hidden": "",
     "evolution": "Eiscue, No Ice Eiscue",
-    "img": "875-no-ice"
+    "img": "875-no-ice",
+    "canEvolve": false
   },
   "Male Indeedee": {
     "id": 876,
@@ -21044,7 +22281,8 @@ const POKEMON_DATA = {
     "passive": "Hospitality",
     "hidden": "Psychic Surge",
     "evolution": "Male Indeedee, Female Indeedee",
-    "img": "876"
+    "img": "876",
+    "canEvolve": false
   },
   "Female Indeedee": {
     "id": 876,
@@ -21061,7 +22299,8 @@ const POKEMON_DATA = {
     "passive": "Friend Guard",
     "hidden": "Psychic Surge",
     "evolution": "Male Indeedee, Female Indeedee",
-    "img": "876-female"
+    "img": "876-female",
+    "canEvolve": false
   },
   "Full Belly Morpeko": {
     "id": 877,
@@ -21078,7 +22317,8 @@ const POKEMON_DATA = {
     "passive": "Moody",
     "hidden": "",
     "evolution": "Full Belly Morpeko, Hangry Morpeko",
-    "img": "877"
+    "img": "877",
+    "canEvolve": false
   },
   "Hangry Morpeko": {
     "id": 877,
@@ -21095,7 +22335,8 @@ const POKEMON_DATA = {
     "passive": "Moody",
     "hidden": "",
     "evolution": "Full Belly Morpeko, Hangry Morpeko",
-    "img": "877-hangry"
+    "img": "877-hangry",
+    "canEvolve": false
   },
   "Cufant": {
     "id": 878,
@@ -21112,7 +22353,8 @@ const POKEMON_DATA = {
     "passive": "Earth Eater",
     "hidden": "Heavy Metal",
     "evolution": "Cufant, Copperajah, Gigantamax Copperajah",
-    "img": "878"
+    "img": "878",
+    "canEvolve": true
   },
   "Copperajah": {
     "id": 879,
@@ -21129,7 +22371,8 @@ const POKEMON_DATA = {
     "passive": "Earth Eater",
     "hidden": "Heavy Metal",
     "evolution": "Cufant, Copperajah, Gigantamax Copperajah",
-    "img": "879"
+    "img": "879",
+    "canEvolve": false
   },
   "Gigantamax Copperajah": {
     "id": 879,
@@ -21146,7 +22389,8 @@ const POKEMON_DATA = {
     "passive": "Earth Eater",
     "hidden": "",
     "evolution": "Cufant, Copperajah, Gigantamax Copperajah",
-    "img": "879-gigantamax"
+    "img": "879-gigantamax",
+    "canEvolve": false
   },
   "Dracozolt": {
     "id": 880,
@@ -21163,7 +22407,8 @@ const POKEMON_DATA = {
     "passive": "No Guard",
     "hidden": "Sand Rush",
     "evolution": "Dracozolt",
-    "img": "880"
+    "img": "880",
+    "canEvolve": false
   },
   "Arctozolt": {
     "id": 881,
@@ -21180,7 +22425,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Slush Rush",
     "evolution": "Arctozolt",
-    "img": "881"
+    "img": "881",
+    "canEvolve": false
   },
   "Dracovish": {
     "id": 882,
@@ -21197,7 +22443,8 @@ const POKEMON_DATA = {
     "passive": "Mold Breaker",
     "hidden": "Sand Rush",
     "evolution": "Dracovish",
-    "img": "882"
+    "img": "882",
+    "canEvolve": false
   },
   "Arctovish": {
     "id": 883,
@@ -21214,7 +22461,8 @@ const POKEMON_DATA = {
     "passive": "Strong Jaw",
     "hidden": "Slush Rush",
     "evolution": "Arctovish",
-    "img": "883"
+    "img": "883",
+    "canEvolve": false
   },
   "Duraludon": {
     "id": 884,
@@ -21231,7 +22479,8 @@ const POKEMON_DATA = {
     "passive": "Filter",
     "hidden": "Stalwart",
     "evolution": "Duraludon, Gigantamax Duraludon, Archaludon",
-    "img": "884"
+    "img": "884",
+    "canEvolve": true
   },
   "Gigantamax Duraludon": {
     "id": 884,
@@ -21248,7 +22497,8 @@ const POKEMON_DATA = {
     "passive": "Filter",
     "hidden": "",
     "evolution": "Duraludon, Gigantamax Duraludon, Archaludon",
-    "img": "884-gigantamax"
+    "img": "884-gigantamax",
+    "canEvolve": true
   },
   "Dreepy": {
     "id": 885,
@@ -21265,7 +22515,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "Cursed Body",
     "evolution": "Dreepy, Drakloak, Dragapult",
-    "img": "885"
+    "img": "885",
+    "canEvolve": true
   },
   "Drakloak": {
     "id": 886,
@@ -21282,7 +22533,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Cursed Body",
     "evolution": "Dreepy, Drakloak, Dragapult",
-    "img": "886"
+    "img": "886",
+    "canEvolve": true
   },
   "Dragapult": {
     "id": 887,
@@ -21299,7 +22551,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Cursed Body",
     "evolution": "Dreepy, Drakloak, Dragapult",
-    "img": "887"
+    "img": "887",
+    "canEvolve": false
   },
   "Zacian": {
     "id": 888,
@@ -21316,7 +22569,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "Zacian, Crowned Zacian",
-    "img": "888"
+    "img": "888",
+    "canEvolve": false
   },
   "Crowned Zacian": {
     "id": 888,
@@ -21333,7 +22587,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "Zacian, Crowned Zacian",
-    "img": "888-crowned"
+    "img": "888-crowned",
+    "canEvolve": false
   },
   "Zamazenta": {
     "id": 889,
@@ -21350,7 +22605,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "Zamazenta, Crowned Zamazenta",
-    "img": "889"
+    "img": "889",
+    "canEvolve": false
   },
   "Crowned Zamazenta": {
     "id": 889,
@@ -21367,7 +22623,8 @@ const POKEMON_DATA = {
     "passive": "Unnerve",
     "hidden": "",
     "evolution": "Zamazenta, Crowned Zamazenta",
-    "img": "889-crowned"
+    "img": "889-crowned",
+    "canEvolve": false
   },
   "Eternatus": {
     "id": 890,
@@ -21384,7 +22641,8 @@ const POKEMON_DATA = {
     "passive": "Neutralizing Gas",
     "hidden": "",
     "evolution": "Eternatus, Eternamax Eternatus",
-    "img": "890"
+    "img": "890",
+    "canEvolve": false
   },
   "Eternamax Eternatus": {
     "id": 890,
@@ -21401,7 +22659,8 @@ const POKEMON_DATA = {
     "passive": "Neutralizing Gas",
     "hidden": "",
     "evolution": "Eternatus, Eternamax Eternatus",
-    "img": "890-eternamax"
+    "img": "890-eternamax",
+    "canEvolve": false
   },
   "Kubfu": {
     "id": 891,
@@ -21418,7 +22677,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "",
     "evolution": "Kubfu, Single Strike Urshifu, Rapid Strike Urshifu, Gigantamax Single Strike Urshifu, Gigantamax Rapid Strike Urshifu",
-    "img": "891"
+    "img": "891",
+    "canEvolve": true
   },
   "Single Strike Urshifu": {
     "id": 892,
@@ -21435,7 +22695,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "",
     "evolution": "Kubfu, Single Strike Urshifu, Rapid Strike Urshifu, Gigantamax Single Strike Urshifu, Gigantamax Rapid Strike Urshifu",
-    "img": "892"
+    "img": "892",
+    "canEvolve": false
   },
   "Rapid Strike Urshifu": {
     "id": 892,
@@ -21452,7 +22713,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "",
     "evolution": "Kubfu, Single Strike Urshifu, Rapid Strike Urshifu, Gigantamax Single Strike Urshifu, Gigantamax Rapid Strike Urshifu",
-    "img": "892-rapid-strike"
+    "img": "892-rapid-strike",
+    "canEvolve": false
   },
   "Gigantamax Single Strike Urshifu": {
     "id": 892,
@@ -21469,7 +22731,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "",
     "evolution": "Kubfu, Single Strike Urshifu, Rapid Strike Urshifu, Gigantamax Single Strike Urshifu, Gigantamax Rapid Strike Urshifu",
-    "img": "892-gigantamax-single"
+    "img": "892-gigantamax-single",
+    "canEvolve": false
   },
   "Gigantamax Rapid Strike Urshifu": {
     "id": 892,
@@ -21486,7 +22749,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "",
     "evolution": "Kubfu, Single Strike Urshifu, Rapid Strike Urshifu, Gigantamax Single Strike Urshifu, Gigantamax Rapid Strike Urshifu",
-    "img": "892-gigantamax-rapid"
+    "img": "892-gigantamax-rapid",
+    "canEvolve": false
   },
   "Zarude": {
     "id": 893,
@@ -21503,7 +22767,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "",
     "evolution": "Zarude, Dada Zarude",
-    "img": "893"
+    "img": "893",
+    "canEvolve": false
   },
   "Dada Zarude": {
     "id": 893,
@@ -21520,7 +22785,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "",
     "evolution": "Zarude, Dada Zarude",
-    "img": "893-dada"
+    "img": "893-dada",
+    "canEvolve": false
   },
   "Regieleki": {
     "id": 894,
@@ -21537,7 +22803,8 @@ const POKEMON_DATA = {
     "passive": "Electric Surge",
     "hidden": "",
     "evolution": "Regieleki",
-    "img": "894"
+    "img": "894",
+    "canEvolve": false
   },
   "Regidrago": {
     "id": 895,
@@ -21554,7 +22821,8 @@ const POKEMON_DATA = {
     "passive": "Multiscale",
     "hidden": "",
     "evolution": "Regidrago",
-    "img": "895"
+    "img": "895",
+    "canEvolve": false
   },
   "Glastrier": {
     "id": 896,
@@ -21571,7 +22839,8 @@ const POKEMON_DATA = {
     "passive": "Filter",
     "hidden": "",
     "evolution": "Glastrier",
-    "img": "896"
+    "img": "896",
+    "canEvolve": false
   },
   "Spectrier": {
     "id": 897,
@@ -21588,7 +22857,8 @@ const POKEMON_DATA = {
     "passive": "Dazzling",
     "hidden": "",
     "evolution": "Spectrier",
-    "img": "897"
+    "img": "897",
+    "canEvolve": false
   },
   "Calyrex": {
     "id": 898,
@@ -21605,7 +22875,8 @@ const POKEMON_DATA = {
     "passive": "Battle Bond",
     "hidden": "",
     "evolution": "Calyrex, Ice Calyrex, Shadow Calyrex",
-    "img": "898"
+    "img": "898",
+    "canEvolve": false
   },
   "Ice Calyrex": {
     "id": 898,
@@ -21622,7 +22893,8 @@ const POKEMON_DATA = {
     "passive": "Filter",
     "hidden": "",
     "evolution": "Calyrex, Ice Calyrex, Shadow Calyrex",
-    "img": "898-ice"
+    "img": "898-ice",
+    "canEvolve": false
   },
   "Shadow Calyrex": {
     "id": 898,
@@ -21639,7 +22911,8 @@ const POKEMON_DATA = {
     "passive": "Dazzling",
     "hidden": "",
     "evolution": "Calyrex, Ice Calyrex, Shadow Calyrex",
-    "img": "898-shadow"
+    "img": "898-shadow",
+    "canEvolve": false
   },
   "Wyrdeer": {
     "id": 899,
@@ -21656,7 +22929,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Sap Sipper",
     "evolution": "Stantler, Wyrdeer",
-    "img": "899"
+    "img": "899",
+    "canEvolve": false
   },
   "Kleavor": {
     "id": 900,
@@ -21673,7 +22947,8 @@ const POKEMON_DATA = {
     "passive": "Weak Armor",
     "hidden": "Sharpness",
     "evolution": "Scyther, Scizor, Mega Scizor, Kleavor",
-    "img": "900"
+    "img": "900",
+    "canEvolve": false
   },
   "Ursaluna": {
     "id": 901,
@@ -21690,7 +22965,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "Unnerve",
     "evolution": "Teddiursa, Ursaring, Ursaluna",
-    "img": "901"
+    "img": "901",
+    "canEvolve": false
   },
   "Male Basculegion": {
     "id": 902,
@@ -21707,7 +22983,8 @@ const POKEMON_DATA = {
     "passive": "Supreme Overlord",
     "hidden": "Mold Breaker",
     "evolution": "Male Basculegion, Female Basculegion, Hisui Basculin",
-    "img": "902"
+    "img": "902",
+    "canEvolve": false
   },
   "Female Basculegion": {
     "id": 902,
@@ -21724,7 +23001,8 @@ const POKEMON_DATA = {
     "passive": "Supreme Overlord",
     "hidden": "Mold Breaker",
     "evolution": "Male Basculegion, Female Basculegion, Hisui Basculin",
-    "img": "902-female"
+    "img": "902-female",
+    "canEvolve": false
   },
   "Sneasler": {
     "id": 903,
@@ -21741,7 +23019,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Poison Touch",
     "evolution": "Sneasler, Hisui Sneasel",
-    "img": "903"
+    "img": "903",
+    "canEvolve": false
   },
   "Overqwil": {
     "id": 904,
@@ -21758,7 +23037,8 @@ const POKEMON_DATA = {
     "passive": "Merciless",
     "hidden": "Intimidate",
     "evolution": "Overqwil, Hisui Qwilfish",
-    "img": "904"
+    "img": "904",
+    "canEvolve": false
   },
   "Incarnate Enamorus": {
     "id": 905,
@@ -21775,7 +23055,8 @@ const POKEMON_DATA = {
     "passive": "Cloud Nine",
     "hidden": "Contrary",
     "evolution": "Incarnate Enamorus, Therian Enamorus",
-    "img": "905-incarnate"
+    "img": "905-incarnate",
+    "canEvolve": false
   },
   "Therian Enamorus": {
     "id": 905,
@@ -21792,7 +23073,8 @@ const POKEMON_DATA = {
     "passive": "Fairy Aura",
     "hidden": "",
     "evolution": "Incarnate Enamorus, Therian Enamorus",
-    "img": "905-therian"
+    "img": "905-therian",
+    "canEvolve": false
   },
   "Sprigatito": {
     "id": 906,
@@ -21809,7 +23091,8 @@ const POKEMON_DATA = {
     "passive": "Pickup",
     "hidden": "Protean",
     "evolution": "Sprigatito, Floragato, Meowscarada",
-    "img": "906"
+    "img": "906",
+    "canEvolve": true
   },
   "Floragato": {
     "id": 907,
@@ -21826,7 +23109,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "Protean",
     "evolution": "Sprigatito, Floragato, Meowscarada",
-    "img": "907"
+    "img": "907",
+    "canEvolve": true
   },
   "Meowscarada": {
     "id": 908,
@@ -21843,7 +23127,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "Protean",
     "evolution": "Sprigatito, Floragato, Meowscarada",
-    "img": "908"
+    "img": "908",
+    "canEvolve": false
   },
   "Fuecoco": {
     "id": 909,
@@ -21860,7 +23145,8 @@ const POKEMON_DATA = {
     "passive": "Flame Body",
     "hidden": "Unaware",
     "evolution": "Fuecoco, Crocalor, Skeledirge",
-    "img": "909"
+    "img": "909",
+    "canEvolve": true
   },
   "Crocalor": {
     "id": 910,
@@ -21877,7 +23163,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "Unaware",
     "evolution": "Fuecoco, Crocalor, Skeledirge",
-    "img": "910"
+    "img": "910",
+    "canEvolve": true
   },
   "Skeledirge": {
     "id": 911,
@@ -21894,7 +23181,8 @@ const POKEMON_DATA = {
     "passive": "Punk Rock",
     "hidden": "Unaware",
     "evolution": "Fuecoco, Crocalor, Skeledirge",
-    "img": "911"
+    "img": "911",
+    "canEvolve": false
   },
   "Quaxly": {
     "id": 912,
@@ -21911,7 +23199,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "Moxie",
     "evolution": "Quaxly, Quaxwell, Quaquaval",
-    "img": "912"
+    "img": "912",
+    "canEvolve": true
   },
   "Quaxwell": {
     "id": 913,
@@ -21928,7 +23217,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "Moxie",
     "evolution": "Quaxly, Quaxwell, Quaquaval",
-    "img": "913"
+    "img": "913",
+    "canEvolve": true
   },
   "Quaquaval": {
     "id": 914,
@@ -21945,7 +23235,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "Moxie",
     "evolution": "Quaxly, Quaxwell, Quaquaval",
-    "img": "914"
+    "img": "914",
+    "canEvolve": false
   },
   "Lechonk": {
     "id": 915,
@@ -21962,7 +23253,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Thick Fat",
     "evolution": "Lechonk, Male Oinkologne, Female Oinkologne",
-    "img": "915"
+    "img": "915",
+    "canEvolve": true
   },
   "Male Oinkologne": {
     "id": 916,
@@ -21979,7 +23271,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Thick Fat",
     "evolution": "Lechonk, Male Oinkologne, Female Oinkologne",
-    "img": "916"
+    "img": "916",
+    "canEvolve": false
   },
   "Female Oinkologne": {
     "id": 916,
@@ -21996,7 +23289,8 @@ const POKEMON_DATA = {
     "passive": "Simple",
     "hidden": "Thick Fat",
     "evolution": "Lechonk, Male Oinkologne, Female Oinkologne",
-    "img": "916-female"
+    "img": "916-female",
+    "canEvolve": false
   },
   "Tarountula": {
     "id": 917,
@@ -22013,7 +23307,8 @@ const POKEMON_DATA = {
     "passive": "Honey Gather",
     "hidden": "Stakeout",
     "evolution": "Tarountula, Spidops",
-    "img": "917"
+    "img": "917",
+    "canEvolve": true
   },
   "Spidops": {
     "id": 918,
@@ -22030,7 +23325,8 @@ const POKEMON_DATA = {
     "passive": "Honey Gather",
     "hidden": "Stakeout",
     "evolution": "Tarountula, Spidops",
-    "img": "918"
+    "img": "918",
+    "canEvolve": false
   },
   "Nymble": {
     "id": 919,
@@ -22047,7 +23343,8 @@ const POKEMON_DATA = {
     "passive": "Technician",
     "hidden": "Tinted Lens",
     "evolution": "Nymble, Lokix",
-    "img": "919"
+    "img": "919",
+    "canEvolve": true
   },
   "Lokix": {
     "id": 920,
@@ -22064,7 +23361,8 @@ const POKEMON_DATA = {
     "passive": "Guts",
     "hidden": "Tinted Lens",
     "evolution": "Nymble, Lokix",
-    "img": "920"
+    "img": "920",
+    "canEvolve": false
   },
   "Pawmi": {
     "id": 921,
@@ -22081,7 +23379,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Iron Fist",
     "evolution": "Pawmi, Pawmo, Pawmot",
-    "img": "921"
+    "img": "921",
+    "canEvolve": true
   },
   "Pawmo": {
     "id": 922,
@@ -22098,7 +23397,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Iron Fist",
     "evolution": "Pawmi, Pawmo, Pawmot",
-    "img": "922"
+    "img": "922",
+    "canEvolve": true
   },
   "Pawmot": {
     "id": 923,
@@ -22115,7 +23415,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Iron Fist",
     "evolution": "Pawmi, Pawmo, Pawmot",
-    "img": "923"
+    "img": "923",
+    "canEvolve": false
   },
   "Tandemaus": {
     "id": 924,
@@ -22132,7 +23433,8 @@ const POKEMON_DATA = {
     "passive": "Friend Guard",
     "hidden": "Own Tempo",
     "evolution": "Tandemaus, Four Maushold, Three Maushold",
-    "img": "924"
+    "img": "924",
+    "canEvolve": true
   },
   "Four Maushold": {
     "id": 925,
@@ -22149,7 +23451,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Technician",
     "evolution": "Tandemaus, Four Maushold, Three Maushold",
-    "img": "925-four"
+    "img": "925-four",
+    "canEvolve": false
   },
   "Three Maushold": {
     "id": 925,
@@ -22166,7 +23469,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Technician",
     "evolution": "Tandemaus, Four Maushold, Three Maushold",
-    "img": "925-three"
+    "img": "925-three",
+    "canEvolve": false
   },
   "Fidough": {
     "id": 926,
@@ -22183,7 +23487,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Klutz",
     "evolution": "Fidough, Dachsbun",
-    "img": "926"
+    "img": "926",
+    "canEvolve": true
   },
   "Dachsbun": {
     "id": 927,
@@ -22200,7 +23505,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Aroma Veil",
     "evolution": "Fidough, Dachsbun",
-    "img": "927"
+    "img": "927",
+    "canEvolve": false
   },
   "Smoliv": {
     "id": 928,
@@ -22217,7 +23523,8 @@ const POKEMON_DATA = {
     "passive": "Ripen",
     "hidden": "Harvest",
     "evolution": "Smoliv, Dolliv, Arboliva",
-    "img": "928"
+    "img": "928",
+    "canEvolve": true
   },
   "Dolliv": {
     "id": 929,
@@ -22234,7 +23541,8 @@ const POKEMON_DATA = {
     "passive": "Ripen",
     "hidden": "Harvest",
     "evolution": "Smoliv, Dolliv, Arboliva",
-    "img": "929"
+    "img": "929",
+    "canEvolve": true
   },
   "Arboliva": {
     "id": 930,
@@ -22251,7 +23559,8 @@ const POKEMON_DATA = {
     "passive": "Ripen",
     "hidden": "Harvest",
     "evolution": "Smoliv, Dolliv, Arboliva",
-    "img": "930"
+    "img": "930",
+    "canEvolve": false
   },
   "Green Plumage Squawkabilly": {
     "id": 931,
@@ -22268,7 +23577,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Guts",
     "evolution": "Green Plumage Squawkabilly, Blue Plumage Squawkabilly, Yellow Plumage Squawkabilly, White Plumage Squawkabilly",
-    "img": "931-green-plumage"
+    "img": "931-green-plumage",
+    "canEvolve": false
   },
   "Blue Plumage Squawkabilly": {
     "id": 931,
@@ -22285,7 +23595,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Guts",
     "evolution": "Green Plumage Squawkabilly, Blue Plumage Squawkabilly, Yellow Plumage Squawkabilly, White Plumage Squawkabilly",
-    "img": "931-blue-plumage"
+    "img": "931-blue-plumage",
+    "canEvolve": false
   },
   "Yellow Plumage Squawkabilly": {
     "id": 931,
@@ -22302,7 +23613,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Sheer Force",
     "evolution": "Green Plumage Squawkabilly, Blue Plumage Squawkabilly, Yellow Plumage Squawkabilly, White Plumage Squawkabilly",
-    "img": "931-yellow-plumage"
+    "img": "931-yellow-plumage",
+    "canEvolve": false
   },
   "White Plumage Squawkabilly": {
     "id": 931,
@@ -22319,7 +23631,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Sheer Force",
     "evolution": "Green Plumage Squawkabilly, Blue Plumage Squawkabilly, Yellow Plumage Squawkabilly, White Plumage Squawkabilly",
-    "img": "931-white-plumage"
+    "img": "931-white-plumage",
+    "canEvolve": false
   },
   "Nacli": {
     "id": 932,
@@ -22336,7 +23649,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Clear Body",
     "evolution": "Nacli, Naclstack, Garganacl",
-    "img": "932"
+    "img": "932",
+    "canEvolve": true
   },
   "Naclstack": {
     "id": 933,
@@ -22353,7 +23667,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Clear Body",
     "evolution": "Nacli, Naclstack, Garganacl",
-    "img": "933"
+    "img": "933",
+    "canEvolve": true
   },
   "Garganacl": {
     "id": 934,
@@ -22370,7 +23685,8 @@ const POKEMON_DATA = {
     "passive": "Solid Rock",
     "hidden": "Clear Body",
     "evolution": "Nacli, Naclstack, Garganacl",
-    "img": "934"
+    "img": "934",
+    "canEvolve": false
   },
   "Charcadet": {
     "id": 935,
@@ -22387,7 +23703,8 @@ const POKEMON_DATA = {
     "passive": "Battle Armor",
     "hidden": "Flame Body",
     "evolution": "Charcadet, Armarouge, Ceruledge",
-    "img": "935"
+    "img": "935",
+    "canEvolve": true
   },
   "Armarouge": {
     "id": 936,
@@ -22404,7 +23721,8 @@ const POKEMON_DATA = {
     "passive": "Prism Armor",
     "hidden": "Weak Armor",
     "evolution": "Charcadet, Armarouge, Ceruledge",
-    "img": "936"
+    "img": "936",
+    "canEvolve": false
   },
   "Ceruledge": {
     "id": 937,
@@ -22421,7 +23739,8 @@ const POKEMON_DATA = {
     "passive": "Prism Armor",
     "hidden": "Weak Armor",
     "evolution": "Charcadet, Armarouge, Ceruledge",
-    "img": "937"
+    "img": "937",
+    "canEvolve": false
   },
   "Tadbulb": {
     "id": 938,
@@ -22438,7 +23757,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "Damp",
     "evolution": "Tadbulb, Bellibolt",
-    "img": "938"
+    "img": "938",
+    "canEvolve": true
   },
   "Bellibolt": {
     "id": 939,
@@ -22455,7 +23775,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "Damp",
     "evolution": "Tadbulb, Bellibolt",
-    "img": "939"
+    "img": "939",
+    "canEvolve": false
   },
   "Wattrel": {
     "id": 940,
@@ -22472,7 +23793,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Competitive",
     "evolution": "Wattrel, Kilowattrel",
-    "img": "940"
+    "img": "940",
+    "canEvolve": true
   },
   "Kilowattrel": {
     "id": 941,
@@ -22489,7 +23811,8 @@ const POKEMON_DATA = {
     "passive": "Sheer Force",
     "hidden": "Competitive",
     "evolution": "Wattrel, Kilowattrel",
-    "img": "941"
+    "img": "941",
+    "canEvolve": false
   },
   "Maschiff": {
     "id": 942,
@@ -22506,7 +23829,8 @@ const POKEMON_DATA = {
     "passive": "Strong Jaw",
     "hidden": "Stakeout",
     "evolution": "Maschiff, Mabosstiff",
-    "img": "942"
+    "img": "942",
+    "canEvolve": true
   },
   "Mabosstiff": {
     "id": 943,
@@ -22523,7 +23847,8 @@ const POKEMON_DATA = {
     "passive": "Strong Jaw",
     "hidden": "Stakeout",
     "evolution": "Maschiff, Mabosstiff",
-    "img": "943"
+    "img": "943",
+    "canEvolve": false
   },
   "Shroodle": {
     "id": 944,
@@ -22540,7 +23865,8 @@ const POKEMON_DATA = {
     "passive": "Corrosion",
     "hidden": "Prankster",
     "evolution": "Shroodle, Grafaiai",
-    "img": "944"
+    "img": "944",
+    "canEvolve": true
   },
   "Grafaiai": {
     "id": 945,
@@ -22557,7 +23883,8 @@ const POKEMON_DATA = {
     "passive": "Corrosion",
     "hidden": "Prankster",
     "evolution": "Shroodle, Grafaiai",
-    "img": "945"
+    "img": "945",
+    "canEvolve": false
   },
   "Bramblin": {
     "id": 946,
@@ -22574,7 +23901,8 @@ const POKEMON_DATA = {
     "passive": "Wandering Spirit",
     "hidden": "Infiltrator",
     "evolution": "Bramblin, Brambleghast",
-    "img": "946"
+    "img": "946",
+    "canEvolve": true
   },
   "Brambleghast": {
     "id": 947,
@@ -22591,7 +23919,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "Infiltrator",
     "evolution": "Bramblin, Brambleghast",
-    "img": "947"
+    "img": "947",
+    "canEvolve": false
   },
   "Toedscool": {
     "id": 948,
@@ -22608,7 +23937,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "",
     "evolution": "Toedscool, Toedscruel",
-    "img": "948"
+    "img": "948",
+    "canEvolve": true
   },
   "Toedscruel": {
     "id": 949,
@@ -22625,7 +23955,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "",
     "evolution": "Toedscool, Toedscruel",
-    "img": "949"
+    "img": "949",
+    "canEvolve": false
   },
   "Klawf": {
     "id": 950,
@@ -22642,7 +23973,8 @@ const POKEMON_DATA = {
     "passive": "Water Absorb",
     "hidden": "Regenerator",
     "evolution": "Klawf",
-    "img": "950"
+    "img": "950",
+    "canEvolve": false
   },
   "Capsakid": {
     "id": 951,
@@ -22659,7 +23991,8 @@ const POKEMON_DATA = {
     "passive": "Flash Fire",
     "hidden": "Klutz",
     "evolution": "Capsakid, Scovillain, Mega Scovillain",
-    "img": "951"
+    "img": "951",
+    "canEvolve": true
   },
   "Scovillain": {
     "id": 952,
@@ -22676,7 +24009,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Moody",
     "evolution": "Capsakid, Scovillain, Mega Scovillain",
-    "img": "952"
+    "img": "952",
+    "canEvolve": false
   },
   "Mega Scovillain": {
     "id": 952,
@@ -22693,7 +24027,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "",
     "evolution": "Capsakid, Scovillain, Mega Scovillain",
-    "img": "952-mega"
+    "img": "952-mega",
+    "canEvolve": false
   },
   "Rellor": {
     "id": 953,
@@ -22710,7 +24045,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Shed Skin",
     "evolution": "Rellor, Rabsca",
-    "img": "953"
+    "img": "953",
+    "canEvolve": true
   },
   "Rabsca": {
     "id": 954,
@@ -22727,7 +24063,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Telepathy",
     "evolution": "Rellor, Rabsca",
-    "img": "954"
+    "img": "954",
+    "canEvolve": false
   },
   "Flittle": {
     "id": 955,
@@ -22744,7 +24081,8 @@ const POKEMON_DATA = {
     "passive": "Dazzling",
     "hidden": "Speed Boost",
     "evolution": "Flittle, Espathra",
-    "img": "955"
+    "img": "955",
+    "canEvolve": true
   },
   "Espathra": {
     "id": 956,
@@ -22761,7 +24099,8 @@ const POKEMON_DATA = {
     "passive": "Dazzling",
     "hidden": "Speed Boost",
     "evolution": "Flittle, Espathra",
-    "img": "956"
+    "img": "956",
+    "canEvolve": false
   },
   "Tinkatink": {
     "id": 957,
@@ -22778,7 +24117,8 @@ const POKEMON_DATA = {
     "passive": "Steelworker",
     "hidden": "Pickpocket",
     "evolution": "Tinkatink, Tinkatuff, Tinkaton",
-    "img": "957"
+    "img": "957",
+    "canEvolve": true
   },
   "Tinkatuff": {
     "id": 958,
@@ -22795,7 +24135,8 @@ const POKEMON_DATA = {
     "passive": "Steelworker",
     "hidden": "Pickpocket",
     "evolution": "Tinkatink, Tinkatuff, Tinkaton",
-    "img": "958"
+    "img": "958",
+    "canEvolve": true
   },
   "Tinkaton": {
     "id": 959,
@@ -22812,7 +24153,8 @@ const POKEMON_DATA = {
     "passive": "Steelworker",
     "hidden": "Pickpocket",
     "evolution": "Tinkatink, Tinkatuff, Tinkaton",
-    "img": "959"
+    "img": "959",
+    "canEvolve": false
   },
   "Wiglett": {
     "id": 960,
@@ -22829,7 +24171,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Sand Veil",
     "evolution": "Wiglett, Wugtrio",
-    "img": "960"
+    "img": "960",
+    "canEvolve": true
   },
   "Wugtrio": {
     "id": 961,
@@ -22846,7 +24189,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Sand Veil",
     "evolution": "Wiglett, Wugtrio",
-    "img": "961"
+    "img": "961",
+    "canEvolve": false
   },
   "Bombirdier": {
     "id": 962,
@@ -22863,7 +24207,8 @@ const POKEMON_DATA = {
     "passive": "Unburden",
     "hidden": "Rocky Payload",
     "evolution": "Bombirdier",
-    "img": "962"
+    "img": "962",
+    "canEvolve": false
   },
   "Finizen": {
     "id": 963,
@@ -22880,7 +24225,8 @@ const POKEMON_DATA = {
     "passive": "Friend Guard",
     "hidden": "",
     "evolution": "Finizen, Zero Palafin, Hero Palafin",
-    "img": "963"
+    "img": "963",
+    "canEvolve": true
   },
   "Zero Palafin": {
     "id": 964,
@@ -22897,7 +24243,8 @@ const POKEMON_DATA = {
     "passive": "Emergency Exit",
     "hidden": "",
     "evolution": "Finizen, Zero Palafin, Hero Palafin",
-    "img": "964-zero"
+    "img": "964-zero",
+    "canEvolve": false
   },
   "Hero Palafin": {
     "id": 964,
@@ -22914,7 +24261,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "",
     "evolution": "Finizen, Zero Palafin, Hero Palafin",
-    "img": "964-hero"
+    "img": "964-hero",
+    "canEvolve": false
   },
   "Varoom": {
     "id": 965,
@@ -22931,7 +24279,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "Slow Start",
     "evolution": "Varoom, Revavroom, Segin Starmobile Revavroom, Schedar Starmobile Revavroom, Navi Starmobile Revavroom, Ruchbah Starmobile Revavroom, Caph Starmobile Revavroom",
-    "img": "965"
+    "img": "965",
+    "canEvolve": true
   },
   "Revavroom": {
     "id": 966,
@@ -22948,7 +24297,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "Filter",
     "evolution": "Varoom, Revavroom, Segin Starmobile Revavroom, Schedar Starmobile Revavroom, Navi Starmobile Revavroom, Ruchbah Starmobile Revavroom, Caph Starmobile Revavroom",
-    "img": "966"
+    "img": "966",
+    "canEvolve": false
   },
   "Segin Starmobile Revavroom": {
     "id": 966,
@@ -22965,7 +24315,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "",
     "evolution": "Varoom, Revavroom, Segin Starmobile Revavroom, Schedar Starmobile Revavroom, Navi Starmobile Revavroom, Ruchbah Starmobile Revavroom, Caph Starmobile Revavroom",
-    "img": "966-segin-starmobile"
+    "img": "966-segin-starmobile",
+    "canEvolve": false
   },
   "Schedar Starmobile Revavroom": {
     "id": 966,
@@ -22982,7 +24333,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "",
     "evolution": "Varoom, Revavroom, Segin Starmobile Revavroom, Schedar Starmobile Revavroom, Navi Starmobile Revavroom, Ruchbah Starmobile Revavroom, Caph Starmobile Revavroom",
-    "img": "966-schedar-starmobile"
+    "img": "966-schedar-starmobile",
+    "canEvolve": false
   },
   "Navi Starmobile Revavroom": {
     "id": 966,
@@ -22999,7 +24351,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Debris",
     "hidden": "",
     "evolution": "Varoom, Revavroom, Segin Starmobile Revavroom, Schedar Starmobile Revavroom, Navi Starmobile Revavroom, Ruchbah Starmobile Revavroom, Caph Starmobile Revavroom",
-    "img": "966-navi-starmobile"
+    "img": "966-navi-starmobile",
+    "canEvolve": false
   },
   "Ruchbah Starmobile Revavroom": {
     "id": 966,
@@ -23016,7 +24369,8 @@ const POKEMON_DATA = {
     "passive": "Misty Surge",
     "hidden": "",
     "evolution": "Varoom, Revavroom, Segin Starmobile Revavroom, Schedar Starmobile Revavroom, Navi Starmobile Revavroom, Ruchbah Starmobile Revavroom, Caph Starmobile Revavroom",
-    "img": "966-ruchbah-starmobile"
+    "img": "966-ruchbah-starmobile",
+    "canEvolve": false
   },
   "Caph Starmobile Revavroom": {
     "id": 966,
@@ -23033,7 +24387,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "",
     "evolution": "Varoom, Revavroom, Segin Starmobile Revavroom, Schedar Starmobile Revavroom, Navi Starmobile Revavroom, Ruchbah Starmobile Revavroom, Caph Starmobile Revavroom",
-    "img": "966-caph-starmobile"
+    "img": "966-caph-starmobile",
+    "canEvolve": false
   },
   "Cyclizar": {
     "id": 967,
@@ -23050,7 +24405,8 @@ const POKEMON_DATA = {
     "passive": "Protean",
     "hidden": "Regenerator",
     "evolution": "Cyclizar",
-    "img": "967"
+    "img": "967",
+    "canEvolve": false
   },
   "Orthworm": {
     "id": 968,
@@ -23067,7 +24423,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Sand Veil",
     "evolution": "Orthworm",
-    "img": "968"
+    "img": "968",
+    "canEvolve": false
   },
   "Glimmet": {
     "id": 969,
@@ -23084,7 +24441,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Corrosion",
     "evolution": "Glimmet, Glimmora, Mega Glimmora",
-    "img": "969"
+    "img": "969",
+    "canEvolve": true
   },
   "Glimmora": {
     "id": 970,
@@ -23101,7 +24459,8 @@ const POKEMON_DATA = {
     "passive": "Tera Shell",
     "hidden": "Corrosion",
     "evolution": "Glimmet, Glimmora, Mega Glimmora",
-    "img": "970"
+    "img": "970",
+    "canEvolve": false
   },
   "Mega Glimmora": {
     "id": 970,
@@ -23118,7 +24477,8 @@ const POKEMON_DATA = {
     "passive": "Tera Shell",
     "hidden": "",
     "evolution": "Glimmet, Glimmora, Mega Glimmora",
-    "img": "970-mega"
+    "img": "970-mega",
+    "canEvolve": false
   },
   "Greavard": {
     "id": 971,
@@ -23135,7 +24495,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Fluffy",
     "evolution": "Greavard, Houndstone",
-    "img": "971"
+    "img": "971",
+    "canEvolve": true
   },
   "Houndstone": {
     "id": 972,
@@ -23152,7 +24513,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Fluffy",
     "evolution": "Greavard, Houndstone",
-    "img": "972"
+    "img": "972",
+    "canEvolve": false
   },
   "Flamigo": {
     "id": 973,
@@ -23169,7 +24531,8 @@ const POKEMON_DATA = {
     "passive": "Moxie",
     "hidden": "Costar",
     "evolution": "Flamigo",
-    "img": "973"
+    "img": "973",
+    "canEvolve": false
   },
   "Cetoddle": {
     "id": 974,
@@ -23186,7 +24549,8 @@ const POKEMON_DATA = {
     "passive": "Refrigerate",
     "hidden": "Sheer Force",
     "evolution": "Cetoddle, Cetitan",
-    "img": "974"
+    "img": "974",
+    "canEvolve": true
   },
   "Cetitan": {
     "id": 975,
@@ -23203,7 +24567,8 @@ const POKEMON_DATA = {
     "passive": "Refrigerate",
     "hidden": "Sheer Force",
     "evolution": "Cetoddle, Cetitan",
-    "img": "975"
+    "img": "975",
+    "canEvolve": false
   },
   "Veluza": {
     "id": 976,
@@ -23220,7 +24585,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "Sharpness",
     "evolution": "Veluza",
-    "img": "976"
+    "img": "976",
+    "canEvolve": false
   },
   "Dondozo": {
     "id": 977,
@@ -23237,7 +24603,8 @@ const POKEMON_DATA = {
     "passive": "Dragon’s Maw",
     "hidden": "Water Veil",
     "evolution": "Dondozo",
-    "img": "977"
+    "img": "977",
+    "canEvolve": false
   },
   "Curly Tatsugiri": {
     "id": 978,
@@ -23254,7 +24621,8 @@ const POKEMON_DATA = {
     "passive": "Friend Guard",
     "hidden": "Storm Drain",
     "evolution": "Curly Tatsugiri, Droopy Tatsugiri, Stretchy Tatsugiri, Mega Curly Tatsugiri, Mega Droopy Tatsugiri, Mega Stretchy Tatsugiri",
-    "img": "978-curly"
+    "img": "978-curly",
+    "canEvolve": false
   },
   "Droopy Tatsugiri": {
     "id": 978,
@@ -23271,7 +24639,8 @@ const POKEMON_DATA = {
     "passive": "Friend Guard",
     "hidden": "Storm Drain",
     "evolution": "Curly Tatsugiri, Droopy Tatsugiri, Stretchy Tatsugiri, Mega Curly Tatsugiri, Mega Droopy Tatsugiri, Mega Stretchy Tatsugiri",
-    "img": "978-droopy"
+    "img": "978-droopy",
+    "canEvolve": false
   },
   "Stretchy Tatsugiri": {
     "id": 978,
@@ -23288,7 +24657,8 @@ const POKEMON_DATA = {
     "passive": "Friend Guard",
     "hidden": "Storm Drain",
     "evolution": "Curly Tatsugiri, Droopy Tatsugiri, Stretchy Tatsugiri, Mega Curly Tatsugiri, Mega Droopy Tatsugiri, Mega Stretchy Tatsugiri",
-    "img": "978-stretchy"
+    "img": "978-stretchy",
+    "canEvolve": false
   },
   "Mega Curly Tatsugiri": {
     "id": 978,
@@ -23305,7 +24675,8 @@ const POKEMON_DATA = {
     "passive": "Supreme Overlord",
     "hidden": "",
     "evolution": "Curly Tatsugiri, Droopy Tatsugiri, Stretchy Tatsugiri, Mega Curly Tatsugiri, Mega Droopy Tatsugiri, Mega Stretchy Tatsugiri",
-    "img": "978-mega-curly"
+    "img": "978-mega-curly",
+    "canEvolve": false
   },
   "Mega Droopy Tatsugiri": {
     "id": 978,
@@ -23322,7 +24693,8 @@ const POKEMON_DATA = {
     "passive": "Supreme Overlord",
     "hidden": "",
     "evolution": "Curly Tatsugiri, Droopy Tatsugiri, Stretchy Tatsugiri, Mega Curly Tatsugiri, Mega Droopy Tatsugiri, Mega Stretchy Tatsugiri",
-    "img": "978-mega-droopy"
+    "img": "978-mega-droopy",
+    "canEvolve": false
   },
   "Mega Stretchy Tatsugiri": {
     "id": 978,
@@ -23339,7 +24711,8 @@ const POKEMON_DATA = {
     "passive": "Supreme Overlord",
     "hidden": "",
     "evolution": "Curly Tatsugiri, Droopy Tatsugiri, Stretchy Tatsugiri, Mega Curly Tatsugiri, Mega Droopy Tatsugiri, Mega Stretchy Tatsugiri",
-    "img": "978-mega-stretchy"
+    "img": "978-mega-stretchy",
+    "canEvolve": false
   },
   "Annihilape": {
     "id": 979,
@@ -23356,7 +24729,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "Defiant",
     "evolution": "Mankey, Primeape, Annihilape",
-    "img": "979"
+    "img": "979",
+    "canEvolve": false
   },
   "Clodsire": {
     "id": 980,
@@ -23373,7 +24747,8 @@ const POKEMON_DATA = {
     "passive": "Thick Fat",
     "hidden": "Unaware",
     "evolution": "Clodsire, Paldea Wooper",
-    "img": "980"
+    "img": "980",
+    "canEvolve": false
   },
   "Farigiraf": {
     "id": 981,
@@ -23390,7 +24765,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Sap Sipper",
     "evolution": "Girafarig, Farigiraf",
-    "img": "981"
+    "img": "981",
+    "canEvolve": false
   },
   "Two-Segment Dudunsparce": {
     "id": 982,
@@ -23407,7 +24783,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Rattled",
     "evolution": "Dunsparce, Two-Segment Dudunsparce, Three-Segment Dudunsparce",
-    "img": "982"
+    "img": "982",
+    "canEvolve": false
   },
   "Three-Segment Dudunsparce": {
     "id": 982,
@@ -23424,7 +24801,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "Rattled",
     "evolution": "Dunsparce, Two-Segment Dudunsparce, Three-Segment Dudunsparce",
-    "img": "982-three-segment"
+    "img": "982-three-segment",
+    "canEvolve": false
   },
   "Kingambit": {
     "id": 983,
@@ -23441,7 +24819,8 @@ const POKEMON_DATA = {
     "passive": "Sword of Ruin",
     "hidden": "Pressure",
     "evolution": "Pawniard, Bisharp, Kingambit",
-    "img": "983"
+    "img": "983",
+    "canEvolve": false
   },
   "Great Tusk": {
     "id": 984,
@@ -23458,7 +24837,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "",
     "evolution": "Great Tusk",
-    "img": "984"
+    "img": "984",
+    "canEvolve": false
   },
   "Scream Tail": {
     "id": 985,
@@ -23475,7 +24855,8 @@ const POKEMON_DATA = {
     "passive": "Unaware",
     "hidden": "",
     "evolution": "Scream Tail",
-    "img": "985"
+    "img": "985",
+    "canEvolve": false
   },
   "Brute Bonnet": {
     "id": 986,
@@ -23492,7 +24873,8 @@ const POKEMON_DATA = {
     "passive": "Chlorophyll",
     "hidden": "",
     "evolution": "Brute Bonnet",
-    "img": "986"
+    "img": "986",
+    "canEvolve": false
   },
   "Flutter Mane": {
     "id": 987,
@@ -23509,7 +24891,8 @@ const POKEMON_DATA = {
     "passive": "Dazzling",
     "hidden": "",
     "evolution": "Flutter Mane",
-    "img": "987"
+    "img": "987",
+    "canEvolve": false
   },
   "Slither Wing": {
     "id": 988,
@@ -23526,7 +24909,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "",
     "evolution": "Slither Wing",
-    "img": "988"
+    "img": "988",
+    "canEvolve": false
   },
   "Sandy Shocks": {
     "id": 989,
@@ -23543,7 +24927,8 @@ const POKEMON_DATA = {
     "passive": "Electric Surge",
     "hidden": "",
     "evolution": "Sandy Shocks",
-    "img": "989"
+    "img": "989",
+    "canEvolve": false
   },
   "Iron Treads": {
     "id": 990,
@@ -23560,7 +24945,8 @@ const POKEMON_DATA = {
     "passive": "Dauntless Shield",
     "hidden": "",
     "evolution": "Iron Treads",
-    "img": "990"
+    "img": "990",
+    "canEvolve": false
   },
   "Iron Bundle": {
     "id": 991,
@@ -23577,7 +24963,8 @@ const POKEMON_DATA = {
     "passive": "Snow Warning",
     "hidden": "",
     "evolution": "Iron Bundle",
-    "img": "991"
+    "img": "991",
+    "canEvolve": false
   },
   "Iron Hands": {
     "id": 992,
@@ -23594,7 +24981,8 @@ const POKEMON_DATA = {
     "passive": "Iron Fist",
     "hidden": "",
     "evolution": "Iron Hands",
-    "img": "992"
+    "img": "992",
+    "canEvolve": false
   },
   "Iron Jugulis": {
     "id": 993,
@@ -23611,7 +24999,8 @@ const POKEMON_DATA = {
     "passive": "Lightning Rod",
     "hidden": "",
     "evolution": "Iron Jugulis",
-    "img": "993"
+    "img": "993",
+    "canEvolve": false
   },
   "Iron Moth": {
     "id": 994,
@@ -23628,7 +25017,8 @@ const POKEMON_DATA = {
     "passive": "Levitate",
     "hidden": "",
     "evolution": "Iron Moth",
-    "img": "994"
+    "img": "994",
+    "canEvolve": false
   },
   "Iron Thorns": {
     "id": 995,
@@ -23645,7 +25035,8 @@ const POKEMON_DATA = {
     "passive": "Sand Stream",
     "hidden": "",
     "evolution": "Iron Thorns",
-    "img": "995"
+    "img": "995",
+    "canEvolve": false
   },
   "Frigibax": {
     "id": 996,
@@ -23662,7 +25053,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "Ice Body",
     "evolution": "Frigibax, Arctibax, Baxcalibur, Mega Baxcalibur",
-    "img": "996"
+    "img": "996",
+    "canEvolve": true
   },
   "Arctibax": {
     "id": 997,
@@ -23679,7 +25071,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "Ice Body",
     "evolution": "Frigibax, Arctibax, Baxcalibur, Mega Baxcalibur",
-    "img": "997"
+    "img": "997",
+    "canEvolve": true
   },
   "Baxcalibur": {
     "id": 998,
@@ -23696,7 +25089,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "Ice Body",
     "evolution": "Frigibax, Arctibax, Baxcalibur, Mega Baxcalibur",
-    "img": "998"
+    "img": "998",
+    "canEvolve": false
   },
   "Mega Baxcalibur": {
     "id": 998,
@@ -23713,7 +25107,8 @@ const POKEMON_DATA = {
     "passive": "Heatproof",
     "hidden": "",
     "evolution": "Frigibax, Arctibax, Baxcalibur, Mega Baxcalibur",
-    "img": "998-mega"
+    "img": "998-mega",
+    "canEvolve": false
   },
   "Chest Gimmighoul": {
     "id": 999,
@@ -23730,7 +25125,8 @@ const POKEMON_DATA = {
     "passive": "Honey Gather",
     "hidden": "",
     "evolution": "Chest Gimmighoul, Roaming Gimmighoul, Gholdengo",
-    "img": "999"
+    "img": "999",
+    "canEvolve": true
   },
   "Roaming Gimmighoul": {
     "id": 999,
@@ -23747,7 +25143,8 @@ const POKEMON_DATA = {
     "passive": "Honey Gather",
     "hidden": "",
     "evolution": "Chest Gimmighoul, Roaming Gimmighoul, Gholdengo",
-    "img": "999-roaming"
+    "img": "999-roaming",
+    "canEvolve": true
   },
   "Gholdengo": {
     "id": 1000,
@@ -23764,7 +25161,8 @@ const POKEMON_DATA = {
     "passive": "Honey Gather",
     "hidden": "",
     "evolution": "Chest Gimmighoul, Roaming Gimmighoul, Gholdengo",
-    "img": "1000"
+    "img": "1000",
+    "canEvolve": false
   },
   "Wo-Chien": {
     "id": 1001,
@@ -23781,7 +25179,8 @@ const POKEMON_DATA = {
     "passive": "Vessel of Ruin",
     "hidden": "",
     "evolution": "Wo-Chien",
-    "img": "1001"
+    "img": "1001",
+    "canEvolve": false
   },
   "Chien-Pao": {
     "id": 1002,
@@ -23798,7 +25197,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "",
     "evolution": "Chien-Pao",
-    "img": "1002"
+    "img": "1002",
+    "canEvolve": false
   },
   "Ting-Lu": {
     "id": 1003,
@@ -23815,7 +25215,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "",
     "evolution": "Ting-Lu",
-    "img": "1003"
+    "img": "1003",
+    "canEvolve": false
   },
   "Chi-Yu": {
     "id": 1004,
@@ -23832,7 +25233,8 @@ const POKEMON_DATA = {
     "passive": "Berserk",
     "hidden": "",
     "evolution": "Chi-Yu",
-    "img": "1004"
+    "img": "1004",
+    "canEvolve": false
   },
   "Roaring Moon": {
     "id": 1005,
@@ -23849,7 +25251,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "",
     "evolution": "Roaring Moon",
-    "img": "1005"
+    "img": "1005",
+    "canEvolve": false
   },
   "Iron Valiant": {
     "id": 1006,
@@ -23866,7 +25269,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "",
     "evolution": "Iron Valiant",
-    "img": "1006"
+    "img": "1006",
+    "canEvolve": false
   },
   "Koraidon": {
     "id": 1007,
@@ -23883,7 +25287,8 @@ const POKEMON_DATA = {
     "passive": "Thermal Exchange",
     "hidden": "",
     "evolution": "Koraidon",
-    "img": "1007-apex-build"
+    "img": "1007-apex-build",
+    "canEvolve": false
   },
   "Miraidon": {
     "id": 1008,
@@ -23900,7 +25305,8 @@ const POKEMON_DATA = {
     "passive": "Compound Eyes",
     "hidden": "",
     "evolution": "Miraidon",
-    "img": "1008-ultimate-mode"
+    "img": "1008-ultimate-mode",
+    "canEvolve": false
   },
   "Walking Wake": {
     "id": 1009,
@@ -23917,7 +25323,8 @@ const POKEMON_DATA = {
     "passive": "Beast Boost",
     "hidden": "",
     "evolution": "Walking Wake",
-    "img": "1009"
+    "img": "1009",
+    "canEvolve": false
   },
   "Iron Leaves": {
     "id": 1010,
@@ -23934,7 +25341,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "",
     "evolution": "Iron Leaves",
-    "img": "1010"
+    "img": "1010",
+    "canEvolve": false
   },
   "Dipplin": {
     "id": 1011,
@@ -23951,7 +25359,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Sticky Hold",
     "evolution": "Applin, Flapple, Gigantamax Flapple, Appletun, Gigantamax Appletun, Dipplin, Hydrapple",
-    "img": "1011"
+    "img": "1011",
+    "canEvolve": true
   },
   "Counterfeit Poltchageist": {
     "id": 1012,
@@ -23968,7 +25377,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Heatproof",
     "evolution": "Counterfeit Poltchageist, Artisan Poltchageist, Unremarkable Sinistcha, Masterpiece Sinistcha",
-    "img": "1012-counterfeit"
+    "img": "1012-counterfeit",
+    "canEvolve": true
   },
   "Artisan Poltchageist": {
     "id": 1012,
@@ -23985,7 +25395,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Heatproof",
     "evolution": "Counterfeit Poltchageist, Artisan Poltchageist, Unremarkable Sinistcha, Masterpiece Sinistcha",
-    "img": "1012-counterfeit"
+    "img": "1012-counterfeit",
+    "canEvolve": true
   },
   "Unremarkable Sinistcha": {
     "id": 1013,
@@ -24002,7 +25413,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Heatproof",
     "evolution": "Counterfeit Poltchageist, Artisan Poltchageist, Unremarkable Sinistcha, Masterpiece Sinistcha",
-    "img": "1013-unremarkable"
+    "img": "1013-unremarkable",
+    "canEvolve": false
   },
   "Masterpiece Sinistcha": {
     "id": 1013,
@@ -24019,7 +25431,8 @@ const POKEMON_DATA = {
     "passive": "Triage",
     "hidden": "Heatproof",
     "evolution": "Counterfeit Poltchageist, Artisan Poltchageist, Unremarkable Sinistcha, Masterpiece Sinistcha",
-    "img": "1013-unremarkable"
+    "img": "1013-unremarkable",
+    "canEvolve": false
   },
   "Okidogi": {
     "id": 1014,
@@ -24036,7 +25449,8 @@ const POKEMON_DATA = {
     "passive": "Dark Aura",
     "hidden": "Guard Dog",
     "evolution": "Okidogi",
-    "img": "1014"
+    "img": "1014",
+    "canEvolve": false
   },
   "Munkidori": {
     "id": 1015,
@@ -24053,7 +25467,8 @@ const POKEMON_DATA = {
     "passive": "Magician",
     "hidden": "Frisk",
     "evolution": "Munkidori",
-    "img": "1015"
+    "img": "1015",
+    "canEvolve": false
   },
   "Fezandipiti": {
     "id": 1016,
@@ -24070,7 +25485,8 @@ const POKEMON_DATA = {
     "passive": "Pixilate",
     "hidden": "Technician",
     "evolution": "Fezandipiti",
-    "img": "1016"
+    "img": "1016",
+    "canEvolve": false
   },
   "Teal Mask Ogerpon": {
     "id": 1017,
@@ -24087,7 +25503,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "",
     "evolution": "Teal Mask Ogerpon, Wellspring Mask Ogerpon, Hearthflame Mask Ogerpon, Cornerstone Mask Ogerpon, Teal Mask Tera Ogerpon, Wellspring Mask Tera Ogerpon, Hearthflame Mask Tera Ogerpon, Cornerstone Mask Tera Ogerpon",
-    "img": "1017-teal-mask"
+    "img": "1017-teal-mask",
+    "canEvolve": false
   },
   "Wellspring Mask Ogerpon": {
     "id": 1017,
@@ -24104,7 +25521,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "",
     "evolution": "Teal Mask Ogerpon, Wellspring Mask Ogerpon, Hearthflame Mask Ogerpon, Cornerstone Mask Ogerpon, Teal Mask Tera Ogerpon, Wellspring Mask Tera Ogerpon, Hearthflame Mask Tera Ogerpon, Cornerstone Mask Tera Ogerpon",
-    "img": "1017-wellspring-mask"
+    "img": "1017-wellspring-mask",
+    "canEvolve": false
   },
   "Hearthflame Mask Ogerpon": {
     "id": 1017,
@@ -24121,7 +25539,8 @@ const POKEMON_DATA = {
     "passive": "Flash Fire",
     "hidden": "",
     "evolution": "Teal Mask Ogerpon, Wellspring Mask Ogerpon, Hearthflame Mask Ogerpon, Cornerstone Mask Ogerpon, Teal Mask Tera Ogerpon, Wellspring Mask Tera Ogerpon, Hearthflame Mask Tera Ogerpon, Cornerstone Mask Tera Ogerpon",
-    "img": "1017-hearthflame-mask"
+    "img": "1017-hearthflame-mask",
+    "canEvolve": false
   },
   "Cornerstone Mask Ogerpon": {
     "id": 1017,
@@ -24138,7 +25557,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "",
     "evolution": "Teal Mask Ogerpon, Wellspring Mask Ogerpon, Hearthflame Mask Ogerpon, Cornerstone Mask Ogerpon, Teal Mask Tera Ogerpon, Wellspring Mask Tera Ogerpon, Hearthflame Mask Tera Ogerpon, Cornerstone Mask Tera Ogerpon",
-    "img": "1017-cornerstone-mask"
+    "img": "1017-cornerstone-mask",
+    "canEvolve": false
   },
   "Teal Mask Tera Ogerpon": {
     "id": 1017,
@@ -24155,7 +25575,8 @@ const POKEMON_DATA = {
     "passive": "Opportunist",
     "hidden": "",
     "evolution": "Teal Mask Ogerpon, Wellspring Mask Ogerpon, Hearthflame Mask Ogerpon, Cornerstone Mask Ogerpon, Teal Mask Tera Ogerpon, Wellspring Mask Tera Ogerpon, Hearthflame Mask Tera Ogerpon, Cornerstone Mask Tera Ogerpon",
-    "img": "1017-teal-mask-tera"
+    "img": "1017-teal-mask-tera",
+    "canEvolve": false
   },
   "Wellspring Mask Tera Ogerpon": {
     "id": 1017,
@@ -24172,7 +25593,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "",
     "evolution": "Teal Mask Ogerpon, Wellspring Mask Ogerpon, Hearthflame Mask Ogerpon, Cornerstone Mask Ogerpon, Teal Mask Tera Ogerpon, Wellspring Mask Tera Ogerpon, Hearthflame Mask Tera Ogerpon, Cornerstone Mask Tera Ogerpon",
-    "img": "1017-wellspring-mask-tera"
+    "img": "1017-wellspring-mask-tera",
+    "canEvolve": false
   },
   "Hearthflame Mask Tera Ogerpon": {
     "id": 1017,
@@ -24189,7 +25611,8 @@ const POKEMON_DATA = {
     "passive": "Flash Fire",
     "hidden": "",
     "evolution": "Teal Mask Ogerpon, Wellspring Mask Ogerpon, Hearthflame Mask Ogerpon, Cornerstone Mask Ogerpon, Teal Mask Tera Ogerpon, Wellspring Mask Tera Ogerpon, Hearthflame Mask Tera Ogerpon, Cornerstone Mask Tera Ogerpon",
-    "img": "1017-hearthflame-mask-tera"
+    "img": "1017-hearthflame-mask-tera",
+    "canEvolve": false
   },
   "Cornerstone Mask Tera Ogerpon": {
     "id": 1017,
@@ -24206,7 +25629,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "",
     "evolution": "Teal Mask Ogerpon, Wellspring Mask Ogerpon, Hearthflame Mask Ogerpon, Cornerstone Mask Ogerpon, Teal Mask Tera Ogerpon, Wellspring Mask Tera Ogerpon, Hearthflame Mask Tera Ogerpon, Cornerstone Mask Tera Ogerpon",
-    "img": "1017-cornerstone-mask-tera"
+    "img": "1017-cornerstone-mask-tera",
+    "canEvolve": false
   },
   "Archaludon": {
     "id": 1018,
@@ -24223,7 +25647,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "Stalwart",
     "evolution": "Duraludon, Gigantamax Duraludon, Archaludon",
-    "img": "1018"
+    "img": "1018",
+    "canEvolve": false
   },
   "Hydrapple": {
     "id": 1019,
@@ -24240,7 +25665,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Sticky Hold",
     "evolution": "Applin, Flapple, Gigantamax Flapple, Appletun, Gigantamax Appletun, Dipplin, Hydrapple",
-    "img": "1019"
+    "img": "1019",
+    "canEvolve": false
   },
   "Gouging Fire": {
     "id": 1020,
@@ -24257,7 +25683,8 @@ const POKEMON_DATA = {
     "passive": "Beast Boost",
     "hidden": "",
     "evolution": "Gouging Fire",
-    "img": "1020"
+    "img": "1020",
+    "canEvolve": false
   },
   "Raging Bolt": {
     "id": 1021,
@@ -24274,7 +25701,8 @@ const POKEMON_DATA = {
     "passive": "Beast Boost",
     "hidden": "",
     "evolution": "Raging Bolt",
-    "img": "1021"
+    "img": "1021",
+    "canEvolve": false
   },
   "Iron Boulder": {
     "id": 1022,
@@ -24291,7 +25719,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "",
     "evolution": "Iron Boulder",
-    "img": "1022"
+    "img": "1022",
+    "canEvolve": false
   },
   "Iron Crown": {
     "id": 1023,
@@ -24308,7 +25737,8 @@ const POKEMON_DATA = {
     "passive": "Sharpness",
     "hidden": "",
     "evolution": "Iron Crown",
-    "img": "1023"
+    "img": "1023",
+    "canEvolve": false
   },
   "Terapagos": {
     "id": 1024,
@@ -24325,7 +25755,8 @@ const POKEMON_DATA = {
     "passive": "Shield Dust",
     "hidden": "",
     "evolution": "Terapagos, Terastal Terapagos, Stellar Terapagos",
-    "img": "1024"
+    "img": "1024",
+    "canEvolve": false
   },
   "Terastal Terapagos": {
     "id": 1024,
@@ -24342,7 +25773,8 @@ const POKEMON_DATA = {
     "passive": "Shield Dust",
     "hidden": "",
     "evolution": "Terapagos, Terastal Terapagos, Stellar Terapagos",
-    "img": "1024-terastal"
+    "img": "1024-terastal",
+    "canEvolve": false
   },
   "Stellar Terapagos": {
     "id": 1024,
@@ -24359,7 +25791,8 @@ const POKEMON_DATA = {
     "passive": "Shield Dust",
     "hidden": "",
     "evolution": "Terapagos, Terastal Terapagos, Stellar Terapagos",
-    "img": "1024-stellar"
+    "img": "1024-stellar",
+    "canEvolve": false
   },
   "Pecharunt": {
     "id": 1025,
@@ -24376,7 +25809,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Chain",
     "hidden": "",
     "evolution": "Pecharunt",
-    "img": "1025"
+    "img": "1025",
+    "canEvolve": false
   },
   "Alola Rattata": {
     "id": 2019,
@@ -24393,7 +25827,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Thick Fat",
     "evolution": "Alola Rattata, Alola Raticate",
-    "img": "2019"
+    "img": "2019",
+    "canEvolve": true
   },
   "Alola Raticate": {
     "id": 2020,
@@ -24410,7 +25845,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Thick Fat",
     "evolution": "Alola Rattata, Alola Raticate",
-    "img": "2020"
+    "img": "2020",
+    "canEvolve": false
   },
   "Alola Raichu": {
     "id": 2026,
@@ -24427,7 +25863,8 @@ const POKEMON_DATA = {
     "passive": "Transistor",
     "hidden": "",
     "evolution": "Pikachu, Partner Pikachu, Cosplay Pikachu, Cool Cosplay Pikachu, Beauty Cosplay Pikachu, Cute Cosplay Pikachu, Smart Cosplay Pikachu, Tough Cosplay Pikachu, Gigantamax Pikachu, Raichu, Mega X Raichu, Mega Y Raichu, Pichu, Spiky-Eared Pichu, Alola Raichu",
-    "img": "2026"
+    "img": "2026",
+    "canEvolve": false
   },
   "Alola Sandshrew": {
     "id": 2027,
@@ -24444,7 +25881,8 @@ const POKEMON_DATA = {
     "passive": "Ice Scales",
     "hidden": "Slush Rush",
     "evolution": "Alola Sandshrew, Alola Sandslash",
-    "img": "2027"
+    "img": "2027",
+    "canEvolve": true
   },
   "Alola Sandslash": {
     "id": 2028,
@@ -24461,7 +25899,8 @@ const POKEMON_DATA = {
     "passive": "Ice Scales",
     "hidden": "Slush Rush",
     "evolution": "Alola Sandshrew, Alola Sandslash",
-    "img": "2028"
+    "img": "2028",
+    "canEvolve": false
   },
   "Alola Vulpix": {
     "id": 2037,
@@ -24478,7 +25917,8 @@ const POKEMON_DATA = {
     "passive": "Ice Body",
     "hidden": "Snow Warning",
     "evolution": "Alola Vulpix, Alola Ninetales",
-    "img": "2037"
+    "img": "2037",
+    "canEvolve": true
   },
   "Alola Ninetales": {
     "id": 2038,
@@ -24495,7 +25935,8 @@ const POKEMON_DATA = {
     "passive": "Ice Body",
     "hidden": "Snow Warning",
     "evolution": "Alola Vulpix, Alola Ninetales",
-    "img": "2038"
+    "img": "2038",
+    "canEvolve": false
   },
   "Alola Diglett": {
     "id": 2050,
@@ -24512,7 +25953,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Sand Force",
     "evolution": "Alola Diglett, Alola Dugtrio",
-    "img": "2050"
+    "img": "2050",
+    "canEvolve": true
   },
   "Alola Dugtrio": {
     "id": 2051,
@@ -24529,7 +25971,8 @@ const POKEMON_DATA = {
     "passive": "Sturdy",
     "hidden": "Sand Force",
     "evolution": "Alola Diglett, Alola Dugtrio",
-    "img": "2051"
+    "img": "2051",
+    "canEvolve": false
   },
   "Alola Meowth": {
     "id": 2052,
@@ -24546,7 +25989,8 @@ const POKEMON_DATA = {
     "passive": "Dazzling",
     "hidden": "Rattled",
     "evolution": "Alola Meowth, Alola Persian",
-    "img": "2052"
+    "img": "2052",
+    "canEvolve": true
   },
   "Alola Persian": {
     "id": 2053,
@@ -24563,7 +26007,8 @@ const POKEMON_DATA = {
     "passive": "Dazzling",
     "hidden": "Rattled",
     "evolution": "Alola Meowth, Alola Persian",
-    "img": "2053"
+    "img": "2053",
+    "canEvolve": false
   },
   "Alola Geodude": {
     "id": 2074,
@@ -24580,7 +26025,8 @@ const POKEMON_DATA = {
     "passive": "Dry Skin",
     "hidden": "Galvanize",
     "evolution": "Alola Geodude, Alola Graveler, Alola Golem",
-    "img": "2074"
+    "img": "2074",
+    "canEvolve": true
   },
   "Alola Graveler": {
     "id": 2075,
@@ -24597,7 +26043,8 @@ const POKEMON_DATA = {
     "passive": "Dry Skin",
     "hidden": "Galvanize",
     "evolution": "Alola Geodude, Alola Graveler, Alola Golem",
-    "img": "2075"
+    "img": "2075",
+    "canEvolve": true
   },
   "Alola Golem": {
     "id": 2076,
@@ -24614,7 +26061,8 @@ const POKEMON_DATA = {
     "passive": "Dry Skin",
     "hidden": "Galvanize",
     "evolution": "Alola Geodude, Alola Graveler, Alola Golem",
-    "img": "2076"
+    "img": "2076",
+    "canEvolve": false
   },
   "Alola Grimer": {
     "id": 2088,
@@ -24631,7 +26079,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Debris",
     "hidden": "Power of Alchemy",
     "evolution": "Alola Grimer, Alola Muk",
-    "img": "2088"
+    "img": "2088",
+    "canEvolve": true
   },
   "Alola Muk": {
     "id": 2089,
@@ -24648,7 +26097,8 @@ const POKEMON_DATA = {
     "passive": "Toxic Debris",
     "hidden": "Power of Alchemy",
     "evolution": "Alola Grimer, Alola Muk",
-    "img": "2089"
+    "img": "2089",
+    "canEvolve": false
   },
   "Alola Exeggutor": {
     "id": 2103,
@@ -24665,7 +26115,8 @@ const POKEMON_DATA = {
     "passive": "Unburden",
     "hidden": "Harvest",
     "evolution": "Exeggcute, Exeggutor, Alola Exeggutor",
-    "img": "2103"
+    "img": "2103",
+    "canEvolve": false
   },
   "Alola Marowak": {
     "id": 2105,
@@ -24682,7 +26133,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Rock Head",
     "evolution": "Cubone, Marowak, Alola Marowak",
-    "img": "2105"
+    "img": "2105",
+    "canEvolve": false
   },
   "Battle Bond Greninja": {
     "id": 2658,
@@ -24699,7 +26151,8 @@ const POKEMON_DATA = {
     "passive": "Stakeout",
     "hidden": "",
     "evolution": "Battle Bond Greninja, Ash Battle Bond Greninja",
-    "img": "2658"
+    "img": "2658",
+    "canEvolve": false
   },
   "Ash Battle Bond Greninja": {
     "id": 2658,
@@ -24716,7 +26169,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "",
     "evolution": "Battle Bond Greninja, Ash Battle Bond Greninja",
-    "img": "2658-ash"
+    "img": "2658-ash",
+    "canEvolve": false
   },
   "Eternal Floette": {
     "id": 2670,
@@ -24733,7 +26187,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "Symbiosis",
     "evolution": "Eternal Floette, Mega Eternal Floette",
-    "img": "2670"
+    "img": "2670",
+    "canEvolve": false
   },
   "Mega Eternal Floette": {
     "id": 2670,
@@ -24750,7 +26205,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "",
     "evolution": "Eternal Floette, Mega Eternal Floette",
-    "img": "2670-mega"
+    "img": "2670-mega",
+    "canEvolve": false
   },
   "Galar Meowth": {
     "id": 4052,
@@ -24767,7 +26223,8 @@ const POKEMON_DATA = {
     "passive": "Unburden",
     "hidden": "Unnerve",
     "evolution": "Perrserker, Galar Meowth",
-    "img": "4052"
+    "img": "4052",
+    "canEvolve": true
   },
   "Galar Ponyta": {
     "id": 4077,
@@ -24784,7 +26241,8 @@ const POKEMON_DATA = {
     "passive": "Chilling Neigh",
     "hidden": "Anticipation",
     "evolution": "Galar Ponyta, Galar Rapidash",
-    "img": "4077"
+    "img": "4077",
+    "canEvolve": true
   },
   "Galar Rapidash": {
     "id": 4078,
@@ -24801,7 +26259,8 @@ const POKEMON_DATA = {
     "passive": "Chilling Neigh",
     "hidden": "Anticipation",
     "evolution": "Galar Ponyta, Galar Rapidash",
-    "img": "4078"
+    "img": "4078",
+    "canEvolve": false
   },
   "Galar Slowpoke": {
     "id": 4079,
@@ -24818,7 +26277,8 @@ const POKEMON_DATA = {
     "passive": "Lingering Aroma",
     "hidden": "Regenerator",
     "evolution": "Galar Slowpoke, Galar Slowbro, Galar Slowking",
-    "img": "4079"
+    "img": "4079",
+    "canEvolve": true
   },
   "Galar Slowbro": {
     "id": 4080,
@@ -24835,7 +26295,8 @@ const POKEMON_DATA = {
     "passive": "Neuroforce",
     "hidden": "Regenerator",
     "evolution": "Galar Slowpoke, Galar Slowbro, Galar Slowking",
-    "img": "4080"
+    "img": "4080",
+    "canEvolve": false
   },
   "Galar Farfetch’d": {
     "id": 4083,
@@ -24852,7 +26313,8 @@ const POKEMON_DATA = {
     "passive": "Stakeout",
     "hidden": "Scrappy",
     "evolution": "Sirfetch’d, Galar Farfetch’d",
-    "img": "4083"
+    "img": "4083",
+    "canEvolve": true
   },
   "Galar Weezing": {
     "id": 4110,
@@ -24869,7 +26331,8 @@ const POKEMON_DATA = {
     "passive": "Parental Bond",
     "hidden": "Misty Surge",
     "evolution": "Koffing, Weezing, Galar Weezing",
-    "img": "4110"
+    "img": "4110",
+    "canEvolve": false
   },
   "Galar Mr. Mime": {
     "id": 4122,
@@ -24886,7 +26349,8 @@ const POKEMON_DATA = {
     "passive": "Prankster",
     "hidden": "Ice Body",
     "evolution": "Mr. Mime, Mime Jr., Mr. Rime, Galar Mr. Mime",
-    "img": "4122"
+    "img": "4122",
+    "canEvolve": true
   },
   "Galar Articuno": {
     "id": 4144,
@@ -24903,7 +26367,8 @@ const POKEMON_DATA = {
     "passive": "Serene Grace",
     "hidden": "",
     "evolution": "Galar Articuno",
-    "img": "4144"
+    "img": "4144",
+    "canEvolve": false
   },
   "Galar Zapdos": {
     "id": 4145,
@@ -24920,7 +26385,8 @@ const POKEMON_DATA = {
     "passive": "Tough Claws",
     "hidden": "",
     "evolution": "Galar Zapdos",
-    "img": "4145"
+    "img": "4145",
+    "canEvolve": false
   },
   "Galar Moltres": {
     "id": 4146,
@@ -24937,7 +26403,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "",
     "evolution": "Galar Moltres",
-    "img": "4146"
+    "img": "4146",
+    "canEvolve": false
   },
   "Galar Slowking": {
     "id": 4199,
@@ -24954,7 +26421,8 @@ const POKEMON_DATA = {
     "passive": "Intimidate",
     "hidden": "Regenerator",
     "evolution": "Galar Slowpoke, Galar Slowbro, Galar Slowking",
-    "img": "4199"
+    "img": "4199",
+    "canEvolve": false
   },
   "Galar Corsola": {
     "id": 4222,
@@ -24971,7 +26439,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "Cursed Body",
     "evolution": "Cursola, Galar Corsola",
-    "img": "4222"
+    "img": "4222",
+    "canEvolve": true
   },
   "Galar Zigzagoon": {
     "id": 4263,
@@ -24988,7 +26457,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Quick Feet",
     "evolution": "Obstagoon, Galar Zigzagoon, Galar Linoone",
-    "img": "4263"
+    "img": "4263",
+    "canEvolve": true
   },
   "Galar Linoone": {
     "id": 4264,
@@ -25005,7 +26475,8 @@ const POKEMON_DATA = {
     "passive": "Poison Heal",
     "hidden": "Quick Feet",
     "evolution": "Obstagoon, Galar Zigzagoon, Galar Linoone",
-    "img": "4264"
+    "img": "4264",
+    "canEvolve": true
   },
   "Galar Darumaka": {
     "id": 4554,
@@ -25022,7 +26493,8 @@ const POKEMON_DATA = {
     "passive": "Flash Fire",
     "hidden": "Inner Focus",
     "evolution": "Galar Darumaka, Galar Darmanitan, Zen Galar Darmanitan",
-    "img": "4554"
+    "img": "4554",
+    "canEvolve": true
   },
   "Galar Darmanitan": {
     "id": 4555,
@@ -25039,7 +26511,8 @@ const POKEMON_DATA = {
     "passive": "Flash Fire",
     "hidden": "Zen Mode",
     "evolution": "Galar Darumaka, Galar Darmanitan, Zen Galar Darmanitan",
-    "img": "4555"
+    "img": "4555",
+    "canEvolve": false
   },
   "Zen Galar Darmanitan": {
     "id": 4555,
@@ -25056,7 +26529,8 @@ const POKEMON_DATA = {
     "passive": "Flash Fire",
     "hidden": "Zen Mode",
     "evolution": "Galar Darumaka, Galar Darmanitan, Zen Galar Darmanitan",
-    "img": "4555-zen"
+    "img": "4555-zen",
+    "canEvolve": false
   },
   "Galar Yamask": {
     "id": 4562,
@@ -25073,7 +26547,8 @@ const POKEMON_DATA = {
     "passive": "Tablets of Ruin",
     "hidden": "",
     "evolution": "Runerigus, Galar Yamask",
-    "img": "4562"
+    "img": "4562",
+    "canEvolve": true
   },
   "Galar Stunfisk": {
     "id": 4618,
@@ -25090,7 +26565,8 @@ const POKEMON_DATA = {
     "passive": "Arena Trap",
     "hidden": "",
     "evolution": "Galar Stunfisk",
-    "img": "4618"
+    "img": "4618",
+    "canEvolve": false
   },
   "Hisui Growlithe": {
     "id": 6058,
@@ -25107,7 +26583,8 @@ const POKEMON_DATA = {
     "passive": "Reckless",
     "hidden": "Rock Head",
     "evolution": "Hisui Growlithe, Hisui Arcanine",
-    "img": "6058"
+    "img": "6058",
+    "canEvolve": true
   },
   "Hisui Arcanine": {
     "id": 6059,
@@ -25124,7 +26601,8 @@ const POKEMON_DATA = {
     "passive": "Reckless",
     "hidden": "Rock Head",
     "evolution": "Hisui Growlithe, Hisui Arcanine",
-    "img": "6059"
+    "img": "6059",
+    "canEvolve": false
   },
   "Hisui Voltorb": {
     "id": 6100,
@@ -25141,7 +26619,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "Aftermath",
     "evolution": "Hisui Voltorb, Hisui Electrode",
-    "img": "6100"
+    "img": "6100",
+    "canEvolve": true
   },
   "Hisui Electrode": {
     "id": 6101,
@@ -25158,7 +26637,8 @@ const POKEMON_DATA = {
     "passive": "Magic Guard",
     "hidden": "Aftermath",
     "evolution": "Hisui Voltorb, Hisui Electrode",
-    "img": "6101"
+    "img": "6101",
+    "canEvolve": false
   },
   "Hisui Typhlosion": {
     "id": 6157,
@@ -25175,7 +26655,8 @@ const POKEMON_DATA = {
     "passive": "Drought",
     "hidden": "Frisk",
     "evolution": "Cyndaquil, Quilava, Typhlosion, Hisui Typhlosion",
-    "img": "6157"
+    "img": "6157",
+    "canEvolve": false
   },
   "Hisui Qwilfish": {
     "id": 6211,
@@ -25192,7 +26673,8 @@ const POKEMON_DATA = {
     "passive": "Merciless",
     "hidden": "Intimidate",
     "evolution": "Overqwil, Hisui Qwilfish",
-    "img": "6211"
+    "img": "6211",
+    "canEvolve": true
   },
   "Hisui Sneasel": {
     "id": 6215,
@@ -25209,7 +26691,8 @@ const POKEMON_DATA = {
     "passive": "Scrappy",
     "hidden": "Pickpocket",
     "evolution": "Sneasler, Hisui Sneasel",
-    "img": "6215"
+    "img": "6215",
+    "canEvolve": true
   },
   "Hisui Samurott": {
     "id": 6503,
@@ -25226,7 +26709,8 @@ const POKEMON_DATA = {
     "passive": "Mold Breaker",
     "hidden": "Sharpness",
     "evolution": "Oshawott, Dewott, Samurott, Hisui Samurott",
-    "img": "6503"
+    "img": "6503",
+    "canEvolve": false
   },
   "Hisui Lilligant": {
     "id": 6549,
@@ -25243,7 +26727,8 @@ const POKEMON_DATA = {
     "passive": "Flower Veil",
     "hidden": "Leaf Guard",
     "evolution": "Petilil, Lilligant, Hisui Lilligant",
-    "img": "6549"
+    "img": "6549",
+    "canEvolve": false
   },
   "Hisui Basculin": {
     "id": 6550,
@@ -25260,7 +26745,8 @@ const POKEMON_DATA = {
     "passive": "Reckless",
     "hidden": "Mold Breaker",
     "evolution": "Male Basculegion, Female Basculegion, Hisui Basculin",
-    "img": "6550"
+    "img": "6550",
+    "canEvolve": true
   },
   "Hisui Zorua": {
     "id": 6570,
@@ -25277,7 +26763,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "",
     "evolution": "Hisui Zorua, Hisui Zoroark",
-    "img": "6570"
+    "img": "6570",
+    "canEvolve": true
   },
   "Hisui Zoroark": {
     "id": 6571,
@@ -25294,7 +26781,8 @@ const POKEMON_DATA = {
     "passive": "Shadow Shield",
     "hidden": "",
     "evolution": "Hisui Zorua, Hisui Zoroark",
-    "img": "6571"
+    "img": "6571",
+    "canEvolve": false
   },
   "Hisui Braviary": {
     "id": 6628,
@@ -25311,7 +26799,8 @@ const POKEMON_DATA = {
     "passive": "Speed Boost",
     "hidden": "Tinted Lens",
     "evolution": "Rufflet, Braviary, Hisui Braviary",
-    "img": "6628"
+    "img": "6628",
+    "canEvolve": false
   },
   "Hisui Sliggoo": {
     "id": 6705,
@@ -25328,7 +26817,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Gooey",
     "evolution": "Goomy, Sliggoo, Goodra, Hisui Sliggoo, Hisui Goodra",
-    "img": "6705"
+    "img": "6705",
+    "canEvolve": true
   },
   "Hisui Goodra": {
     "id": 6706,
@@ -25345,7 +26835,8 @@ const POKEMON_DATA = {
     "passive": "Regenerator",
     "hidden": "Gooey",
     "evolution": "Goomy, Sliggoo, Goodra, Hisui Sliggoo, Hisui Goodra",
-    "img": "6706"
+    "img": "6706",
+    "canEvolve": false
   },
   "Hisui Avalugg": {
     "id": 6713,
@@ -25362,7 +26853,8 @@ const POKEMON_DATA = {
     "passive": "Ice Scales",
     "hidden": "Sturdy",
     "evolution": "Bergmite, Avalugg, Hisui Avalugg",
-    "img": "6713"
+    "img": "6713",
+    "canEvolve": false
   },
   "Hisui Decidueye": {
     "id": 6724,
@@ -25379,7 +26871,8 @@ const POKEMON_DATA = {
     "passive": "Super Luck",
     "hidden": "Scrappy",
     "evolution": "Rowlet, Dartrix, Decidueye, Hisui Decidueye",
-    "img": "6724"
+    "img": "6724",
+    "canEvolve": false
   },
   "Combat Paldea Tauros": {
     "id": 8128,
@@ -25396,7 +26889,8 @@ const POKEMON_DATA = {
     "passive": "Stamina",
     "hidden": "Cud Chew",
     "evolution": "Combat Paldea Tauros, Blaze Paldea Tauros, Aqua Paldea Tauros",
-    "img": "8128"
+    "img": "8128",
+    "canEvolve": false
   },
   "Blaze Paldea Tauros": {
     "id": 8128,
@@ -25413,7 +26907,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Cud Chew",
     "evolution": "Combat Paldea Tauros, Blaze Paldea Tauros, Aqua Paldea Tauros",
-    "img": "8128-blaze"
+    "img": "8128-blaze",
+    "canEvolve": false
   },
   "Aqua Paldea Tauros": {
     "id": 8128,
@@ -25430,7 +26925,8 @@ const POKEMON_DATA = {
     "passive": "Adaptability",
     "hidden": "Cud Chew",
     "evolution": "Combat Paldea Tauros, Blaze Paldea Tauros, Aqua Paldea Tauros",
-    "img": "8128-aqua"
+    "img": "8128-aqua",
+    "canEvolve": false
   },
   "Paldea Wooper": {
     "id": 8194,
@@ -25447,7 +26943,8 @@ const POKEMON_DATA = {
     "passive": "Poison Touch",
     "hidden": "Unaware",
     "evolution": "Clodsire, Paldea Wooper",
-    "img": "8194"
+    "img": "8194",
+    "canEvolve": true
   },
   "Bloodmoon Ursaluna": {
     "id": 8901,
@@ -25464,6 +26961,7 @@ const POKEMON_DATA = {
     "passive": "Berserk",
     "hidden": "",
     "evolution": "Bloodmoon Ursaluna",
-    "img": "8901"
+    "img": "8901",
+    "canEvolve": false
   }
 };

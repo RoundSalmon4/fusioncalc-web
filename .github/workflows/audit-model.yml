@@ -1,0 +1,106 @@
+name: Audit damage model
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "0 10 * * *"  # Daily 10:00 UTC
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  audit-model:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout this repo
+        uses: actions/checkout@v7
+
+      - name: Checkout PokéRogue source
+        uses: actions/checkout@v7
+        with:
+          repository: pagefaultgames/pokerogue
+          ref: beta
+          path: pokerogue-main
+          sparse-checkout: |
+            src/data/type.ts
+            src/data/abilities/init-abilities.ts
+          sparse-checkout-cone-mode: false
+
+      - name: Audit type chart and ability model
+        id: audit
+        env:
+          AUDIT_WARN_FILE: "${{ runner.temp }}/model_audit_warnings.md"
+          POKEROGUE_DIR: pokerogue-main
+        run: |
+          set -euxo pipefail
+          : > "$AUDIT_WARN_FILE"
+          node .github/scripts/audit-model.js
+          WARN_COUNT=$(grep -c "^- \[ \]" "$AUDIT_WARN_FILE" || true)
+          echo "warn_count=$WARN_COUNT" >> "$GITHUB_OUTPUT"
+          echo "${WARN_COUNT} warnings"
+          if [ "$WARN_COUNT" -gt 0 ]; then
+            {
+              echo "## Model audit detected ${WARN_COUNT} warning(s)"
+              echo ""
+              cat "$AUDIT_WARN_FILE"
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "## Model audit passed with 0 warnings" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Open or update audit issue if warnings detected
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUDIT_WARN_FILE: "${{ runner.temp }}/model_audit_warnings.md"
+        run: |
+          set -euxo pipefail
+          WARN_COUNT="${{ steps.audit.outputs.warn_count }}"
+
+          if [ "$WARN_COUNT" -gt 0 ]; then
+            DEX_SHA="unknown"
+            if [ -f "data_version.txt" ]; then
+              DEX_SHA=$(cat data_version.txt)
+            fi
+            UPSTREAM_SHA=$(git -C pokerogue-main rev-parse HEAD)
+
+            {
+              echo "**Audit date:** $(date -u '+%Y-%m-%d %H:%M UTC')"
+              echo "**Data version:** $DEX_SHA"
+              echo "**Upstream repo:** pagefaultgames/pokerogue (beta)"
+              echo "**Upstream commit:** \`$UPSTREAM_SHA\`"
+              echo ""
+              echo "The following potential model changes were detected:"
+              echo ""
+              cat "$AUDIT_WARN_FILE"
+              echo ""
+              echo "---"
+              echo "Review the [audit run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}) for details."
+              echo "If these are real changes, update \`website/script.js\` and \`.github/scripts/audit-model.js\` patterns accordingly."
+            } > "${AUDIT_WARN_FILE}.body"
+
+            gh label create automated 2>/dev/null || true
+            EXISTING_ISSUE=$(gh issue list --label automated --state open --limit 100 --json number,title \
+              --jq '([.[] | select(.title | startswith("Model audit:")) | .number][0]) // empty')
+            if [ -n "$EXISTING_ISSUE" ]; then
+              echo "Updating existing model audit issue #$EXISTING_ISSUE"
+              gh issue edit "$EXISTING_ISSUE" \
+                --title "Model audit: potential changes detected" \
+                --body-file "${AUDIT_WARN_FILE}.body"
+            else
+              echo "Opening new model audit issue"
+              gh issue create \
+                --title "Model audit: potential changes detected" \
+                --label "automated" \
+                --body-file "${AUDIT_WARN_FILE}.body"
+            fi
+          else
+            echo "All checks passed, no issues to create."
+          fi
+
+      - name: Fail when model audit warnings are detected
+        if: steps.audit.outputs.warn_count != '' && steps.audit.outputs.warn_count != '0'
+        run: |
+          echo "::error::Model audit detected ${{ steps.audit.outputs.warn_count }} potential change(s). Review the audit issue or run log."
+          exit 1

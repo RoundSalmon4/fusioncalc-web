@@ -67,6 +67,23 @@ body {
     background: #4a4a4a;
 }
 
+.panel-tool-link {
+    display: inline-block;
+    align-self: center;
+    margin-bottom: 8px;
+    color: #4ecdc4;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.panel-tool-link:hover {
+    text-decoration: underline;
+}
+
+.panel-tool-link[hidden] {
+    display: none;
+}
+
 h1 {
     text-align: center;
     color: #ff6b6b;

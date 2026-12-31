@@ -38,7 +38,8 @@ share alike. Credit: PokéRogue, <https://github.com/pagefaultgames/pokerogue>.
 
 `pokemon_data.csv` and `website/pokemon_data.js` are built by the
 `update-data` workflow from PokeRogue-Dex's `pokedex_data.js`,
-`filter_data.js` and `lang/en.js`. PokeRogue-Dex is licensed under the
+`filter_data.js` and `lang/en.js`, with evolution eligibility metadata
+from pagefaultgames/pokerogue (`beta`) species files. PokeRogue-Dex is licensed under the
 [GNU AGPL v3.0](LICENSES/AGPL-3.0.txt) (full text included in this
 repo), so the generated files carry the same license. The complete
 source is this repository: the workflow definition plus the upstream
