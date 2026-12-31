@@ -53,7 +53,7 @@ npm test
 
 ## Data Source
 
-Stats, types, abilities, passives, evolution data, and sprites come from [PokeRogue-Dex](https://github.com/Sandstormer/PokeRogue-Dex) (PokeRogue SearchDex), which is generated from the PokéRogue game source. Evolution eligibility metadata (`canEvolve`) is generated from [pagefaultgames/pokerogue](https://github.com/pagefaultgames/pokerogue) (`beta`) during the data sync. See [NOTICE.md](NOTICE.md) for licensing details.
+Stats, types, abilities, passives, evolution data, and sprites come from [PokeRogue-Dex](https://github.com/Sandstormer/PokeRogue-Dex) (PokeRogue SearchDex), which is generated from the PokéRogue game source. Evolution eligibility metadata (`canEvolve`) is generated from [pagefaultgames/pokerogue](https://github.com/pagefaultgames/pokerogue) (`beta`) during the data sync. The [Stats Calculator](https://github.com/RoundSalmon4/pokestatscalc-web) mirrors these generated files from this repository's `main` branch, so both sites use the same data snapshot. See [NOTICE.md](NOTICE.md) for licensing details.
 
 ## Technologies
 

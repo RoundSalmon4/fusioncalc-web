@@ -1,4 +1,8 @@
-// Generated from PokeRogue-Dex data. Licensed AGPL-3.0. See NOTICE.md and LICENSES/AGPL-3.0.txt.
+// Auto-generated from Sandstormer/PokeRogue-Dex (AGPL-3.0)
+// Source: https://github.com/Sandstormer/PokeRogue-Dex
+// Data derived from pagefaultgames/pokerogue (AGPL-3.0): https://github.com/pagefaultgames/pokerogue
+// Upstream commit: bca4660
+// All Pokémon asset rights are retained by their original creators.
 const POKEMON_DATA = {
   "Bulbasaur": {
     "id": 1,
